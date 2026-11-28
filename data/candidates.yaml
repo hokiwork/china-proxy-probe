@@ -16,136 +16,22 @@ proxies:
     path: /tk
     headers:
       Host: 221.133.21.135
-- name: 🇺🇸_US_美国_IPV4 (2
+- name: 在线设备数量超过套餐允许值！
+  type: ss
+  server: 127.0.0.1
+  port: 65535
+  cipher: aes-128-gcm
+  password: 9e5232c1-9da6-43f4-b09d-fe458d3248a5
+- name: 动态分配的中央节点
   type: vless
-  server: 172.236.231.45
+  server: 82.152.18.32
   port: 443
-  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-  network: ws
+  uuid: a61ce788-6cfe-4bbe-9f81-155ea8fa8e16
+  network: tcp
   tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵_JP_日本_IPV4
-  type: vless
-  server: 139.162.91.224
-  port: 443
-  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵_JP_日本_IPV4 (2
-  type: vless
-  server: 139.162.91.247
-  port: 443
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵_JP_日本_IPV4 (3
-  type: vless
-  server: 139.162.101.74
-  port: 443
-  uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸_US_美国_IPV4 (3
-  type: vless
-  server: 172.235.51.71
-  port: 443
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬_SG_新加坡_IPV4
-  type: vless
-  server: 172.104.186.185
-  port: 443
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬_SG_新加坡_IPV4 (2
-  type: vless
-  server: 149.28.152.20
-  port: 443
-  uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬_SG_新加坡_IPV4 (3
-  type: vless
-  server: 139.180.215.25
-  port: 443
-  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵_JP_日本_IPV4 (4
-  type: vless
-  server: 172.238.18.103
-  port: 443
-  uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵_JP_日本_IPV4 (5
-  type: vless
-  server: 172.237.14.142
-  port: 443
-  uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
+  udp: true
+  servername: diyichongdi.us.ci
+  skip-cert-verify: false
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4
   server: 137.175.82.42
@@ -160,16 +46,379 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
+- type: vless
+  name: 🇸🇬_SG_新加坡_IPV4
+  server: 149.28.152.20
+  port: 443
+  uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: sli7AT0WEhYMVMARhHh-ZQMK7zHHn0cGsxw2gPhoBis
+    short-id: 107ff148
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: 🇸🇬_SG_新加坡_IPV4 (2)
+  server: 139.180.215.25
+  port: 443
+  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ybu5pFdSV23WsnMNhbpa8TwV6TJd6NLZ6HX-ggww61A
+    short-id: 83f673ba
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: hysteria2
+  name: 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  tls: true
+  servername: mother-earth.fyi
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- type: hysteria2
+  name: 🇫🇷_FR_法国_IPV6
+  server: 2001:bc8:32d7:17b::10
+  port: 22000
+  password: dongtaiwang.com
+  tls: true
+  servername: www.microsoft.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
 - type: anytls
   name: 🇹🇼_TW_台湾_IPV4
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  server: a54ge.df6h451rh.xin
   port: 443
   password: 0324fbc29561
   tls: true
-  servername: px.ads.linkedin.com
-  sni: px.ads.linkedin.com
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
   client-fingerprint: chrome
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: anytls
+  name: 🇹🇼_TW_台湾_IPV4 (2)
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4 (2)
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (2)
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (3)
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (4)
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vless
+  name: 🇯🇵_JP_日本_IPV4
+  server: 149.28.29.156
+  port: 443
+  uuid: aa1a9052-720f-4bb0-92be-21b6baf9f386
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qgCGmxD1lyAEIGZVEk4buAMGcvGvHLl9wGxPQlHCYX0
+    short-id: e535df57
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: 🇯🇵_JP_日本_IPV4 (2)
+  server: 198.13.53.39
+  port: 443
+  uuid: 8f21c635-ef0a-4b05-8356-f44d463b6e34
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: xxPVgbxguyYuVIml6Eh6ZGcDLO1z0OWKZXfDdUGFv1k
+    short-id: 7a7cc838
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: hysteria
+  name: 🇫🇷_FR_法国_IPV4
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: vless
+  name: 🇸🇬_SG_新加坡_IPV4 (3)
+  server: 139.180.221.53
+  port: 443
+  uuid: 2b30d0df-6ebe-4aed-9bad-b7c554e35e1d
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: plfXwkb-ewI6iibJBTRmPnf8eqPId1BfdArMIm3_mB4
+    short-id: 2f6f6f87
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: 🇺🇸_US_美国_IPV4 (5)
+  server: 172.236.241.130
+  port: 443
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: hysteria2
+  name: 🇺🇸_US_美国_IPV4 (6)
+  server: starlink-ft.251313.xyz
+  port: 443
+  password: https://xship.2fa.cat
+  tls: true
+  servername: xship.top
+  sni: xship.top
+  skip-cert-verify: true
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: 🇺🇸_US_美国_IPV4 (7)
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: '@DeltaKroneckerGithub_3021_IPV4'
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: anytls
+  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (2)
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (3)
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (4)
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (5)
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_IT_意大利_IPV4 (6)
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸_US_美国_IPV4 (6
+  type: hysteria2
+  server: https
+  port: 443
+  password: ''
+  sni: xship.top
+  skip-cert-verify: true
 - name: end-gfw-sg3-VLESS
   type: vless
   server: 54.254.143.44
@@ -180,13 +429,6 @@ proxies:
   client-fingerprint: chrome
   servername: featurebyte.ai
   flow: xtls-rprx-vision
-- name: DE HY2-01 | free-nodes
-  type: hysteria2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
 - name: 未知 HY2-02 | free-nodes
   type: hysteria2
   server: nemazu.grandserver8.ir
@@ -1062,35 +1304,8 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: US美国(mibei77.com 米贝节点分享) (4)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
   name: US美国(mibei77.com 米贝节点分享) (5)
   server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (6)
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (12)
-  server: 202.50.253.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -1142,91 +1357,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 意大利(mibei77.com 米贝节点分享) (3)
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 意大利(mibei77.com 米贝节点分享) (4)
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 意大利(mibei77.com 米贝节点分享) (5)
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: US美国(v2clash.blog 2026-11.6更新)
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-  servername: vmess.lbw666.dpdns.org
-- name: US美国(v2clash.blog 2026-11.6更新
-  type: vless
-  server: cf.090227.xyz
-  port: 443
-  uuid: 5b374761-e26c-4117-8af8-5c637992fcbf
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vls.baiyi.cloudns.org
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: vls.baiyi.cloudns.org
-- name: 'US美国(v2clash.blog 2026-11.6更新 #2'
-  type: vless
-  server: 5.83.129.236
-  port: 443
-  uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: host-de-upscale.cdn.cachefleet.com
-- name: 'US美国(v2clash.blog 2026-11.6更新 #3'
-  type: vless
-  server: tunell2027.crackerbinam.org
-  port: 48312
-  uuid: f47057d5-120d-4b42-b6d6-30469aef6813
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-- name: 'US美国(v2clash.blog 2026-11.6更新 #4'
-  type: vless
-  server: cf.090227.xyz
-  port: 8443
-  uuid: 889fa37f-6bce-4674-8a49-1cc435e11de7
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: liusuyan.cc.cd
-  ws-opts:
-    path: /proxyip=ProxyIP.SG.CMLiussss.Net
-    headers:
-      Host: liusuyan.cc.cd
 - name: GB英国(v2clash.blog 2026-11.7更新
   type: vless
   server: 89.117.112.30
@@ -1821,25 +1951,65 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: plaksa.bootless.ru
+- name: TW台湾(v2clash.blog 2026-11.28更新
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+- name: SG新加坡(v2clash.blog 2026-11.28更新
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  tls: false
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROBE
   type: select
   proxies:
   - 🇻🇳VN
-  - 🇺🇸_US_美国_IPV4 (2
-  - 🇯🇵_JP_日本_IPV4
-  - 🇯🇵_JP_日本_IPV4 (2
-  - 🇯🇵_JP_日本_IPV4 (3
-  - 🇺🇸_US_美国_IPV4 (3
-  - 🇸🇬_SG_新加坡_IPV4
-  - 🇸🇬_SG_新加坡_IPV4 (2
-  - 🇸🇬_SG_新加坡_IPV4 (3
-  - 🇯🇵_JP_日本_IPV4 (4
-  - 🇯🇵_JP_日本_IPV4 (5
+  - 在线设备数量超过套餐允许值！
+  - 动态分配的中央节点
   - 🇺🇸_US_美国_IPV4
+  - 🇸🇬_SG_新加坡_IPV4
+  - 🇸🇬_SG_新加坡_IPV4 (2)
+  - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+  - 🇫🇷_FR_法国_IPV6
   - 🇹🇼_TW_台湾_IPV4
+  - 🇭🇰_HK_香港_IPV4
+  - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇭🇰_HK_香港_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (2)
+  - 🇺🇸_US_美国_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (4)
+  - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
+  - 🇯🇵_JP_日本_IPV4
+  - 🇯🇵_JP_日本_IPV4 (2)
+  - 🇫🇷_FR_法国_IPV4
+  - 🇸🇬_SG_新加坡_IPV4 (3)
+  - 🇺🇸_US_美国_IPV4 (5)
+  - 🇺🇸_US_美国_IPV4 (6)
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇺🇸_US_美国_IPV4 (7)
+  - '@DeltaKroneckerGithub_3021_IPV4'
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
+  - 🇮🇹_IT_意大利_IPV4
+  - 🇮🇹_IT_意大利_IPV4 (2)
+  - 🇮🇹_IT_意大利_IPV4 (3)
+  - 🇮🇹_IT_意大利_IPV4 (4)
+  - 🇮🇹_IT_意大利_IPV4 (5)
+  - 🇮🇹_IT_意大利_IPV4 (6)
+  - 🇺🇸_US_美国_IPV4 (6
   - end-gfw-sg3-VLESS
-  - DE HY2-01 | free-nodes
   - 未知 HY2-02 | free-nodes
   - US VLESS-15 | free-nodes
   - US VLESS-16 | free-nodes
@@ -1920,23 +2090,12 @@ proxy-groups:
   - '西班牙(mibei77.com 米贝节点分享 #4'
   - 芬兰(mibei77.com 米贝节点分享
   - US美国(mibei77.com 米贝节点分享) (3)
-  - US美国(mibei77.com 米贝节点分享) (4)
   - US美国(mibei77.com 米贝节点分享) (5)
-  - US美国(mibei77.com 米贝节点分享) (6)
-  - US美国(mibei77.com 米贝节点分享) (12)
   - US美国(mibei77.com 米贝节点分享) (24)
   - DE德国(mibei77.com 米贝节点分享)
   - DE德国(mibei77.com 米贝节点分享) (2)
   - 意大利(mibei77.com 米贝节点分享)
   - 意大利(mibei77.com 米贝节点分享) (2)
-  - 意大利(mibei77.com 米贝节点分享) (3)
-  - 意大利(mibei77.com 米贝节点分享) (4)
-  - 意大利(mibei77.com 米贝节点分享) (5)
-  - US美国(v2clash.blog 2026-11.6更新)
-  - US美国(v2clash.blog 2026-11.6更新
-  - 'US美国(v2clash.blog 2026-11.6更新 #2'
-  - 'US美国(v2clash.blog 2026-11.6更新 #3'
-  - 'US美国(v2clash.blog 2026-11.6更新 #4'
   - GB英国(v2clash.blog 2026-11.7更新
   - US美国(v2clash.blog 2026-11.7更新
   - 'US美国(v2clash.blog 2026-11.7更新 #2'
@@ -1996,5 +2155,7 @@ proxy-groups:
   - 'US美国(v2clash.blog 2026-11.27更新 #2'
   - DE德国(v2clash.blog 2026-11.27更新
   - NL荷兰(v2clash.blog 2026-11.27更新
+  - TW台湾(v2clash.blog 2026-11.28更新
+  - SG新加坡(v2clash.blog 2026-11.28更新
 rules:
 - MATCH,PROBE
