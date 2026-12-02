@@ -3,660 +3,31 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 🇻🇳VN
-  type: vless
-  server: 221.133.21.135
-  port: 8444
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: www.bing.com
-  ws-opts:
-    path: /tk
-    headers:
-      Host: 221.133.21.135
-- name: 'Traffic流量使用详情: 2.47 GB | 400 GB'
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 10114
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本实验性 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 10124
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡实验性 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 10134
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国实验性 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 10154
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港高级 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12103
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港高级 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12104
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港高级 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12105
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本高级 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12113
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本高级 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12114
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本高级 IEPL 专线 3
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12115
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡高级 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12133
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡高级 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12134
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡高级 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12135
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾高级 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12143
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾高级 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12144
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾高级 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 12145
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国高级 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12123
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国高级 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12124
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国高级 IEPL 专线 3
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 12125
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11104
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11106
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11103
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 4
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11102
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 5
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11107
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 6
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11101
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 7
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11108
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 香港标准 IEPL 专线 8
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11105
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11114
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11116
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 3
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11113
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 4
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11112
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 5
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11117
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 6
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11111
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 7
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11118
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 日本标准 IEPL 专线 8
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11115
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11134
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11136
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11133
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 4
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11132
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 5
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11137
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 6
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11131
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 7
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11138
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新加坡标准 IEPL 专线 8
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11135
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11142
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾标准 IEPL 专线 2
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11143
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 台湾标准 IEPL 专线 3
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11141
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11124
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11126
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 3
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11123
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 4
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11122
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 5
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11127
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 6
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11121
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 7
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11128
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 美国标准 IEPL 专线 8
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11125
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 摩尔多瓦标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11150
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 乌克兰标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11151
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 意大利标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11152
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 匈牙利标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11153
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 西班牙标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11154
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 土耳其标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11155
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 德国标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11156
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 德国标准 IEPL 专线 2
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11157
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 英国标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11158
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 英国标准 IEPL 专线 2
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11159
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 荷兰标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11160
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 荷兰标准 IEPL 专线 2
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11161
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 法国标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11162
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 法国标准 IEPL 专线 2
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11163
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 加拿大标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11164
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 加拿大标准 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11165
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 阿根廷标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11166
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 巴西标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11167
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 智利标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11168
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 澳大利亚标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11169
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 新西兰标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11170
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 韩国标准 IEPL 专线 1
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11171
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 韩国标准 IEPL 专线 2
-  type: trojan
-  server: 63182sh7-4d7b.aws-agent.net
-  port: 11172
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 印尼标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11173
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 泰国标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11174
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 越南标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11175
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 印度标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11180
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 巴基斯坦标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11181
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 以色列标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11182
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 阿联酋标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11183
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 菲律宾标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11184
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 马来西亚标准 IEPL 专线 1
-  type: trojan
-  server: 7d0a2gz8-7a0c.aws-agent.net
-  port: 11185
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 埃及标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11186
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
-- name: 尼日利亚标准 IEPL 专线 1
-  type: trojan
-  server: 8bf71bj0-dc2c.aws-agent.net
-  port: 11187
-  password: 5D50269A-02DB-6453-0FEF-D26A49FAA8BF
-  sni: m.ctrip.com
-  network: tcp
 - name: 剩余流量：0
   type: hysteria2
   server: 108.181.9.242
-  port: 52799
+  port: 51936
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
 - name: 🇺🇸美国HY2轻量-小火箭也能用HY
   type: hysteria2
   server: 108.181.17.92
-  port: 50469
+  port: 51325
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: api.push.apple.com
   skip-cert-verify: false
 - name: 🇺🇸美国HY4神速-1000M
   type: hysteria2
   server: 108.181.10.72
-  port: 50449
+  port: 50443
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
 - name: 🇭🇰香港HY1-1000M专线
   type: hysteria2
   server: 45.196.221.231
-  port: 51175
+  port: 51979
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
@@ -1244,28 +615,28 @@ proxies:
 - name: '剩余流量：0 #2'
   type: hysteria2
   server: 108.181.9.242
-  port: 52961
+  port: 51433
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
 - name: '🇺🇸美国HY2轻量-小火箭也能用HY #2'
   type: hysteria2
   server: 108.181.17.92
-  port: 50412
+  port: 52256
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: api.push.apple.com
   skip-cert-verify: false
 - name: '🇺🇸美国HY4神速-1000M #2'
   type: hysteria2
   server: 108.181.10.72
-  port: 50448
+  port: 50444
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
 - name: '🇭🇰香港HY1-1000M专线 #2'
   type: hysteria2
   server: 45.196.221.231
-  port: 51354
+  port: 51228
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   sni: iosapps.itunes.apple.com
   skip-cert-verify: false
@@ -2048,8 +1419,26 @@ proxies:
   client-fingerprint: ios
   servername: swdist.apple.com
   flow: xtls-rprx-vision
-- type: hysteria
+- type: vless
   name: 🇺🇸_US_美国_IPV4
+  server: 172.235.32.253
+  port: 443
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: hysteria
+  name: 🇺🇸_US_美国_IPV4 (2)
   server: 137.175.82.42
   port: 20022
   password: dongtaiwang.com
@@ -2073,7 +1462,25 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
 - type: vless
-  name: 🇺🇸_US_美国_IPV4 (2)
+  name: 🇺🇸_US_美国_IPV4 (3)
+  server: 172.236.231.45
+  port: 443
+  uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
+    short-id: 8353867a
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: 🇺🇸_US_美国_IPV4 (4)
   server: 172.235.51.71
   port: 443
   uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
@@ -2090,17 +1497,16 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- type: hysteria2
-  name: 🇫🇷_FR_法国_IPV6
-  server: 2001:bc8:32d7:17b::10
-  port: 22000
-  password: dongtaiwang.com
+- type: anytls
+  name: 🇹🇼_TW_台湾_IPV4 (2)
+  server: a54ge.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   tls: true
-  servername: www.microsoft.com
-  sni: www.microsoft.com
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
   skip-cert-verify: true
-  alpn:
-  - h3
+  client-fingerprint: chrome
 - type: anytls
   name: 🇭🇰_HK_香港_IPV4
   server: 5641sdds.df6h451rh.xin
@@ -2111,8 +1517,17 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
   client-fingerprint: chrome
+- type: anytls
+  name: 🇭🇰_HK_香港_IPV4 (2)
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (3)
+  name: 🇺🇸_US_美国_IPV4 (5)
   server: 137.175.82.41
   port: 20022
   password: dongtaiwang.com
@@ -2126,7 +1541,7 @@ proxies:
   down: '55'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (4)
+  name: 🇺🇸_US_美国_IPV4 (6)
   server: 38.6.222.132
   port: 11008
   password: dongtaiwang.com
@@ -2140,7 +1555,7 @@ proxies:
   down: '55'
   auth-str: dongtaiwang.com
 - type: hysteria
-  name: 🇺🇸_US_美国_IPV4 (5)
+  name: 🇺🇸_US_美国_IPV4 (7)
   server: 38.6.222.131
   port: 11008
   password: dongtaiwang.com
@@ -2153,21 +1568,6 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- type: vmess
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
 - type: hysteria
   name: 🇫🇷_FR_法国_IPV4
   server: 62.210.124.132
@@ -2183,7 +1583,7 @@ proxies:
   down: '55'
   auth-str: dongtaiwang.com
 - type: vless
-  name: 🇺🇸_US_美国_IPV4 (6)
+  name: 🇺🇸_US_美国_IPV4 (8)
   server: 172.236.241.130
   port: 443
   uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
@@ -2200,15 +1600,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- type: hysteria2
-  name: 🇺🇸_US_美国_IPV4 (7)
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.2fa.cat
-  tls: true
-  servername: xship.top
-  sni: xship.top
-  skip-cert-verify: true
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
@@ -2226,7 +1617,7 @@ proxies:
     headers:
       Host: guanwang.awsno.com
 - type: vmess
-  name: 🇺🇸_US_美国_IPV4 (8)
+  name: 🇺🇸_US_美国_IPV4 (9)
   server: 104.18.42.163
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
@@ -2272,15 +1663,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- type: anytls
-  name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
-  server: sdf65h46wr.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: images.ctfassets.net
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 - type: ss
   name: 🇮🇹_IT_意大利_IPV4
   server: 202.50.253.27
@@ -2353,13 +1735,6 @@ proxies:
   cipher: aes-256-gcm
   tls: false
   skip-cert-verify: false
-- name: 🇺🇸_US_美国_IPV4 (7
-  type: hysteria2
-  server: https
-  port: 443
-  password: ''
-  sni: xship.top
-  skip-cert-verify: true
 - name: end-gfw-sg3-VLESS
   type: vless
   server: 54.254.143.44
@@ -3898,95 +3273,6 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 🇻🇳VN
-  - 'Traffic流量使用详情: 2.47 GB | 400 GB'
-  - 日本实验性 IEPL 专线 1
-  - 新加坡实验性 IEPL 专线 1
-  - 美国实验性 IEPL 专线 1
-  - 香港高级 IEPL 专线 1
-  - 香港高级 IEPL 专线 2
-  - 香港高级 IEPL 专线 3
-  - 日本高级 IEPL 专线 1
-  - 日本高级 IEPL 专线 2
-  - 日本高级 IEPL 专线 3
-  - 新加坡高级 IEPL 专线 1
-  - 新加坡高级 IEPL 专线 2
-  - 新加坡高级 IEPL 专线 3
-  - 台湾高级 IEPL 专线 1
-  - 台湾高级 IEPL 专线 2
-  - 台湾高级 IEPL 专线 3
-  - 美国高级 IEPL 专线 1
-  - 美国高级 IEPL 专线 2
-  - 美国高级 IEPL 专线 3
-  - 香港标准 IEPL 专线 1
-  - 香港标准 IEPL 专线 2
-  - 香港标准 IEPL 专线 3
-  - 香港标准 IEPL 专线 4
-  - 香港标准 IEPL 专线 5
-  - 香港标准 IEPL 专线 6
-  - 香港标准 IEPL 专线 7
-  - 香港标准 IEPL 专线 8
-  - 日本标准 IEPL 专线 1
-  - 日本标准 IEPL 专线 2
-  - 日本标准 IEPL 专线 3
-  - 日本标准 IEPL 专线 4
-  - 日本标准 IEPL 专线 5
-  - 日本标准 IEPL 专线 6
-  - 日本标准 IEPL 专线 7
-  - 日本标准 IEPL 专线 8
-  - 新加坡标准 IEPL 专线 1
-  - 新加坡标准 IEPL 专线 2
-  - 新加坡标准 IEPL 专线 3
-  - 新加坡标准 IEPL 专线 4
-  - 新加坡标准 IEPL 专线 5
-  - 新加坡标准 IEPL 专线 6
-  - 新加坡标准 IEPL 专线 7
-  - 新加坡标准 IEPL 专线 8
-  - 台湾标准 IEPL 专线 1
-  - 台湾标准 IEPL 专线 2
-  - 台湾标准 IEPL 专线 3
-  - 美国标准 IEPL 专线 1
-  - 美国标准 IEPL 专线 2
-  - 美国标准 IEPL 专线 3
-  - 美国标准 IEPL 专线 4
-  - 美国标准 IEPL 专线 5
-  - 美国标准 IEPL 专线 6
-  - 美国标准 IEPL 专线 7
-  - 美国标准 IEPL 专线 8
-  - 摩尔多瓦标准 IEPL 专线 1
-  - 乌克兰标准 IEPL 专线 1
-  - 意大利标准 IEPL 专线 1
-  - 匈牙利标准 IEPL 专线 1
-  - 西班牙标准 IEPL 专线 1
-  - 土耳其标准 IEPL 专线 1
-  - 德国标准 IEPL 专线 1
-  - 德国标准 IEPL 专线 2
-  - 英国标准 IEPL 专线 1
-  - 英国标准 IEPL 专线 2
-  - 荷兰标准 IEPL 专线 1
-  - 荷兰标准 IEPL 专线 2
-  - 法国标准 IEPL 专线 1
-  - 法国标准 IEPL 专线 2
-  - 加拿大标准 IEPL 专线 1
-  - 加拿大标准 IEPL 专线 2
-  - 阿根廷标准 IEPL 专线 1
-  - 巴西标准 IEPL 专线 1
-  - 智利标准 IEPL 专线 1
-  - 澳大利亚标准 IEPL 专线 1
-  - 新西兰标准 IEPL 专线 1
-  - 韩国标准 IEPL 专线 1
-  - 韩国标准 IEPL 专线 2
-  - 印尼标准 IEPL 专线 1
-  - 泰国标准 IEPL 专线 1
-  - 越南标准 IEPL 专线 1
-  - 印度标准 IEPL 专线 1
-  - 巴基斯坦标准 IEPL 专线 1
-  - 以色列标准 IEPL 专线 1
-  - 阿联酋标准 IEPL 专线 1
-  - 菲律宾标准 IEPL 专线 1
-  - 马来西亚标准 IEPL 专线 1
-  - 埃及标准 IEPL 专线 1
-  - 尼日利亚标准 IEPL 专线 1
   - 剩余流量：0
   - 🇺🇸美国HY2轻量-小火箭也能用HY
   - 🇺🇸美国HY4神速-1000M
@@ -4122,22 +3408,22 @@ proxy-groups:
   - 🇳🇬NG01 / 3.0x🌟
   - 🇵🇭PH01 / 2.0x
   - 🇺🇸_US_美国_IPV4
-  - 🇹🇼_TW_台湾_IPV4
   - 🇺🇸_US_美国_IPV4 (2)
-  - 🇫🇷_FR_法国_IPV6
-  - 🇭🇰_HK_香港_IPV4
+  - 🇹🇼_TW_台湾_IPV4
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
+  - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇭🇰_HK_香港_IPV4
+  - 🇭🇰_HK_香港_IPV4 (2)
   - 🇺🇸_US_美国_IPV4 (5)
-  - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (6)
   - 🇺🇸_US_美国_IPV4 (7)
-  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇫🇷_FR_法国_IPV4
   - 🇺🇸_US_美国_IPV4 (8)
+  - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 🇺🇸_US_美国_IPV4 (9)
   - '@DeltaKroneckerGithub_3021_IPV4'
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - 🇮🇹_IT_意大利_IPV4
   - 🇮🇹_IT_意大利_IPV4 (2)
   - 🇮🇹_IT_意大利_IPV4 (3)
@@ -4147,7 +3433,6 @@ proxy-groups:
   - 🇮🇹_IT_意大利_IPV4 (7)
   - 🇮🇹_IT_意大利_IPV4 (8)
   - 🇮🇹_IT_意大利_IPV4 (9)
-  - 🇺🇸_US_美国_IPV4 (7
   - end-gfw-sg3-VLESS
   - DE HY2-01 | free-nodes
   - 未知 HY2-02 | free-nodes
