@@ -3,95 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 🇺🇸 美国 32 Akamai Technologies Inc.√
-  type: vless
-  server: 172.233.129.172
-  port: 443
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 06 Akamai Technologies Inc.√
-  type: vless
-  server: 172.236.241.130
-  port: 443
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 02 Akamai Technologies Inc.√
-  type: vless
-  server: 172.235.51.71
-  port: 443
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇫🇮FI_1|1.9MB/s
-  type: vless
-  server: 107.150.93.52
-  port: 443
-  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: 30b206c7.ferrin.uk
-- name: 🇩🇪DE_8|1.3MB/s
-  type: ss
-  server: 3.76.103.60
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪DE_39|1.1MB/s
-  type: ss
-  server: 8.220.90.125
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱NL_16|1.6MB/s
-  type: vless
-  server: 185.134.203.106
-  port: 443
-  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: api.vk.me
-  flow: xtls-rprx-vision
-- name: 🇮🇹IT_2|1.9MB/s
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: glyphs.larchstatic.com
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_37|1.1MB/s
-  type: vmess
-  server: 43.173.67.42
-  port: 47116
-  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
 - name: 剩余流量：697.61 GB
   type: vless
   server: my-kajang-01.822997.xyz
@@ -180,6 +91,218 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: CA-Toronto-h-622318320-epcm
+  type: http
+  server: 206.223.183.16
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: NO-Oslo-h-923820313-mtbd
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_c570b3e5-zone-isp_proxy1-ip-109.238.203.133
+  password: 0ze683s1spvu
+  tls: true
+- name: DE-Nuremberg-9699412-mwap
+  type: http
+  server: 159.69.94.125
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-81993521-mted
+  type: http
+  server: 138.199.35.213
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: DE-Frankfurt am Main-8173154-mwrr
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: US-New York-h-817148-mdep
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.48.4
+  password: r8rv5cfp013l
+  tls: true
+- name: US-Salt Lake City-h-112187-mdpw
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-92.112.18.71
+  password: 8ad5eunh3y35
+  tls: true
+- name: US-Dallas-h-81710-mpme
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_abf25eb5-zone-isp_proxy1-ip-178.171.0.8
+  password: bpgraj9z921o
+  tls: true
+- name: US-Los Angeles-81993521-mtew
+  type: http
+  server: 138.199.35.214
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-81993520-mmdc
+  type: http
+  server: 138.199.35.207
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: MX-Mexico City-19416420-memw
+  type: socks5
+  server: 94.194.164.203
+  port: 62000
+  username: rVkkraqT
+  password: 2j7CCZQb
+- name: US-New York-h-2041822-mtct
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2753e1ae-zone-isp_proxy1-ip-31.204.18.224
+  password: f3chlrh358g2
+  tls: true
+- name: DE-Frankfurt am Main-8173154-mewb
+  type: http
+  server: 158.173.154.4
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: US-Los Angeles-81993521-mmee
+  type: http
+  server: 138.199.35.219
+  port: 9002
+  username: 'null'
+  password: None
+  tls: true
+  skip-cert-verify: true
+- name: US-New York-h-84621625-mpmc
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_8ac929c0-zone-isp_proxy1-ip-158.46.216.253
+  password: btydisbq7eeq
+  tls: true
+- name: PH-Manila-81712323-mpae
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
+  password: 8ajed28p064z
+  tls: true
+- name: US-Springfield-h-17716216-mdmb
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2285d03b-zone-isp_proxy1-ip-161.77.162.166
+  password: 467ze9ytmwif
+  tls: true
+- name: US-Chicago-21918711-mabt
+  type: http
+  server: 162.191.87.112
+  port: 8443
+  tls: true
+  sni: 162.191.87.112
+  skip-cert-verify: true
+- name: DE-Frankfurt am Main-8173154-mwaw
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  tls: true
+  sni: 158.173.154.1
+  skip-cert-verify: true
+- name: PL-Warsaw-h-125234-mcmw
+  type: vless
+  server: 153.56.231.249
+  port: 443
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  servername: b1fca7g.pl11.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
+  reality-opts:
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: 761e084bfa7e0c78
+- name: US-Seattle-1457212-embp
+  type: http
+  server: 45.145.72.122
+  port: 8443
+  tls: true
+  skip-cert-verify: true
+- name: IT-Milan-17411815-metr
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: HK-Hong Kong-h-2421921-mmte
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: HK-Hong Kong-9282423-mtpr
+  type: http
+  server: 119.28.24.235
+  port: 3128
+  tls: true
+  skip-cert-verify: true
+- name: JP-Tokyo-1361044-mmeb
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+- name: JP-Tokyo-13610423-mmdt
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: KR-Suwon-11694611-mmmb
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: KR-Chuncheon-26923022-mtpb
+  type: http
+  server: 152.69.230.221
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: SG-Singapore-80225-mmrr
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+- name: SG-Singapore-4261392-mebp
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: 剩余流量：377.78+GB
+  type: vless
+  server: my-Kajang-01.822997.xyz
+  port: 50022
+  uuid: 31860780-52e5-4778-883f-899b6a478a0e
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: apple.com
+  flow: xtls-rprx-vision
 - name: 瑞典 V2CROSS.COM
   type: vmess
   server: 185.146.173.82
@@ -1180,6 +1303,16 @@ proxies:
     path: /c54a815e676d9acc
     headers:
       Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: AE阿拉伯(v2clash.blog 2026-12.3更新
+  type: vless
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: glyphs.larchstatic.com
+  flow: xtls-rprx-vision
 - name: US美国(v2clash.blog 2026-12.3更新
   type: vless
   server: 7.02o.ccwu.cc
@@ -1267,15 +1400,6 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 🇺🇸 美国 32 Akamai Technologies Inc.√
-  - 🇺🇸 美国 06 Akamai Technologies Inc.√
-  - 🇺🇸 美国 02 Akamai Technologies Inc.√
-  - 🇫🇮FI_1|1.9MB/s
-  - 🇩🇪DE_8|1.3MB/s
-  - 🇩🇪DE_39|1.1MB/s
-  - 🇳🇱NL_16|1.6MB/s
-  - 🇮🇹IT_2|1.9MB/s
-  - 🇺🇸US_37|1.1MB/s
   - 剩余流量：697.61 GB
   - 🇺🇸 美国 11 @
   - 🇯🇵 日本 05 @
@@ -1283,6 +1407,37 @@ proxy-groups:
   - '🇯🇵 日本 05 @ #2'
   - 🇯🇵 日本 04 @
   - 🇺🇸 美国 18 @
+  - CA-Toronto-h-622318320-epcm
+  - NO-Oslo-h-923820313-mtbd
+  - DE-Nuremberg-9699412-mwap
+  - US-Los Angeles-81993521-mted
+  - DE-Frankfurt am Main-8173154-mwrr
+  - US-New York-h-817148-mdep
+  - US-Salt Lake City-h-112187-mdpw
+  - US-Dallas-h-81710-mpme
+  - US-Los Angeles-81993521-mtew
+  - US-Los Angeles-81993520-mmdc
+  - MX-Mexico City-19416420-memw
+  - US-New York-h-2041822-mtct
+  - DE-Frankfurt am Main-8173154-mewb
+  - US-Los Angeles-81993521-mmee
+  - US-New York-h-84621625-mpmc
+  - PH-Manila-81712323-mpae
+  - US-Springfield-h-17716216-mdmb
+  - US-Chicago-21918711-mabt
+  - DE-Frankfurt am Main-8173154-mwaw
+  - PL-Warsaw-h-125234-mcmw
+  - US-Seattle-1457212-embp
+  - IT-Milan-17411815-metr
+  - HK-Hong Kong-h-2421921-mmte
+  - HK-Hong Kong-9282423-mtpr
+  - JP-Tokyo-1361044-mmeb
+  - JP-Tokyo-13610423-mmdt
+  - KR-Suwon-11694611-mmmb
+  - KR-Chuncheon-26923022-mtpb
+  - SG-Singapore-80225-mmrr
+  - SG-Singapore-4261392-mebp
+  - 剩余流量：377.78+GB
   - 瑞典 V2CROSS.COM
   - '瑞典 V2CROSS.COM #2'
   - 美国 CloudFlare节点
@@ -1382,6 +1537,7 @@ proxy-groups:
   - NL荷兰(v2clash.blog 2026-12.2更新
   - 'US美国(v2clash.blog 2026-12.2更新 #3'
   - 'US美国(v2clash.blog 2026-12.2更新 #4'
+  - AE阿拉伯(v2clash.blog 2026-12.3更新
   - US美国(v2clash.blog 2026-12.3更新
   - NL荷兰(v2clash.blog 2026-12.3更新
   - 'US美国(v2clash.blog 2026-12.3更新 #2'
