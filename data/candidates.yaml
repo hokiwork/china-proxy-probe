@@ -3,16 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 剩余流量：697.61 GB
-  type: vless
-  server: my-kajang-01.822997.xyz
-  port: 50022
-  uuid: 31860780-52e5-4778-883f-899b6a478a0e
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: apple.com
-  flow: xtls-rprx-vision
 - name: 🇺🇸 美国 11 @
   type: vless
   server: 172.235.32.253
@@ -91,211 +81,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: TH-Bangkok-22041513-ttns
-  type: socks5
-  server: 192.204.15.135
-  port: 42000
-  username: X3s3JteD
-  password: mpbK00Pl
-- name: US-Columbia-14222917-ttxr
-  type: http
-  server: 24.142.229.178
-  port: 8090
-  tls: true
-  skip-cert-verify: true
-- name: NL-Amsterdam-150359-ttqt
-  type: http
-  server: 89.150.35.94
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: NL-Amsterdam-5231991-tenj
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-- name: IL-Tel Aviv-h-90771-tttr
-  type: http
-  server: 62.90.77.30
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: TH-Huai Khwang-31416420-ttlr
-  type: socks5
-  server: 103.14.164.202
-  port: 42000
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: US-Los Angeles-81993520-ttri
-  type: http
-  server: 138.199.35.200
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: HK-Tsing Yi-285532-tljj
-  type: http
-  server: fan.240104.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: fan.240104.xyz
-  skip-cert-verify: true
-- name: PH-Manila-h-4104410-txne
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-194.104.4.100
-  password: 8ajed28p064z
-  tls: true
-- name: US-Denver-h-108220-teti
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-91.108.220.3
-  password: 8h8yiwjh7k1k
-  tls: true
-- name: VN-Quận Bốn-h-1133225-tten
-  type: socks5
-  server: 221.133.22.51
-  port: 62000
-  username: KUs4xRXd
-  password: 480w0Yy4
-- name: US-Dallas-h-8444916-tsiq
-  type: anytls
-  server: signal.lovehk.xyz
-  port: 443
-  password: b7258092-f3c8-4e60-84a0-4277f8f50141
-  udp: true
-  sni: signal.lovehk.xyz
-- name: FR-La Jarrie-6425515-ttrr
-  type: http
-  server: 82.64.255.151
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: DE-Frankfurt am Main-8173154-tttx
-  type: http
-  server: 158.173.154.3
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: DE-Frankfurt am Main-31231932-qrli
-  type: ss
-  server: 47.254.149.88
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: TH-Bangkok-471524-ttlq
-  type: socks5
-  server: 82.47.152.44
-  port: 42000
-  username: userLjVB
-  password: Ks4Iab43
-- name: US-Los Angeles-81993520-tter
-  type: http
-  server: 138.199.35.207
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: US-Dallas-h-8171421-qtsn
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_7e12b5a5-zone-isp_proxy1-ip-178.171.4.212
-  password: h3cybj4602ww
-  tls: true
-  sni: brd.superproxy.io
-- name: NL-Amsterdam-3978815-tinn
-  type: http
-  server: 103.97.88.154
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 103.97.88.154
-  skip-cert-verify: true
-- name: TH-Bangkok-96613623-ttls
-  type: socks5
-  server: 109.66.136.234
-  port: 62000
-  username: r3ZzP8WW
-  password: zdnivBaI
-- name: NL-Amsterdam-32331276-tnrn
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: TW-Dacun-h-125218315-tsen
-  type: anytls
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-- name: US-Los Angeles-81993521-tttj
-  type: http
-  server: 138.199.35.219
-  port: 9002
-  username: 'null'
-  password: None
-  tls: true
-  skip-cert-verify: true
-- name: JP-Tokyo-1372379-texj
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  tls: true
-  sni: fan.571589.xyz
-  skip-cert-verify: true
-- name: JP-Shibuya City-h-31227424-tees
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-- name: KR-Chuncheon-26923022-trre
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: SG-Singapore-80225-ttnr
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: SG-Singapore-4261392-tqlx
-  type: http
-  server: 154.26.139.24
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: 剩余流量：323.04+GB
-  type: vless
-  server: my-Kajang-01.822997.xyz
-  port: 50022
-  uuid: 31860780-52e5-4778-883f-899b6a478a0e
-  network: tcp
-  tls: true
-  client-fingerprint: safari
-  servername: apple.com
-  flow: xtls-rprx-vision
 - name: end-gfw-sg3-VLESS
   type: vless
   server: 13.229.226.96
@@ -448,47 +233,47 @@ proxies:
     path: /?BIA_TELEGRAM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 3.36.119.66
+  server: 43.201.247.1
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: skdosirak.naviyam.co.kr
+  servername: admin.miriorder.co.kr
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 3.36.119.66
+  server: 43.201.247.1
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 3.36.119.66
+  server: 43.201.247.1
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 54.255.247.169
+  server: 13.229.225.124
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: admin.sw-nova.com
+  servername: trdopscenter.sg
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.255.247.169
+  server: 13.229.225.124
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.255.247.169
+  server: 13.229.225.124
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1518,6 +1303,15 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: dey.lnmarketplace.net
+- name: US美国(v2clash.blog 2026-11.14更新
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 5d0319t.nl7.h1clayd.click
 - name: CA加拿大(v2clash.blog 2026-11.14更新
   type: vless
   server: 104.18.162.1
@@ -1546,7 +1340,7 @@ proxies:
   client-fingerprint: chrome
   servername: 7aa271t.es1.h1clayd.click
   flow: xtls-rprx-vision
-- name: US美国(v2clash.blog 2026-11.14更新
+- name: 'US美国(v2clash.blog 2026-11.14更新 #2'
   type: vless
   server: 2a14:3f87:f001:46::a
   port: 443
@@ -2417,6 +2211,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: bdc5a0t.lt3.h1clayd.click
+- name: 塞舌尔(v2clash.blog 2026-12.5更新
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: api-v1-6b10251e.vmagnum.win
+  flow: xtls-rprx-vision
 - name: 'US美国(v2clash.blog 2026-12.5更新 #3'
   type: vless
   server: 172.66.0.172
@@ -2434,42 +2238,12 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 剩余流量：697.61 GB
   - 🇺🇸 美国 11 @
   - 🇯🇵 日本 05 @
   - 🇯🇵 日本 07 @
   - '🇯🇵 日本 05 @ #2'
   - 🇯🇵 日本 04 @
   - 🇺🇸 美国 18 @
-  - TH-Bangkok-22041513-ttns
-  - US-Columbia-14222917-ttxr
-  - NL-Amsterdam-150359-ttqt
-  - NL-Amsterdam-5231991-tenj
-  - IL-Tel Aviv-h-90771-tttr
-  - TH-Huai Khwang-31416420-ttlr
-  - US-Los Angeles-81993520-ttri
-  - HK-Tsing Yi-285532-tljj
-  - PH-Manila-h-4104410-txne
-  - US-Denver-h-108220-teti
-  - VN-Quận Bốn-h-1133225-tten
-  - US-Dallas-h-8444916-tsiq
-  - FR-La Jarrie-6425515-ttrr
-  - DE-Frankfurt am Main-8173154-tttx
-  - DE-Frankfurt am Main-31231932-qrli
-  - TH-Bangkok-471524-ttlq
-  - US-Los Angeles-81993520-tter
-  - US-Dallas-h-8171421-qtsn
-  - NL-Amsterdam-3978815-tinn
-  - TH-Bangkok-96613623-ttls
-  - NL-Amsterdam-32331276-tnrn
-  - TW-Dacun-h-125218315-tsen
-  - US-Los Angeles-81993521-tttj
-  - JP-Tokyo-1372379-texj
-  - JP-Shibuya City-h-31227424-tees
-  - KR-Chuncheon-26923022-trre
-  - SG-Singapore-80225-ttnr
-  - SG-Singapore-4261392-tqlx
-  - 剩余流量：323.04+GB
   - end-gfw-sg3-VLESS
   - end-gfw-sg33-VLESS
   - JP VMESS-02 | free-nodes
@@ -2596,10 +2370,11 @@ proxy-groups:
   - 🇫🇷FR_31|413KB/s|A001-260618 [f8001c607ba2
   - 🇫🇷FR_18|816KB/s|M003-260806 [fa4bd65e9d51
   - DE德国(v2clash.blog 2026-11.14更新
+  - US美国(v2clash.blog 2026-11.14更新
   - CA加拿大(v2clash.blog 2026-11.14更新
   - NL荷兰(v2clash.blog 2026-11.14更新
   - JP日本(v2clash.blog 2026-11.14更新
-  - US美国(v2clash.blog 2026-11.14更新
+  - 'US美国(v2clash.blog 2026-11.14更新 #2'
   - NL荷兰(v2clash.blog 2026-11.16更新
   - US美国(v2clash.blog 2026-11.16更新
   - GB英国(v2clash.blog 2026-11.17更新
@@ -2684,6 +2459,7 @@ proxy-groups:
   - DE德国(v2clash.blog 2026-12.5更新
   - 'DE德国(v2clash.blog 2026-12.5更新 #2'
   - 立陶宛(v2clash.blog 2026-12.5更新
+  - 塞舌尔(v2clash.blog 2026-12.5更新
   - 'US美国(v2clash.blog 2026-12.5更新 #3'
 rules:
 - MATCH,PROBE
