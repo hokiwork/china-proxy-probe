@@ -81,6 +81,13 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: Geto-Hy2-62315
+  type: hysteria2
+  server: 87.86.94.121
+  port: 62315
+  password: GINMlzqF714JjlUQCjeh1i4i
+  sni: 87.86.94.121
+  skip-cert-verify: true
 - name: end-gfw-sg3-VLESS
   type: vless
   server: 13.229.226.96
@@ -233,47 +240,47 @@ proxies:
     path: /?BIA_TELEGRAM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 43.201.247.1
+  server: 43.201.35.76
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: admin.miriorder.co.kr
+  servername: suhangbe.com
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 43.201.247.1
+  server: 43.201.35.76
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 43.201.247.1
+  server: 43.201.35.76
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 13.229.225.124
+  server: 47.128.242.185
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: trdopscenter.sg
+  servername: helpdesk.staging.primelectric.ph
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 13.229.225.124
+  server: 47.128.242.185
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 13.229.225.124
+  server: 47.128.242.185
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1294,7 +1301,7 @@ proxies:
     path: /fp=chrome
     headers:
       Host: vp21.cc.cd
-- name: DE德国(v2clash.blog 2026-11.14更新
+- name: NL荷兰(v2clash.blog 2026-11.16更新
   type: vless
   server: dey.lnmarketplace.net
   port: 443
@@ -1302,54 +1309,16 @@ proxies:
   network: xhttp
   tls: true
   client-fingerprint: chrome
-  servername: dey.lnmarketplace.net
-- name: US美国(v2clash.blog 2026-11.14更新
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 5d0319t.nl7.h1clayd.click
-- name: CA加拿大(v2clash.blog 2026-11.14更新
-  type: vless
-  server: 104.18.162.1
-  port: 8443
-  uuid: 1662f377-776b-4e49-90d6-dd5b2c7920c8
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: 3m.818567.xyz
-- name: NL荷兰(v2clash.blog 2026-11.14更新
-  type: vless
-  server: api.ferrin.uk
-  port: 443
-  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7d1a74fd.ferrin.uk
-- name: JP日本(v2clash.blog 2026-11.14更新
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-11.14更新 #2'
+- name: 'NL荷兰(v2clash.blog 2026-11.16更新 #2'
   type: vless
   server: 2a14:3f87:f001:46::a
   port: 443
   uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
   network: xhttp
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   servername: dey.lnmarketplace.net
-- name: NL荷兰(v2clash.blog 2026-11.16更新
+- name: 'NL荷兰(v2clash.blog 2026-11.16更新 #3'
   type: vless
   server: 104.171.135.229
   port: 443
@@ -1427,6 +1396,15 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: 717252g.nl8.h1clayd.click
+- name: SG新加坡(v2clash.blog 2026-11.17更新
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 5d0319t.nl7.h1clayd.click
 - name: 立陶宛(v2clash.blog 2026-11.18更新
   type: vless
   server: 84.32.54.237
@@ -1483,6 +1461,16 @@ proxies:
   network: tcp
   tls: false
   client-fingerprint: chrome
+- name: 塞舌尔(v2clash.blog 2026-11.19更新
+  type: vless
+  server: 196.196.149.80
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 7aa271t.es1.h1clayd.click
+  flow: xtls-rprx-vision
 - name: 西班牙(v2clash.blog 2026-11.19更新
   type: vless
   server: 196.245.52.187
@@ -1641,6 +1629,15 @@ proxies:
     path: /stream/updates/a66d7902
     headers:
       Host: neplay603.gangtype.com
+- name: HK香港(v2clash.blog 2026-11.23更新
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: 7d1a74fd.ferrin.uk
 - name: US美国(v2clash.blog 2026-11.23更新
   type: vless
   server: 13.143.187.220
@@ -2234,6 +2231,62 @@ proxies:
     path: /
     headers:
       Host: wallweb-4r0.pages.dev
+- name: CA加拿大(v2clash.blog 2026-12.6更新
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: v1n4.11676767.xyz
+  ws-opts:
+    path: /pdf/out.html
+    headers:
+      Host: v1n4.11676767.xyz
+- name: RU俄罗斯(v2clash.blog 2026-12.6更新
+  type: vless
+  server: 176.114.83.147
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
+- name: 西班牙(v2clash.blog 2026-12.6更新
+  type: vless
+  server: 196.196.149.18
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 4935e4t.de25.h1clayd.click
+  flow: xtls-rprx-vision
+- name: 'CA加拿大(v2clash.blog 2026-12.6更新 #2'
+  type: vless
+  server: 162.159.198.1
+  port: 443
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: v6-95o.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: v6-95o.pages.dev
+- name: DE德国(v2clash.blog 2026-12.6更新
+  type: trojan
+  server: 152.89.106.156
+  port: 2087
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
 proxy-groups:
 - name: PROBE
   type: select
@@ -2244,6 +2297,7 @@ proxy-groups:
   - '🇯🇵 日本 05 @ #2'
   - 🇯🇵 日本 04 @
   - 🇺🇸 美国 18 @
+  - Geto-Hy2-62315
   - end-gfw-sg3-VLESS
   - end-gfw-sg33-VLESS
   - JP VMESS-02 | free-nodes
@@ -2369,13 +2423,9 @@ proxy-groups:
   - 🇭🇰HK_2|112KB/s|M003-260806 [f6367e202ba9
   - 🇫🇷FR_31|413KB/s|A001-260618 [f8001c607ba2
   - 🇫🇷FR_18|816KB/s|M003-260806 [fa4bd65e9d51
-  - DE德国(v2clash.blog 2026-11.14更新
-  - US美国(v2clash.blog 2026-11.14更新
-  - CA加拿大(v2clash.blog 2026-11.14更新
-  - NL荷兰(v2clash.blog 2026-11.14更新
-  - JP日本(v2clash.blog 2026-11.14更新
-  - 'US美国(v2clash.blog 2026-11.14更新 #2'
   - NL荷兰(v2clash.blog 2026-11.16更新
+  - 'NL荷兰(v2clash.blog 2026-11.16更新 #2'
+  - 'NL荷兰(v2clash.blog 2026-11.16更新 #3'
   - US美国(v2clash.blog 2026-11.16更新
   - GB英国(v2clash.blog 2026-11.17更新
   - 'GB英国(v2clash.blog 2026-11.17更新 #2'
@@ -2383,12 +2433,14 @@ proxy-groups:
   - US美国(v2clash.blog 2026-11.17更新
   - 'JP日本(v2clash.blog 2026-11.17更新 #2'
   - 'US美国(v2clash.blog 2026-11.17更新 #2'
+  - SG新加坡(v2clash.blog 2026-11.17更新
   - 立陶宛(v2clash.blog 2026-11.18更新
   - GB英国mibei77.com 米贝节点分享)(v2clash.blog 2026-11.18更新
   - DE德国(v2clash.blog 2026-11.18更新
   - FR法国(v2clash.blog 2026-11.18更新
   - 尼日利亚(v2clash.blog 2026-11.18更新
   - JP日本(v2clash.blog 2026-11.18更新
+  - 塞舌尔(v2clash.blog 2026-11.19更新
   - 西班牙(v2clash.blog 2026-11.19更新
   - SG新加坡(v2clash.blog 2026-11.19更新
   - US美国(v2clash.blog 2026-11.19更新
@@ -2404,6 +2456,7 @@ proxy-groups:
   - TW台湾(v2clash.blog 2026-11.22更新
   - 'TW台湾(v2clash.blog 2026-11.22更新 #2'
   - NL荷兰(v2clash.blog 2026-11.23更新
+  - HK香港(v2clash.blog 2026-11.23更新
   - US美国(v2clash.blog 2026-11.23更新
   - 'US美国(v2clash.blog 2026-11.23更新 #2'
   - US美国(v2clash.blog 2026-11.24更新
@@ -2461,5 +2514,10 @@ proxy-groups:
   - 立陶宛(v2clash.blog 2026-12.5更新
   - 塞舌尔(v2clash.blog 2026-12.5更新
   - 'US美国(v2clash.blog 2026-12.5更新 #3'
+  - CA加拿大(v2clash.blog 2026-12.6更新
+  - RU俄罗斯(v2clash.blog 2026-12.6更新
+  - 西班牙(v2clash.blog 2026-12.6更新
+  - 'CA加拿大(v2clash.blog 2026-12.6更新 #2'
+  - DE德国(v2clash.blog 2026-12.6更新
 rules:
 - MATCH,PROBE
