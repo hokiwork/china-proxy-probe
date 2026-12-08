@@ -3,118 +3,413 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: Geto-Hy2-62315
-  type: hysteria2
-  server: 87.86.94.121
-  port: 62315
-  password: GINMlzqF714JjlUQCjeh1i4i
-  sni: 87.86.94.121
-  skip-cert-verify: true
-- name: end-gfw-sg3-VLESS
+- name: io.nnnr.me-cloudflare
   type: vless
-  server: 13.229.226.96
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
+  server: io.nnnr.me
+  port: 8443
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  network: ws
   tls: true
   client-fingerprint: chrome
-  servername: sg-sgp-16.skyapp.me
-  flow: xtls-rprx-vision
-- name: end-gfw-sg33-VLESS
+  servername: io.nnnr.me
+  ws-opts:
+    path: /
+    headers:
+      Host: io.nnnr.me
+- name: 🇺🇸 Bwh-US-LAX
   type: vless
-  server: 13.250.26.48
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.hunterguide.com.hk
-  flow: xtls-rprx-vision
-- name: JP VMESS-02 | free-nodes
-  type: vmess
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  port: 21583
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  alterId: 1
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-- name: 未知 VLESS-03 | free-nodes
-  type: vless
-  server: 196.196.148.227
+  server: 192.243.117.70
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 6d0d3ct.se5.h1clayd.shop
-- name: DE HY2-04 | free-nodes
-  type: hysteria2
-  server: api.live-weather.cloud
-  port: 42672
-  password: mGNjLC25Ma
-  sni: api.live-weather.cloud
-  skip-cert-verify: false
-- name: US VLESS-15 | free-nodes
-  type: vless
-  server: 104.160.44.254
-  port: 443
-  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: portal.citygrainla.com
-  flow: xtls-rprx-vision
-- name: US VLESS-16 | free-nodes
-  type: vless
-  server: 107.172.214.195
-  port: 443
-  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: academy.nvidia.com
-  flow: xtls-rprx-vision
-- name: HK VLESS-17 | free-nodes
-  type: vless
-  server: 152.175.6.229
-  port: 31884
-  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  uuid: 632e6d3c-4777-4d31-8472-97c0ed75e095
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: hk010.zestapp778.com
-- name: US VLESS-18 | free-nodes
+  servername: apps.apple.com
+  flow: xtls-rprx-vision
+- name: hhh-73a.pages.dev
   type: vless
-  server: swedenafteraventura.space
+  server: hhh-73a.pages.dev
   port: 443
-  uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
-  network: tcp
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  network: ws
   tls: true
   client-fingerprint: chrome
-  servername: swedenafteraventura.space
-  flow: xtls-rprx-vision
-- name: SG VLESS-19 | free-nodes
+  servername: hhh-73a.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: hhh-73a.pages.dev
+- name: 🇺🇸 美国 18
   type: vless
-  server: 43.163.112.174
+  server: 172.235.50.209
   port: 443
-  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
-  network: tcp
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  network: ws
   tls: true
   client-fingerprint: chrome
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-- name: 'end-gfw-sg3-VLESS #2'
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 13
   type: vless
-  server: 54.255.170.173
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  server: 45.63.127.213
+  port: 443
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 05
+  type: vless
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '🇯🇵 日本 05 #2'
+  type: vless
+  server: 139.162.91.235
+  port: 443
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 06
+  type: vless
+  server: 139.162.91.182
+  port: 443
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 美国 11
+  type: vless
+  server: 172.235.32.253
+  port: 443
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 07
+  type: vless
+  server: 139.162.91.247
+  port: 443
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 04
+  type: vless
+  server: 45.76.100.165
+  port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: itunes.apple.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[vless]🇭🇰Hong Kong 0.5×'
+  type: vless
+  server: 38.207.142.17
+  port: 443
+  uuid: 0a6c22cd-cd07-40a3-8069-bbefbb107d44
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: vivifi.me
+  servername: www.lovelive-anime.jp
   flow: xtls-rprx-vision
+- name: '[vless]🇸🇬Singapore 1.0× CF'
+  type: vless
+  server: 172.64.229.223
+  port: 443
+  uuid: 0a6c22cd-cd07-40a3-8069-bbefbb107d44
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: sg.airchess.online
+  ws-opts:
+    path: /
+    headers:
+      Host: sg.airchess.online
+- name: '[vless]🇺🇸Los Angeles-01 1.0×'
+  type: vless
+  server: 162.35.23.51
+  port: 443
+  uuid: 0a6c22cd-cd07-40a3-8069-bbefbb107d44
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: dl.google.com
+  flow: xtls-rprx-vision
+- name: xhttp vless TLS H1 🔀 s0 IP4/6
+  type: vless
+  server: s0.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s0.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s1 IP4/6
+  type: vless
+  server: s1.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s1.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s2 IP4/6
+  type: vless
+  server: s2.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s2.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s3 IP4/6
+  type: vless
+  server: s3.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s3.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s4 IP4/6
+  type: vless
+  server: s4.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s4.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s5 IP4/6
+  type: vless
+  server: s5.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s5.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s6 IP4/6
+  type: vless
+  server: s6.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s6.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s7 IP4/6
+  type: vless
+  server: s7.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s7.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s8 IP4/6
+  type: vless
+  server: s8.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s8.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 s9 IP4/6
+  type: vless
+  server: s9.taiwan-3.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: s9.taiwan-3.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y0 IP4/6
+  type: vless
+  server: y0.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y0.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y1 IP4/6
+  type: vless
+  server: y1.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y1.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y2 IP4/6
+  type: vless
+  server: y2.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y2.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y3 IP4/6
+  type: vless
+  server: y3.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y3.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y4 IP4/6
+  type: vless
+  server: y4.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y4.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y6 IP4/6
+  type: vless
+  server: y6.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y6.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y5 IP4/6
+  type: vless
+  server: y5.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y5.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y7 IP4/6
+  type: vless
+  server: y7.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y7.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y8 IP4/6
+  type: vless
+  server: y8.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y8.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y9 IP4/6
+  type: vless
+  server: y9.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y9.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r0 IP4/6
+  type: vless
+  server: r0.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r0.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r1 IP4/6
+  type: vless
+  server: r1.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r1.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r2 IP4/6
+  type: vless
+  server: r2.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r2.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r3 IP4/6
+  type: vless
+  server: r3.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r3.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r4 IP4/6
+  type: vless
+  server: r4.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r4.xxd-8.ccwu.cc
+- name: xhttp vless TLS H1 🔀 r5 IP4/6
+  type: vless
+  server: r5.xxd-8.ccwu.cc
+  port: 443
+  uuid: 7f7170aa-567b-49d6-af23-9b9eec82a0bb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: r5.xxd-8.ccwu.cc
 - name: end-gfw-kr3-VLESS
   type: vless
   server: 3.35.206.90
@@ -160,1069 +455,101 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.leoshopping77.ir.
     path: /?BIA_TELEGRAM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)
-- name: end-gfw-kr64-VLESS
-  type: vless
-  server: 54.180.133.10
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: api-as.apivenue.com
-  flow: xtls-rprx-vision
-- name: end-gfw-kr64-HY2
+- name: DE HY2-01 | free-nodes
   type: hysteria2
-  server: 54.180.133.10
-  port: 443
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  sni: www.bing.com
+  server: credit.last-man-app.tokenized.name
+  port: 31506
+  password: 3ixaw517cxml1y9v
+  sni: credit.last-man-app.tokenized.name
   skip-cert-verify: true
-- name: end-gfw-kr64-SS
-  type: ss
-  server: 54.180.133.10
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: end-gfw-sg89-VLESS
-  type: vless
-  server: 52.77.252.163
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 13.212.7.57.nip.io
-  flow: xtls-rprx-vision
-- name: end-gfw-sg89-HY2
+- name: US HY2-02 | free-nodes
   type: hysteria2
-  server: 52.77.252.163
+  server: 84.32.54.215
   port: 443
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: end-gfw-sg89-SS
-  type: ss
-  server: 52.77.252.163
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: 🇺🇸US_3|74KB/s|B007-260618 [001a38056379]
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: ''
-    path: /cctv13.m3u8
-- name: 🇫🇷FR_33|623KB/s|M003-260806 [01411208eccf
-  type: vless
-  server: www.hcaptcha.com
-  port: 80
-  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.xoxid22463.workers.dev
-- name: 🇺🇸US_16|69KB/s|A004-260618 [044be024326f
-  type: vless
-  server: 67.209.184.133
-  port: 443
-  uuid: 96ebc166-565c-474f-9712-7990b55c368a
-  network: raw
-  tls: true
-  client-fingerprint: firefox
-  servername: www.bing.com
-  flow: xtls-rprx-vision
-- name: 🇩🇪DE_13|162KB/s|S004-260618 [04cdf1d1f34c
-  type: vless
-  server: render.com
-  port: 2087
-  uuid: 23b08c57-de3b-4486-ae6e-4256d6009260
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: hybo.ir
-- name: 🇫🇷FR_19|251KB/s|M003-260806 [05fad4fc6c87
-  type: vless
-  server: 172.67.163.0
-  port: 2053
-  uuid: d8a2ffbb-1c44-4e83-8a62-5e5fe79cc42a
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: edgetunnel-pages-di9.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: edgetunnel-pages-di9.pages.dev
-- name: ❓Other_2|310KB/s|M003-260806 [0bf4833f089e
-  type: ss
-  server: 5.188.181.201
-  port: 9005
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-- name: 🇺🇸US_7|108KB/s|M003-260806 [0c16db8a2818
-  type: vless
-  server: 166.0.25.92
-  port: 443
-  uuid: ea240abb-cbff-4250-a7e2-81fead273be4
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.amazon.com
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_15|253KB/s|B007-260618 [0ca93d163f59]
-  type: vmess
-  server: 172.67.152.183
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-  servername: vmess.lbw666.dpdns.org
-- name: 🇸🇬SG_1|378KB/s|M003-260806 [0d0c7c28e5b0
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ❓Other_5|259KB/s|M003-260806 [115ca2e001d5
-  type: ss
-  server: 38.114.120.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷FR_13|842KB/s|M003-260806 [119edfdb9f17
-  type: vless
-  server: www.speedtest.net
-  port: 2083
-  uuid: 9047219a-470f-4a3f-b319-1178ae1a3c87
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: floral-grass-aa1e.dianawpewpek1.workers.dev
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: floral-grass-aa1e.dianawpewpek1.workers.dev
-- name: '#🇩🇪DE_6|361KB/s|M003-260806 [11e521e1f63c'
-  type: hysteria2
-  server: 128.254.186.163
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-- name: 🇫🇷FR_21|552KB/s|M003-260806 [17f28580d260
-  type: vless
-  server: 104.16.148.244
-  port: 2087
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  network: ws
-  tls: true
-  client-fingerprint: random
-  servername: c7dabe95.proxy-978.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-- name: 🇺🇸US_14|74KB/s|M003-260806 [18b77acf60cb
-  type: vless
-  server: xray2-direct-mci1-fs-ce.freesocks.work
-  port: 443
-  uuid: d852d90f-12bb-40ed-966d-ca41ad99c21e
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: dl.google.com
-  flow: xtls-rprx-vision
-- name: 🇫🇷FR_28|903KB/s|M003-260806 [196ae4a4cc84
-  type: vless
-  server: 104.21.32.166
-  port: 443
-  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: pg.fm6dw.dpdns.org
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: pg.fm6dw.dpdns.org
-- name: 🇨🇦CA_2|211KB/s|C002-260622 [1dab58c8a043]
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: raw
-- name: ❓Other_15|76KB/s|A004-260618 [2626b5f54d88
-  type: hysteria2
-  server: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
-  port: 443
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  sni: da756a00-tlsio0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇫🇷FR_12|514KB/s|M003-260806 [268d908c0745
-  type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: b54d0b75-0f78-4251-a9bf-1bd559531184
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  servername: worker3.xerogo7967.workers.dev
-  ws-opts:
-    path: /JVfQVSkS4J96MY2Y
-    headers:
-      Host: worker3.xerogo7967.workers.dev
-- name: 🇫🇷FR_23|233KB/s|C002-260622 [2cc7fae1e236
-  type: vless
-  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: 🇺🇸US_6|270KB/s|A004-260618 [308eb6f605f5
-  type: vless
-  server: 169.40.42.35
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  network: raw
-  tls: true
-  client-fingerprint: chrome
-  servername: yahoo.com
-  flow: xtls-rprx-vision
-- name: 🇫🇷FR_16|213KB/s|B007-260618 [31a3a025644e
-  type: vless
-  server: 172.64.147.2
-  port: 443
-  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vltj.qzz.io
-  ws-opts:
-    path: /id-pusat
-    headers:
-      Host: vltj.qzz.io
-- name: 🇺🇸US_12|258KB/s|B007-260618 [31bf7da4ddb3
-  type: vless
-  server: 162.159.149.63
-  port: 443
-  uuid: 66969b2e-5e49-4750-9419-167d4bb64c07
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: wallweb11.wallwebc992h7.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb11.wallwebc992h7.workers.dev
-- name: ❓Other_3|256KB/s|A004-260618 [3239d9d609ed
-  type: ss
-  server: 82.38.31.206
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇫🇷FR_5|294KB/s|M003-260806 [333954494137
-  type: vless
-  server: 190.93.244.166
-  port: 2096
-  uuid: b2853d19-fada-44dc-8d44-967d1af122e0
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-  ws-opts:
-    path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
-    headers:
-      Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-- name: ❓Other_16|65KB/s|B007-260618 [35f7ae61c1e2
-  type: vless
-  server: 13.141.36.94
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: e293c7t.us3.h1clayd.click
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_18|227KB/s|M003-260806 [38104e44e814
-  type: hysteria2
-  server: 64.32.13.230
-  port: 443
-  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
-  sni: 0a2298d1-tm3mo0-0-1rfon.los.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇵🇱PL_3|306KB/s|A004-260618 [3942e8a6a4df
-  type: vless
-  server: 201.58.178.197
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: raw
-  tls: true
-  client-fingerprint: chrome
-  servername: lesson4.schoolpizorbz.xyz
-  flow: xtls-rprx-vision
-- name: ❓Other_11|246KB/s|M003-260806 [3b5afd08f475
-  type: hysteria2
-  server: 206.189.229.48
-  port: 443
-  password: YV1sd3tfCZngTtnvRmy7
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇩🇪DE_8|258KB/s|B007-260618 [3bb1157c85ce
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: hy.cksurge.ir
-- name: 🇺🇸US_13|294KB/s|M003-260806 [3f43d2b77111
-  type: vless
-  server: 172.64.150.18
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🇬🇧GB_3|331KB/s|M003-260806 [405aba4e2707
-  type: vless
-  server: 57.129.130.57
-  port: 52014
-  uuid: b30c54d5-315f-428c-80d0-83b4f423abb2
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-- name: 🇫🇷FR_29|768KB/s|B007-260618 [427417db817c
-  type: vless
-  server: substack.com
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: wallweb-4ez.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4ez.pages.dev
-- name: 🇭🇰HK_1|261KB/s|C002-260622 [4462ccf274d4
-  type: hysteria2
-  server: 202.146.222.174
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
-  skip-cert-verify: true
-- name: 🇨🇦CA_1|92KB/s|A004-260618 [478b2f668f0b
-  type: ss
-  server: 137.184.174.93
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: ❓Other_19|68KB/s|M003-260806 [48e336a84faa]
-  type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-  servername: vmess.lbw666.dpdns.org
-- name: 🇱🇻LV_3|249KB/s|X001-260618 [4b01c707f8ec
-  type: ss
-  server: 185.135.86.175
-  port: 9094
-  cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
-- name: 🇦🇪AE_1|192KB/s|T001-260618 [4bf1364a26d2
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: ❓Other_9|287KB/s|A004-260618 [4efd3af6e698]
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-- name: 🇳🇱NL_4|152KB/s|M003-260806 [521b1ac00072
-  type: ss
-  server: 108.181.122.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
-- name: 🇫🇷FR_6|351KB/s|R002-260618 [52b601841816
-  type: vless
-  server: saas.sin.fan
-  port: 2087
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vp3.1145678.xyz
-  ws-opts:
-    path: /new/comics
-    headers:
-      Host: vp3.1145678.xyz
-- name: 🇸🇬SG_2|146KB/s|A004-260618 [54304560eba2
-  type: hysteria2
-  server: 138.2.73.238
-  port: 50160
-  password: f87376e17da040ed04c9665ce8972930
-  sni: 138.2.73.238
-  skip-cert-verify: true
-- name: 🇫🇷FR_30|1.2MB/s|M003-260806 [556052479b3b
-  type: vless
-  server: 172.67.163.208
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-- name: 🇩🇪DE_11|292KB/s|M003-260806 [5645238f63fe
-  type: vless
-  server: 3e043ex.de40.h1clayd.shop
-  port: 443
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  network: xhttp
-  tls: true
-  client-fingerprint: edge
-  servername: 3e043ex.de40.h1clayd.shop
-- name: 🇩🇪DE_5|536KB/s [57b25a5893cc
-  type: vless
-  server: 147.45.42.73
-  port: 20443
-  uuid: fcbb9617-7b3c-4b21-8a91-a57350a75222
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-- name: 🇫🇷FR_10|1.9MB/s|C002-260622 [582842b477f8
-  type: vless
-  server: 104.18.47.161
-  port: 443
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: ahmad99hoseini.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: ahmad99hoseini.pages.dev
-- name: 🇫🇷FR_22|195KB/s|M003-260806 [58a0714f23af
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  ws-opts:
-    path: /9BozNyvQ8VdRvsYX?ed=2560
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-- name: ❓Other_13|256KB/s|T001-260618 [59ed3b13717e
-  type: vless
-  server: 104.21.70.21
-  port: 8080
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  servername: nautica-cff.kloningstrife002.workers.dev
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: 🇫🇷FR_8|436KB/s [5a306a8f6a00
-  type: vless
-  server: 8.35.211.43
-  port: 2053
-  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: go.iranfree.de5.net
-  ws-opts:
-    path: /
-    headers:
-      Host: go.iranfree.de5.net
-- name: 🇱🇻LV_1|214KB/s|X001-260618 [5ba6d6b5a08a
-  type: ss
-  server: 185.135.86.175
-  port: 9086
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇫🇷FR_3|660KB/s|M003-260806 [5bc30a577262
-  type: hysteria2
-  server: 51.15.19.206
-  port: 8443
-  password: HowdyHysteria2023w0W
-  sni: vkvd127.mycdn.me
-  skip-cert-verify: true
-- name: 🇳🇱NL_1|691KB/s|M001-260618 [5db17aa5846e
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇪🇪EE_1|287KB/s|M003-260806 [5e6f63add9db
-  type: vless
-  server: 8421f8x.ee3.h1clayd.click
-  port: 443
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  network: xhttp
-  tls: true
-  client-fingerprint: edge
-  servername: 8421f8x.ee3.h1clayd.click
-- name: 🇩🇪DE_4|95KB/s|M003-260806 [670b32b4123e
-  type: vless
-  server: 196.196.204.137
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 71b840t.de7.h1clayd.click
-- name: 🇵🇱PL_4|119KB/s|M003-260806 [67402073a05f
-  type: vless
-  server: 191.217.253.12
-  port: 443
-  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
-  network: tcp
-  tls: true
-  client-fingerprint: random
-  servername: 191.217.253.12
-  flow: xtls-rprx-vision
-- name: 🇳🇱NL_8|346KB/s|A004-260618 [698a3fd2332c
-  type: vless
-  server: 48.102.202.183
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: raw
-  tls: true
-  client-fingerprint: firefox
-  servername: lesson178.schoolpizorbz.xyz
-  flow: xtls-rprx-vision
-- name: 🇫🇷FR_20|337KB/s|M003-260806 [6a214bae825f
-  type: vless
-  server: time.is
-  port: 443
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  network: ws
-  tls: true
-  client-fingerprint: random
-  servername: c7dabe95.proxy-978.pages.dev
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-- name: ❓Other_1|230KB/s|B007-260618 [6c3edab0d12d
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧GB_2|729KB/s|A004-260618 [6f608dc7092e
-  type: ss
-  server: 146.70.61.18
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇯🇵JP_1|130KB/s|T001-260618 [71a3ee6bd5bf
-  type: vless
-  server: proxyip.jp.cmliussss.net
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vp10.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: vp10.pages.dev
-- name: 🇩🇪DE_3|130KB/s|S004-260618 [77d9ca871238
-  type: trojan
-  server: 188.114.96.3
-  port: 2096
-  password: vP!XvZBNdw.e*ddSgmH!
-  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  network: ws
-  ws-opts:
-    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-    headers:
-      Host: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-- name: 🇫🇷FR_25|274KB/s|M003-260806 [7b7a95ff49b8
-  type: vless
-  server: 172.64.146.66
-  port: 8443
-  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
-  network: ws
-  tls: true
-  client-fingerprint: random
-  servername: c7dabe95.proxy-978.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: c7dabe95.proxy-978.pages.dev
-- name: 🇩🇪DE_10|423KB/s|A004-260618 [7d3549495ae3
-  type: ss
-  server: 31.56.7.237
-  port: 9446
-  cipher: 2022-blake3-aes-128-gcm
-  password: eCTZsyuW4wZz1MulSky/iw==
-- name: ❓Other_4|231KB/s|M003-260806 [7ed185558546
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_8|159KB/s [8802c924511d
-  type: ss
-  server: 138.199.42.68
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇳🇱NL_6|427KB/s|M003-260806 [8d59f71c00e4
-  type: vless
-  server: 31.77.9.90
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: lesson134.schoolpizorbz.xyz
-- name: 🇫🇷FR_27|337KB/s|M003-260806 [909d1787dc9b
-  type: vless
-  server: 104.25.0.1
-  port: 8080
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  servername: nautica-cff.kloningstrife002.workers.dev
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: ❓Other_17|172KB/s|M003-260806 [9468f5f99c22
-  type: hysteria2
-  server: 37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com
-  port: 443
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  sni: 37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇫🇷FR_26|310KB/s|M003-260806 [96e565122e7d
-  type: vless
-  server: 172.67.67.178
-  port: 443
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: rayan-007.nastaran.dpdns.org
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.nastaran.dpdns.org
-- name: 🇫🇷FR_2|1.4MB/s|M003-260806 [99995ebe0274
-  type: vless
-  server: 62.210.91.10
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  network: raw
-  tls: true
-  client-fingerprint: chrome
-  servername: fuck.rkn
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_17|208KB/s|A004-260618 [9ad2a40531a9
-  type: vless
-  server: e293c7t.us3.h1clayd.click
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: e293c7t.us3.h1clayd.click
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_2|206KB/s|A004-260618 [9b5fba991b3e
-  type: ss
-  server: 37.19.198.236
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇫🇷FR_9|257KB/s|M003-260806 [9e284466edbf
-  type: vless
-  server: 104.20.22.159
-  port: 443
-  uuid: 2d4b819d-6fa6-4db2-8434-61e7db0fe93c
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: cf.zhahui.de5.net
-  ws-opts:
-    path: /
-    headers:
-      Host: cf.zhahui.de5.net
-- name: ❓Other_14|64KB/s|M003-260806 [9fd07a44ab89
-  type: vless
-  server: 129.153.71.28
-  port: 28863
-  uuid: 29eccb47-4881-4aab-863c-28bb7fdaf134
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-- name: 🇫🇷FR_24|108KB/s|M003-260806 [a20130c6cb8b
-  type: vless
-  server: 104.21.64.198
-  port: 2086
-  uuid: 73796e63-0000-4000-8000-000000000007
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
-- name: 🇱🇻LV_2|76KB/s|X001-260618 [a399d9238364
-  type: ss
-  server: 185.135.86.175
-  port: 9036
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇪🇸ES_1|571KB/s|M001-260618 [af9b2eb19e20
-  type: ss
-  server: 5.188.181.201
-  port: 9011
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇩🇪DE_1|521KB/s|B007-260618 [b17a7c5624c3
-  type: ss
-  server: 47.91.74.232
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇫🇷FR_1|357KB/s|M003-260806 [b1bfd5c7669a
-  type: vless
-  server: 104.26.6.109
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: pilot4f8f.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: pilot4f8f.pages.dev
-- name: ❓Other_18|290KB/s|M003-260806 [b2bbfabfb6aa
-  type: ss
-  server: 47.254.74.103
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇩🇪DE_12|419KB/s|M003-260806 [b328ac993948
-  type: vless
-  server: 201.4.100.9
-  port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  network: raw
-  tls: true
-  client-fingerprint: firefox
-  servername: betmenvpn.store
-  flow: xtls-rprx-vision
-- name: 🇺🇸US_9|197KB/s|C002-260622 [b3c5a60fd14b]
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-- name: 🇵🇱PL_1|225KB/s|M003-260806 [b7e9e9c8dfd2
-  type: vless
-  server: 45.194.66.177
-  port: 443
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 31tawwo0.virtual-network.lol
-  flow: xtls-rprx-vision
-- name: 🇫🇮FI_1|184KB/s|M003-260806 [b815b3855614
-  type: vless
-  server: 45.15.161.5
-  port: 443
-  uuid: 018cc321-b683-400c-84df-9f94fc14e44f
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: c3f5cb9e.fi23.h1clayd.shop
-  flow: xtls-rprx-vision
-- name: 🇸🇬SG_3|125KB/s|M003-260806 [ba6d2157edd3
-  type: hysteria2
-  server: 390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com
-  port: 443
-  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
-  sni: 390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇫🇷FR_17|296KB/s|M003-260806 [be755f0c757e
-  type: vless
-  server: 141.101.123.232
-  port: 443
-  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: cfnode-11ivy8.pages.dev
-  ws-opts:
-    path: /ws
-    headers:
-      Host: cfnode-11ivy8.pages.dev
-- name: 🇸🇬SG_4|215KB/s|M003-260806 [c2363c6c0a89
-  type: hysteria2
-  server: 6318d09c-tmm5c0-tv7zgh-1ijh5.sg7.hyhuawei.com
-  port: 443
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  sni: 6318d09c-tmm5c0-tv7zgh-1ijh5.sg7.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇺🇸US_11|144KB/s|M003-260806 [c3ae535f5fc6
-  type: hysteria2
-  server: 179.254.94.184
-  port: 8443
-  password: 0b396097d052915ef304b40d2bda6a2d
-  sni: 179.254.94.184
-  skip-cert-verify: true
-- name: 🇫🇷FR_15|358KB/s|M003-260806 [c542aa4e918f
-  type: vless
-  server: web-tomcat.pages.dev
-  port: 443
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: web-tomcat.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: web-tomcat.pages.dev
-- name: 🇫🇷FR_32|296KB/s|M003-260806 [c943d0a91bd1
-  type: vless
-  server: 104.17.147.22
-  port: 8443
-  uuid: 9047219a-470f-4a3f-b319-1178ae1a3c87
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: floral-grass-aa1e.dianawpewpek1.workers.dev
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: floral-grass-aa1e.dianawpewpek1.workers.dev
-- name: 🇳🇱NL_7|223KB/s|B007-260618 [cadadd2cadc5
-  type: vless
-  server: 31.77.13.166
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: lesson199.schoolpizorbz.xyz
-  flow: xtls-rprx-vision
-- name: 🇨🇦CA_3|238KB/s|M003-260806 [cfb48002c208
-  type: ss
-  server: 15.235.121.109
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: bel7vxco6e742k9y
-- name: ❓Other_12|241KB/s|M003-260806 [d3cec874d2c0
-  type: vless
-  server: 89.169.54.244
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: e60833x.nl7.h1clayd.click
-- name: 🇹🇼TW_1|397KB/s|A004-260618 [d803eb900fe2
-  type: hysteria2
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: whatsapp.com
-  skip-cert-verify: true
-- name: 🇫🇷FR_14|513KB/s|M003-260806 [dc85300aaa6c
-  type: vless
-  server: 104.18.26.94
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  servername: www.gov.se
-  ws-opts:
-    path: /
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🇵🇱PL_2|231KB/s|F003-260618 [de1ba5b15c80
-  type: trojan
-  server: 146.59.105.122
-  port: 443
-  password: zhs000666
-  sni: 666-4sd.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 666-4sd.pages.dev
-- name: 🇫🇷FR_11|996KB/s|C002-260622 [e0b7db0d819e
-  type: vless
-  server: 172.64.153.205
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: alphefedo7865.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: alphefedo7865.pages.dev
-- name: ❓Other_6|339KB/s|M001-260618 [e164eeb1bae7
-  type: ss
-  server: 5.188.181.201
-  port: 9019
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: 🇪🇬EG_1|994KB/s|M003-260806 [f1926ea79ddc
-  type: ss
-  server: 38.54.59.102
-  port: 443
-  cipher: aes-256-gcm
-  password: pKEW8JPByTVTLtM
-- name: 🇺🇸US_1|369KB/s|M003-260806 [f1a295ebe63d
-  type: ss
-  server: 172.111.38.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰HK_3|516KB/s|M003-260806 [f2656b2c321f
-  type: hysteria2
-  server: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  port: 443
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  sni: 8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com
-  skip-cert-verify: true
-- name: 🇳🇱NL_5|287KB/s|M003-260806 [f38f9ac59704
-  type: vless
-  server: 31.77.9.66
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  tls: true
-  client-fingerprint: qq
-  servername: lesson36.schoolpizorbz.xyz
-  flow: xtls-rprx-vision
-- name: 🇭🇰HK_2|112KB/s|M003-260806 [f6367e202ba9
-  type: hysteria2
-  server: 203.198.86.142
-  port: 443
-  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
-  sni: ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  sni: hy-us-102-154.w-mebel.pro
   skip-cert-verify: false
-- name: 🇫🇷FR_31|413KB/s|A001-260618 [f8001c607ba2
+- name: 未知 VLESS-03 | free-nodes
   type: vless
-  server: 172.67.67.89
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  network: ws
+  server: 777.gosru.com
+  port: 443
+  uuid: 95647d85-c055-4c04-93a2-25ebf46be05b
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: 777.gosru.com
+- name: FR SS-05 | free-nodes
+  type: ss
+  server: credit.last-man-app.tokenized.name
+  port: 21655
+  cipher: 2022-blake3-aes-256-gcm
+  password: xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+- name: 未知 VLESS-06 | free-nodes
+  type: vless
+  server: 45.95.169.35
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: pages-q2dd.sagereef.org
+- name: GB VLESS-07 | free-nodes
+  type: vless
+  server: 46.33.9.244
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: net.happ-soft.com
+- name: 未知 VLESS-08 | free-nodes
+  type: vless
+  server: shop-2pbd.sagereef.org
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: shop-2pbd.sagereef.org
+- name: 未知 VLESS-09 | free-nodes
+  type: vless
+  server: 45.95.169.31
+  port: 443
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: cloud-3ijg.sagereef.org
+- name: US VLESS-20 | free-nodes
+  type: vless
+  server: 104.160.44.254
+  port: 443
+  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: portal.citygrainla.com
+  flow: xtls-rprx-vision
+- name: end-gfw-sg33-VLESS
+  type: vless
+  server: 54.179.55.147
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: edge.yzkvm.top
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: edge.yzkvm.top
-- name: 🇫🇷FR_18|816KB/s|M003-260806 [fa4bd65e9d51
+  servername: analytics.roogoo.vip
+  flow: xtls-rprx-vision
+- name: 'end-gfw-kr3-VLESS #2'
   type: vless
-  server: 104.17.167.185
-  port: 2083
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
+  server: 3.36.111.168
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: vp21.cc.cd
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: vp21.cc.cd
+  servername: mainstartups.com
+  flow: xtls-rprx-vision
 - name: GB英国(v2clash.blog 2026-11.17更新
   type: trojan
   server: sclass-c1.catcat321.com
@@ -2262,132 +1589,61 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - Geto-Hy2-62315
-  - end-gfw-sg3-VLESS
-  - end-gfw-sg33-VLESS
-  - JP VMESS-02 | free-nodes
-  - 未知 VLESS-03 | free-nodes
-  - DE HY2-04 | free-nodes
-  - US VLESS-15 | free-nodes
-  - US VLESS-16 | free-nodes
-  - HK VLESS-17 | free-nodes
-  - US VLESS-18 | free-nodes
-  - SG VLESS-19 | free-nodes
-  - 'end-gfw-sg3-VLESS #2'
+  - io.nnnr.me-cloudflare
+  - 🇺🇸 Bwh-US-LAX
+  - hhh-73a.pages.dev
+  - 🇺🇸 美国 18
+  - 🇯🇵 日本 13
+  - 🇯🇵 日本 05
+  - '🇯🇵 日本 05 #2'
+  - 🇯🇵 日本 06
+  - 🇺🇸 美国 11
+  - 🇯🇵 日本 07
+  - 🇯🇵 日本 04
+  - '[vless]🇭🇰Hong Kong 0.5×'
+  - '[vless]🇸🇬Singapore 1.0× CF'
+  - '[vless]🇺🇸Los Angeles-01 1.0×'
+  - xhttp vless TLS H1 🔀 s0 IP4/6
+  - xhttp vless TLS H1 🔀 s1 IP4/6
+  - xhttp vless TLS H1 🔀 s2 IP4/6
+  - xhttp vless TLS H1 🔀 s3 IP4/6
+  - xhttp vless TLS H1 🔀 s4 IP4/6
+  - xhttp vless TLS H1 🔀 s5 IP4/6
+  - xhttp vless TLS H1 🔀 s6 IP4/6
+  - xhttp vless TLS H1 🔀 s7 IP4/6
+  - xhttp vless TLS H1 🔀 s8 IP4/6
+  - xhttp vless TLS H1 🔀 s9 IP4/6
+  - xhttp vless TLS H1 🔀 y0 IP4/6
+  - xhttp vless TLS H1 🔀 y1 IP4/6
+  - xhttp vless TLS H1 🔀 y2 IP4/6
+  - xhttp vless TLS H1 🔀 y3 IP4/6
+  - xhttp vless TLS H1 🔀 y4 IP4/6
+  - xhttp vless TLS H1 🔀 y6 IP4/6
+  - xhttp vless TLS H1 🔀 y5 IP4/6
+  - xhttp vless TLS H1 🔀 y7 IP4/6
+  - xhttp vless TLS H1 🔀 y8 IP4/6
+  - xhttp vless TLS H1 🔀 y9 IP4/6
+  - xhttp vless TLS H1 🔀 r0 IP4/6
+  - xhttp vless TLS H1 🔀 r1 IP4/6
+  - xhttp vless TLS H1 🔀 r2 IP4/6
+  - xhttp vless TLS H1 🔀 r3 IP4/6
+  - xhttp vless TLS H1 🔀 r4 IP4/6
+  - xhttp vless TLS H1 🔀 r5 IP4/6
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
   - '瑞典 V2CROSS.COM #2'
   - 美国 CloudFlare节点
-  - end-gfw-kr64-VLESS
-  - end-gfw-kr64-HY2
-  - end-gfw-kr64-SS
-  - end-gfw-sg89-VLESS
-  - end-gfw-sg89-HY2
-  - end-gfw-sg89-SS
-  - 🇺🇸US_3|74KB/s|B007-260618 [001a38056379]
-  - 🇫🇷FR_33|623KB/s|M003-260806 [01411208eccf
-  - 🇺🇸US_16|69KB/s|A004-260618 [044be024326f
-  - 🇩🇪DE_13|162KB/s|S004-260618 [04cdf1d1f34c
-  - 🇫🇷FR_19|251KB/s|M003-260806 [05fad4fc6c87
-  - ❓Other_2|310KB/s|M003-260806 [0bf4833f089e
-  - 🇺🇸US_7|108KB/s|M003-260806 [0c16db8a2818
-  - 🇺🇸US_15|253KB/s|B007-260618 [0ca93d163f59]
-  - 🇸🇬SG_1|378KB/s|M003-260806 [0d0c7c28e5b0
-  - ❓Other_5|259KB/s|M003-260806 [115ca2e001d5
-  - 🇫🇷FR_13|842KB/s|M003-260806 [119edfdb9f17
-  - '#🇩🇪DE_6|361KB/s|M003-260806 [11e521e1f63c'
-  - 🇫🇷FR_21|552KB/s|M003-260806 [17f28580d260
-  - 🇺🇸US_14|74KB/s|M003-260806 [18b77acf60cb
-  - 🇫🇷FR_28|903KB/s|M003-260806 [196ae4a4cc84
-  - 🇨🇦CA_2|211KB/s|C002-260622 [1dab58c8a043]
-  - ❓Other_15|76KB/s|A004-260618 [2626b5f54d88
-  - 🇫🇷FR_12|514KB/s|M003-260806 [268d908c0745
-  - 🇫🇷FR_23|233KB/s|C002-260622 [2cc7fae1e236
-  - 🇺🇸US_6|270KB/s|A004-260618 [308eb6f605f5
-  - 🇫🇷FR_16|213KB/s|B007-260618 [31a3a025644e
-  - 🇺🇸US_12|258KB/s|B007-260618 [31bf7da4ddb3
-  - ❓Other_3|256KB/s|A004-260618 [3239d9d609ed
-  - 🇫🇷FR_5|294KB/s|M003-260806 [333954494137
-  - ❓Other_16|65KB/s|B007-260618 [35f7ae61c1e2
-  - 🇺🇸US_18|227KB/s|M003-260806 [38104e44e814
-  - 🇵🇱PL_3|306KB/s|A004-260618 [3942e8a6a4df
-  - ❓Other_11|246KB/s|M003-260806 [3b5afd08f475
-  - 🇩🇪DE_8|258KB/s|B007-260618 [3bb1157c85ce
-  - 🇺🇸US_13|294KB/s|M003-260806 [3f43d2b77111
-  - 🇬🇧GB_3|331KB/s|M003-260806 [405aba4e2707
-  - 🇫🇷FR_29|768KB/s|B007-260618 [427417db817c
-  - 🇭🇰HK_1|261KB/s|C002-260622 [4462ccf274d4
-  - 🇨🇦CA_1|92KB/s|A004-260618 [478b2f668f0b
-  - ❓Other_19|68KB/s|M003-260806 [48e336a84faa]
-  - 🇱🇻LV_3|249KB/s|X001-260618 [4b01c707f8ec
-  - 🇦🇪AE_1|192KB/s|T001-260618 [4bf1364a26d2
-  - ❓Other_9|287KB/s|A004-260618 [4efd3af6e698]
-  - 🇳🇱NL_4|152KB/s|M003-260806 [521b1ac00072
-  - 🇫🇷FR_6|351KB/s|R002-260618 [52b601841816
-  - 🇸🇬SG_2|146KB/s|A004-260618 [54304560eba2
-  - 🇫🇷FR_30|1.2MB/s|M003-260806 [556052479b3b
-  - 🇩🇪DE_11|292KB/s|M003-260806 [5645238f63fe
-  - 🇩🇪DE_5|536KB/s [57b25a5893cc
-  - 🇫🇷FR_10|1.9MB/s|C002-260622 [582842b477f8
-  - 🇫🇷FR_22|195KB/s|M003-260806 [58a0714f23af
-  - ❓Other_13|256KB/s|T001-260618 [59ed3b13717e
-  - 🇫🇷FR_8|436KB/s [5a306a8f6a00
-  - 🇱🇻LV_1|214KB/s|X001-260618 [5ba6d6b5a08a
-  - 🇫🇷FR_3|660KB/s|M003-260806 [5bc30a577262
-  - 🇳🇱NL_1|691KB/s|M001-260618 [5db17aa5846e
-  - 🇪🇪EE_1|287KB/s|M003-260806 [5e6f63add9db
-  - 🇩🇪DE_4|95KB/s|M003-260806 [670b32b4123e
-  - 🇵🇱PL_4|119KB/s|M003-260806 [67402073a05f
-  - 🇳🇱NL_8|346KB/s|A004-260618 [698a3fd2332c
-  - 🇫🇷FR_20|337KB/s|M003-260806 [6a214bae825f
-  - ❓Other_1|230KB/s|B007-260618 [6c3edab0d12d
-  - 🇬🇧GB_2|729KB/s|A004-260618 [6f608dc7092e
-  - 🇯🇵JP_1|130KB/s|T001-260618 [71a3ee6bd5bf
-  - 🇩🇪DE_3|130KB/s|S004-260618 [77d9ca871238
-  - 🇫🇷FR_25|274KB/s|M003-260806 [7b7a95ff49b8
-  - 🇩🇪DE_10|423KB/s|A004-260618 [7d3549495ae3
-  - ❓Other_4|231KB/s|M003-260806 [7ed185558546
-  - 🇺🇸US_8|159KB/s [8802c924511d
-  - 🇳🇱NL_6|427KB/s|M003-260806 [8d59f71c00e4
-  - 🇫🇷FR_27|337KB/s|M003-260806 [909d1787dc9b
-  - ❓Other_17|172KB/s|M003-260806 [9468f5f99c22
-  - 🇫🇷FR_26|310KB/s|M003-260806 [96e565122e7d
-  - 🇫🇷FR_2|1.4MB/s|M003-260806 [99995ebe0274
-  - 🇺🇸US_17|208KB/s|A004-260618 [9ad2a40531a9
-  - 🇺🇸US_2|206KB/s|A004-260618 [9b5fba991b3e
-  - 🇫🇷FR_9|257KB/s|M003-260806 [9e284466edbf
-  - ❓Other_14|64KB/s|M003-260806 [9fd07a44ab89
-  - 🇫🇷FR_24|108KB/s|M003-260806 [a20130c6cb8b
-  - 🇱🇻LV_2|76KB/s|X001-260618 [a399d9238364
-  - 🇪🇸ES_1|571KB/s|M001-260618 [af9b2eb19e20
-  - 🇩🇪DE_1|521KB/s|B007-260618 [b17a7c5624c3
-  - 🇫🇷FR_1|357KB/s|M003-260806 [b1bfd5c7669a
-  - ❓Other_18|290KB/s|M003-260806 [b2bbfabfb6aa
-  - 🇩🇪DE_12|419KB/s|M003-260806 [b328ac993948
-  - 🇺🇸US_9|197KB/s|C002-260622 [b3c5a60fd14b]
-  - 🇵🇱PL_1|225KB/s|M003-260806 [b7e9e9c8dfd2
-  - 🇫🇮FI_1|184KB/s|M003-260806 [b815b3855614
-  - 🇸🇬SG_3|125KB/s|M003-260806 [ba6d2157edd3
-  - 🇫🇷FR_17|296KB/s|M003-260806 [be755f0c757e
-  - 🇸🇬SG_4|215KB/s|M003-260806 [c2363c6c0a89
-  - 🇺🇸US_11|144KB/s|M003-260806 [c3ae535f5fc6
-  - 🇫🇷FR_15|358KB/s|M003-260806 [c542aa4e918f
-  - 🇫🇷FR_32|296KB/s|M003-260806 [c943d0a91bd1
-  - 🇳🇱NL_7|223KB/s|B007-260618 [cadadd2cadc5
-  - 🇨🇦CA_3|238KB/s|M003-260806 [cfb48002c208
-  - ❓Other_12|241KB/s|M003-260806 [d3cec874d2c0
-  - 🇹🇼TW_1|397KB/s|A004-260618 [d803eb900fe2
-  - 🇫🇷FR_14|513KB/s|M003-260806 [dc85300aaa6c
-  - 🇵🇱PL_2|231KB/s|F003-260618 [de1ba5b15c80
-  - 🇫🇷FR_11|996KB/s|C002-260622 [e0b7db0d819e
-  - ❓Other_6|339KB/s|M001-260618 [e164eeb1bae7
-  - 🇪🇬EG_1|994KB/s|M003-260806 [f1926ea79ddc
-  - 🇺🇸US_1|369KB/s|M003-260806 [f1a295ebe63d
-  - 🇭🇰HK_3|516KB/s|M003-260806 [f2656b2c321f
-  - 🇳🇱NL_5|287KB/s|M003-260806 [f38f9ac59704
-  - 🇭🇰HK_2|112KB/s|M003-260806 [f6367e202ba9
-  - 🇫🇷FR_31|413KB/s|A001-260618 [f8001c607ba2
-  - 🇫🇷FR_18|816KB/s|M003-260806 [fa4bd65e9d51
+  - DE HY2-01 | free-nodes
+  - US HY2-02 | free-nodes
+  - 未知 VLESS-03 | free-nodes
+  - FR SS-05 | free-nodes
+  - 未知 VLESS-06 | free-nodes
+  - GB VLESS-07 | free-nodes
+  - 未知 VLESS-08 | free-nodes
+  - 未知 VLESS-09 | free-nodes
+  - US VLESS-20 | free-nodes
+  - end-gfw-sg33-VLESS
+  - 'end-gfw-kr3-VLESS #2'
   - GB英国(v2clash.blog 2026-11.17更新
   - 'GB英国(v2clash.blog 2026-11.17更新 #2'
   - JP日本(v2clash.blog 2026-11.17更新
