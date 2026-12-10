@@ -3,575 +3,166 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: hhh-73a.pages.dev
+- name: 157.22.241.229157.22.128.0/17美国(US
   type: vless
-  server: hhh-73a.pages.dev
+  server: ru1.japancase.site
   port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: hhh-73a.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: hhh-73a.pages.dev
-- name: 🇺🇸 美国 18
-  type: vless
-  server: 172.235.50.209
-  port: 443
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 13
-  type: vless
-  server: 45.63.127.213
-  port: 443
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 05
-  type: vless
-  server: 139.162.91.137
-  port: 443
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '🇯🇵 日本 05 #2'
-  type: vless
-  server: 139.162.91.235
-  port: 443
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 06
-  type: vless
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 美国 11
-  type: vless
-  server: 172.235.32.253
-  port: 443
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 07
-  type: vless
-  server: 139.162.91.247
-  port: 443
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 04
-  type: vless
-  server: 45.76.100.165
-  port: 443
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: itunes.apple.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: US美国(v2clash.blog 2026-12.7更新
-  type: vless
-  server: help1.digikala-aparat-zula.com
-  port: 443
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: wallweb8.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
-- name: 'US美国(v2clash.blog 2026-12.7更新 #2'
-  type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: c12d96t.es7.h1clayd.click
-- name: 'US美国(v2clash.blog 2026-12.7更新 #3'
-  type: vless
-  server: vless3.gem-audio2.us.ci
-  port: 443
-  uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: vless3.gem-audio2.us.ci
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: vless3.gem-audio2.us.ci
-- name: 'US美国(v2clash.blog 2026-12.7更新 #4'
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: api-v1-6b10251e.vmagnum.win
+  servername: ru1.japancase.site
   flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-12.7更新 #5'
-  type: hysteria2
-  server: 48.102.142.245
+- name: US 链式SSTP代理
+  type: vless
+  server: cdn.664667.xyz
   port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: fi-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: US美国(v2clash.blog 2026-12.7更新)
+  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: baoke.664667.xyz
+  ws-opts:
+    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+    headers:
+      Host: baoke.664667.xyz
+- name: 荷兰
   type: vmess
-  server: 204.12.225.226
+  server: cdn.664667.xyz
   port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: c40ea5a1-3b10-4ad0-aebf-36c151b4ba7c
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   ws-opts:
     headers:
-      Host: avgobeat.org
-    path: /linkvws
-  servername: avgobeat.org
-- name: 'US美国(v2clash.blog 2026-12.7更新 #6'
+      Host: rides-small-desired-profits.trycloudflare.com
+    path: /c40ea5a1-3b10-4ad0-aebf-36c151b4ba7c-vm
+  servername: rides-small-desired-profits.trycloudflare.com
+- name: 账号订阅使用设备数过多
+  type: ss
+  server: 127.0.0.1
+  port: 14444
+  cipher: aes-128-gcm
+  password: 549e8a7e-6e42-4997-b07e-28031e6a6ff4
+- name: xhttp vless TLS H1 🔀 f0 IP4/6
   type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  server: f0.w-2.de5.net
   port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 'US美国(v2clash.blog 2026-12.7更新 #7'
-  type: vless
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
-  ws-opts:
-    path: /c54a815e676d9acc
-    headers:
-      Host: xray-ikmqcro3-rapid-river-6.cloady.io
-- name: vless
-  type: vless
-  server: 201.34.142.108
-  port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: 201.34.142.108
-- name: xhttp vless TLS H1 🔀 t1 IP4/6
-  type: vless
-  server: t1.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t1.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t2 IP4/6
+  servername: f0.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f1 IP4/6
   type: vless
-  server: t2.205550555.xyz
+  server: f1.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t2.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t3 IP4/6
+  servername: f1.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f3 IP4/6
   type: vless
-  server: t3.205550555.xyz
+  server: f3.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t3.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t4 IP4/6
+  servername: f3.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f4 IP4/6
   type: vless
-  server: t4.205550555.xyz
+  server: f4.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t4.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t5 IP4/6
+  servername: f4.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f5 IP4/6
   type: vless
-  server: t5.205550555.xyz
+  server: f5.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t5.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t6 IP4/6
+  servername: f5.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f6 IP4/6
   type: vless
-  server: t6.205550555.xyz
+  server: f6.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t6.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t7 IP4/6
+  servername: f6.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f7 IP4/6
   type: vless
-  server: t7.205550555.xyz
+  server: f7.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t7.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t8 IP4/6
+  servername: f7.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f8 IP4/6
   type: vless
-  server: t8.205550555.xyz
+  server: f8.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t8.205550555.xyz
-- name: xhttp vless TLS H1 🔀 t9 IP4/6
+  servername: f8.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 f9 IP4/6
   type: vless
-  server: t9.205550555.xyz
+  server: f9.w-2.de5.net
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: t9.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u0 IP4/6
+  servername: f9.w-2.de5.net
+- name: xhttp vless TLS H1 🔀 o0 IP4/6
   type: vless
-  server: u0.205550555.xyz
+  server: o0.fu-2.ccwu.cc
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: u0.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u1 IP4/6
+  servername: o0.fu-2.ccwu.cc
+- name: xhttp vless TLS H1 🔀 o1 IP4/6
   type: vless
-  server: u1.205550555.xyz
+  server: o1.fu-2.ccwu.cc
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: u1.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u2 IP4/6
+  servername: o1.fu-2.ccwu.cc
+- name: xhttp vless TLS H1 🔀 o2 IP4/6
   type: vless
-  server: u2.205550555.xyz
+  server: o2.fu-2.ccwu.cc
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: u2.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u3 IP4/6
+  servername: o2.fu-2.ccwu.cc
+- name: xhttp vless TLS H1 🔀 o3 IP4/6
   type: vless
-  server: u3.205550555.xyz
+  server: o3.fu-2.ccwu.cc
   port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   network: xhttp
   tls: true
   client-fingerprint: android
-  servername: u3.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u4 IP4/6
-  type: vless
-  server: u4.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u4.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u5 IP4/6
-  type: vless
-  server: u5.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u5.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u6 IP4/6
-  type: vless
-  server: u6.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u6.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u7 IP4/6
-  type: vless
-  server: u7.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u7.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u8 IP4/6
-  type: vless
-  server: u8.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u8.205550555.xyz
-- name: xhttp vless TLS H1 🔀 u9 IP4/6
-  type: vless
-  server: u9.205550555.xyz
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: u9.205550555.xyz
-- name: xhttp vless TLS H1 🔀 g0 IP4/6
-  type: vless
-  server: g0.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g0.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g1 IP4/6
-  type: vless
-  server: g1.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g1.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g2 IP4/6
-  type: vless
-  server: g2.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g2.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g3 IP4/6
-  type: vless
-  server: g3.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g3.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g4 IP4/6
-  type: vless
-  server: g4.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g4.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g5 IP4/6
-  type: vless
-  server: g5.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g5.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g6 IP4/6
-  type: vless
-  server: g6.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g6.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g7 IP4/6
-  type: vless
-  server: g7.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g7.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g8 IP4/6
-  type: vless
-  server: g8.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g8.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 g9 IP4/6
-  type: vless
-  server: g9.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: g9.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x0 IP4/6
-  type: vless
-  server: x0.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x0.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x1 IP4/6
-  type: vless
-  server: x1.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x1.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x2 IP4/6
-  type: vless
-  server: x2.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x2.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x3 IP4/6
-  type: vless
-  server: x3.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x3.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x4 IP4/6
-  type: vless
-  server: x4.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x4.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x5 IP4/6
-  type: vless
-  server: x5.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x5.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x6 IP4/6
-  type: vless
-  server: x6.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x6.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x7 IP4/6
-  type: vless
-  server: x7.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x7.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x8 IP4/6
-  type: vless
-  server: x8.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x8.c0-8.ccwu.cc
-- name: xhttp vless TLS H1 🔀 x9 IP4/6
-  type: vless
-  server: x9.c0-8.ccwu.cc
-  port: 443
-  uuid: e7a235f3-0255-4b62-9155-53d1fcb79e2e
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: x9.c0-8.ccwu.cc
+  servername: o3.fu-2.ccwu.cc
 - name: end-gfw-kr3-VLESS
   type: vless
   server: 3.35.206.90
@@ -712,82 +303,6 @@ proxies:
   client-fingerprint: chrome
   servername: mainstartups.com
   flow: xtls-rprx-vision
-- name: GB英国(v2clash.blog 2026-11.17更新
-  type: trojan
-  server: sclass-c1.catcat321.com
-  port: 20086
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  sni: hk.catxstar.com
-  network: tcp
-- name: 'GB英国(v2clash.blog 2026-11.17更新 #2'
-  type: vless
-  server: 2.26.251.236
-  port: 443
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: mental-deprivation.ru
-  flow: xtls-rprx-vision
-- name: JP日本(v2clash.blog 2026-11.17更新
-  type: vless
-  server: zfapi.zalolink.com
-  port: 43149
-  uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: psstatic.cdn.bcebos.com
-  flow: xtls-rprx-vision
-- name: US美国(v2clash.blog 2026-11.17更新
-  type: vless
-  server: 188.114.98.112
-  port: 80
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY?ed=2560
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: 'JP日本(v2clash.blog 2026-11.17更新 #2'
-  type: vless
-  server: zfapi.zalolink.com
-  port: 54528
-  uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  network: tcp
-  tls: true
-  client-fingerprint: ios
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-- name: NL荷兰(v2clash.blog 2026-11.17更新
-  type: vless
-  server: dey.lnmarketplace.net
-  port: 443
-  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: dey.lnmarketplace.net
-- name: 'US美国(v2clash.blog 2026-11.17更新 #2'
-  type: vless
-  server: 196.196.148.63
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  client-fingerprint: firefox
-  servername: 717252g.nl8.h1clayd.click
-- name: SG新加坡(v2clash.blog 2026-11.17更新
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 5d0319t.nl7.h1clayd.click
 - name: 立陶宛(v2clash.blog 2026-11.18更新
   type: vless
   server: 84.32.54.237
@@ -805,6 +320,15 @@ proxies:
   sni: alireza.karamoz1.ir
   network: tcp
 - name: DE德国(v2clash.blog 2026-11.18更新
+  type: vless
+  server: dey.lnmarketplace.net
+  port: 443
+  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: dey.lnmarketplace.net
+- name: 'DE德国(v2clash.blog 2026-11.18更新 #2'
   type: vless
   server: 104.18.42.98
   port: 443
@@ -938,6 +462,15 @@ proxies:
   client-fingerprint: chrome
   servername: 8a2e72t.nl20.h1clayd.shop
   flow: xtls-rprx-vision
+- name: US美国(v2clash.blog 2026-11.20更新
+  type: vless
+  server: 196.196.148.63
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: fc82dfx.nl8.h1clayd.click
 - name: US美国(v2clash.blog 2026-11.21更新
   type: vless
   server: 2a14:3f87:f001:46::a
@@ -1008,6 +541,15 @@ proxies:
   client-fingerprint: chrome
   servername: swdist.apple.com
   flow: xtls-rprx-vision
+- name: SG新加坡(v2clash.blog 2026-11.22更新
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 5d0319t.nl7.h1clayd.click
 - name: 'TW台湾(v2clash.blog 2026-11.22更新 #2'
   type: vless
   server: free.fugui.lol
@@ -1031,6 +573,16 @@ proxies:
     path: /stream/updates/a66d7902
     headers:
       Host: neplay603.gangtype.com
+- name: GB英国(v2clash.blog 2026-11.23更新
+  type: vless
+  server: 2.26.251.236
+  port: 443
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: mental-deprivation.ru
+  flow: xtls-rprx-vision
 - name: HK香港(v2clash.blog 2026-11.23更新
   type: vless
   server: api.ferrin.uk
@@ -1074,6 +626,19 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 666-4sd.pages.dev
+- name: IN印度(v2clash.blog 2026-11.24更新
+  type: vless
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  ws-opts:
+    path: /0175469f14317d82
+    headers:
+      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
 - name: GB英国(v2clash.blog 2026-11.24更新
   type: vless
   server: 136.148.83.69
@@ -1226,6 +791,14 @@ proxies:
   client-fingerprint: firefox
   servername: 4935e4t.de25.h1clayd.click
   flow: xtls-rprx-vision
+- name: TW台湾(v2clash.blog 2026-11.28更新
+  type: vless
+  server: 201.34.142.108
+  port: 443
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
 - name: SG新加坡(v2clash.blog 2026-11.28更新
   type: vless
   server: support.zoom.us
@@ -1435,6 +1008,19 @@ proxies:
   client-fingerprint: safari
   servername: f309e0t.fi24.h1clayd.shop
   flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-12.2更新 #5'
+  type: vless
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  ws-opts:
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
 - name: AE阿拉伯(v2clash.blog 2026-12.3更新
   type: vless
   server: 217.60.57.76
@@ -1505,6 +1091,19 @@ proxies:
     headers:
       Host: ''
     path: /github.com/Alvin9999-newpac/fanqiang?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+- name: US美国(v2clash.blog 2026-12.4更新
+  type: vless
+  server: help1.digikala-aparat-zula.com
+  port: 443
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: wallweb8.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
 - name: DE德国(v2clash.blog 2026-12.4更新
   type: vless
   server: 107.148.2.177
@@ -1563,6 +1162,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: bdc5a0t.lt3.h1clayd.click
+- name: 塞舌尔(v2clash.blog 2026-12.5更新
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: api-v1-6b10251e.vmagnum.win
+  flow: xtls-rprx-vision
 - name: 'US美国(v2clash.blog 2026-12.5更新 #3'
   type: vless
   server: 172.66.0.172
@@ -1632,6 +1241,15 @@ proxies:
     path: /images
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
+- name: US美国(v2clash.blog 2026-12.7更新
+  type: vless
+  server: 196.242.3.9
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: c12d96t.es7.h1clayd.click
 - name: HK香港(v2clash.blog 2026-12.7更新
   type: vless
   server: 31.58.191.93
@@ -1671,7 +1289,7 @@ proxies:
   client-fingerprint: chrome
   servername: amd.com
   flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-12.7更新 #8'
+- name: 'US美国(v2clash.blog 2026-12.7更新 #2'
   type: vless
   server: 13.143.137.15
   port: 31004
@@ -1681,67 +1299,106 @@ proxies:
   client-fingerprint: firefox
   servername: 919c2e654b58.j.cloudfront.hls.ttvnw.net
   flow: xtls-rprx-vision
+- name: US美国(v2clash.blog 2026-12.10更新)
+  type: vmess
+  server: 204.12.225.226
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- name: US美国(v2clash.blog 2026-12.10更新
+  type: vless
+  server: 104.17.136.185
+  port: 2083
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: hhh-73a.pages.dev
+  ws-opts:
+    path: /playlist/blog/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+    headers:
+      Host: hhh-73a.pages.dev
+- name: NL荷兰(v2clash.blog 2026-12.10更新
+  type: vless
+  server: v0.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  network: httpupgrade
+  tls: true
+  client-fingerprint: chrome
+  servername: v0.fi-9.ccwu.cc
+- name: 土耳其(v2clash.blog 2026-12.10更新
+  type: vless
+  server: 188.132.174.92
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: v1n3.11676767.xyz
+  ws-opts:
+    path: /picture/lessons
+    headers:
+      Host: v1n3.11676767.xyz
+- name: HK香港(v2clash.blog 2026-12.10更新
+  type: vless
+  server: v4.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  network: httpupgrade
+  tls: true
+  client-fingerprint: chrome
+  servername: v4.fi-9.ccwu.cc
+- name: 'HK香港(v2clash.blog 2026-12.10更新 #2'
+  type: vless
+  server: g5.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  network: httpupgrade
+  tls: true
+  client-fingerprint: chrome
+  servername: g5.fi-9.ccwu.cc
+- name: FR法国(v2clash.blog 2026-12.10更新
+  type: vless
+  server: 147.90.14.132
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: app-base-njw3ky.pages.dev
+  ws-opts:
+    path: /ws?ip=147.90.14.132:443
+    headers:
+      Host: app-base-njw3ky.pages.dev
 proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - hhh-73a.pages.dev
-  - 🇺🇸 美国 18
-  - 🇯🇵 日本 13
-  - 🇯🇵 日本 05
-  - '🇯🇵 日本 05 #2'
-  - 🇯🇵 日本 06
-  - 🇺🇸 美国 11
-  - 🇯🇵 日本 07
-  - 🇯🇵 日本 04
-  - US美国(v2clash.blog 2026-12.7更新
-  - 'US美国(v2clash.blog 2026-12.7更新 #2'
-  - 'US美国(v2clash.blog 2026-12.7更新 #3'
-  - 'US美国(v2clash.blog 2026-12.7更新 #4'
-  - 'US美国(v2clash.blog 2026-12.7更新 #5'
-  - US美国(v2clash.blog 2026-12.7更新)
-  - 'US美国(v2clash.blog 2026-12.7更新 #6'
-  - 'US美国(v2clash.blog 2026-12.7更新 #7'
-  - vless
-  - xhttp vless TLS H1 🔀 t1 IP4/6
-  - xhttp vless TLS H1 🔀 t2 IP4/6
-  - xhttp vless TLS H1 🔀 t3 IP4/6
-  - xhttp vless TLS H1 🔀 t4 IP4/6
-  - xhttp vless TLS H1 🔀 t5 IP4/6
-  - xhttp vless TLS H1 🔀 t6 IP4/6
-  - xhttp vless TLS H1 🔀 t7 IP4/6
-  - xhttp vless TLS H1 🔀 t8 IP4/6
-  - xhttp vless TLS H1 🔀 t9 IP4/6
-  - xhttp vless TLS H1 🔀 u0 IP4/6
-  - xhttp vless TLS H1 🔀 u1 IP4/6
-  - xhttp vless TLS H1 🔀 u2 IP4/6
-  - xhttp vless TLS H1 🔀 u3 IP4/6
-  - xhttp vless TLS H1 🔀 u4 IP4/6
-  - xhttp vless TLS H1 🔀 u5 IP4/6
-  - xhttp vless TLS H1 🔀 u6 IP4/6
-  - xhttp vless TLS H1 🔀 u7 IP4/6
-  - xhttp vless TLS H1 🔀 u8 IP4/6
-  - xhttp vless TLS H1 🔀 u9 IP4/6
-  - xhttp vless TLS H1 🔀 g0 IP4/6
-  - xhttp vless TLS H1 🔀 g1 IP4/6
-  - xhttp vless TLS H1 🔀 g2 IP4/6
-  - xhttp vless TLS H1 🔀 g3 IP4/6
-  - xhttp vless TLS H1 🔀 g4 IP4/6
-  - xhttp vless TLS H1 🔀 g5 IP4/6
-  - xhttp vless TLS H1 🔀 g6 IP4/6
-  - xhttp vless TLS H1 🔀 g7 IP4/6
-  - xhttp vless TLS H1 🔀 g8 IP4/6
-  - xhttp vless TLS H1 🔀 g9 IP4/6
-  - xhttp vless TLS H1 🔀 x0 IP4/6
-  - xhttp vless TLS H1 🔀 x1 IP4/6
-  - xhttp vless TLS H1 🔀 x2 IP4/6
-  - xhttp vless TLS H1 🔀 x3 IP4/6
-  - xhttp vless TLS H1 🔀 x4 IP4/6
-  - xhttp vless TLS H1 🔀 x5 IP4/6
-  - xhttp vless TLS H1 🔀 x6 IP4/6
-  - xhttp vless TLS H1 🔀 x7 IP4/6
-  - xhttp vless TLS H1 🔀 x8 IP4/6
-  - xhttp vless TLS H1 🔀 x9 IP4/6
+  - 157.22.241.229157.22.128.0/17美国(US
+  - US 链式SSTP代理
+  - 荷兰
+  - 账号订阅使用设备数过多
+  - xhttp vless TLS H1 🔀 f0 IP4/6
+  - xhttp vless TLS H1 🔀 f1 IP4/6
+  - xhttp vless TLS H1 🔀 f3 IP4/6
+  - xhttp vless TLS H1 🔀 f4 IP4/6
+  - xhttp vless TLS H1 🔀 f5 IP4/6
+  - xhttp vless TLS H1 🔀 f6 IP4/6
+  - xhttp vless TLS H1 🔀 f7 IP4/6
+  - xhttp vless TLS H1 🔀 f8 IP4/6
+  - xhttp vless TLS H1 🔀 f9 IP4/6
+  - xhttp vless TLS H1 🔀 o0 IP4/6
+  - xhttp vless TLS H1 🔀 o1 IP4/6
+  - xhttp vless TLS H1 🔀 o2 IP4/6
+  - xhttp vless TLS H1 🔀 o3 IP4/6
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
   - '瑞典 V2CROSS.COM #2'
@@ -1757,17 +1414,10 @@ proxy-groups:
   - US VLESS-20 | free-nodes
   - end-gfw-sg33-VLESS
   - 'end-gfw-kr3-VLESS #2'
-  - GB英国(v2clash.blog 2026-11.17更新
-  - 'GB英国(v2clash.blog 2026-11.17更新 #2'
-  - JP日本(v2clash.blog 2026-11.17更新
-  - US美国(v2clash.blog 2026-11.17更新
-  - 'JP日本(v2clash.blog 2026-11.17更新 #2'
-  - NL荷兰(v2clash.blog 2026-11.17更新
-  - 'US美国(v2clash.blog 2026-11.17更新 #2'
-  - SG新加坡(v2clash.blog 2026-11.17更新
   - 立陶宛(v2clash.blog 2026-11.18更新
   - GB英国mibei77.com 米贝节点分享)(v2clash.blog 2026-11.18更新
   - DE德国(v2clash.blog 2026-11.18更新
+  - 'DE德国(v2clash.blog 2026-11.18更新 #2'
   - FR法国(v2clash.blog 2026-11.18更新
   - 尼日利亚(v2clash.blog 2026-11.18更新
   - JP日本(v2clash.blog 2026-11.18更新
@@ -1780,6 +1430,7 @@ proxy-groups:
   - US美国(v2clash.blog 2026-11.20更新)
   - TW台湾(v2clash.blog 2026-11.20更新
   - 瑞典(v2clash.blog 2026-11.20更新
+  - US美国(v2clash.blog 2026-11.20更新
   - US美国(v2clash.blog 2026-11.21更新
   - RU俄罗斯(v2clash.blog 2026-11.21更新
   - 'RU俄罗斯(v2clash.blog 2026-11.21更新 #2'
@@ -1787,12 +1438,15 @@ proxy-groups:
   - 塞舌尔(v2clash.blog 2026-11.21更新
   - US美国(v2clash.blog 2026-11.22更新
   - TW台湾(v2clash.blog 2026-11.22更新
+  - SG新加坡(v2clash.blog 2026-11.22更新
   - 'TW台湾(v2clash.blog 2026-11.22更新 #2'
   - NL荷兰(v2clash.blog 2026-11.23更新
+  - GB英国(v2clash.blog 2026-11.23更新
   - HK香港(v2clash.blog 2026-11.23更新
   - US美国(v2clash.blog 2026-11.23更新
   - 'US美国(v2clash.blog 2026-11.23更新 #2'
   - US美国(v2clash.blog 2026-11.24更新
+  - IN印度(v2clash.blog 2026-11.24更新
   - GB英国(v2clash.blog 2026-11.24更新
   - HK香港(v2clash.blog 2026-11.24更新
   - 西班牙(v2clash.blog 2026-11.24更新
@@ -1808,6 +1462,7 @@ proxy-groups:
   - DE德国(v2clash.blog 2026-11.27更新
   - NL荷兰(v2clash.blog 2026-11.27更新
   - 南非(v2clash.blog 2026-11.27更新
+  - TW台湾(v2clash.blog 2026-11.28更新
   - SG新加坡(v2clash.blog 2026-11.28更新
   - RU俄罗斯(v2clash.blog 2026-11.28更新
   - NL荷兰(v2clash.blog 2026-11.29更新
@@ -1828,6 +1483,7 @@ proxy-groups:
   - NL荷兰(v2clash.blog 2026-12.2更新
   - 'US美国(v2clash.blog 2026-12.2更新 #3'
   - 'US美国(v2clash.blog 2026-12.2更新 #4'
+  - 'US美国(v2clash.blog 2026-12.2更新 #5'
   - AE阿拉伯(v2clash.blog 2026-12.3更新
   - US美国(v2clash.blog 2026-12.3更新
   - NL荷兰(v2clash.blog 2026-12.3更新
@@ -1835,22 +1491,32 @@ proxy-groups:
   - 'NL荷兰(v2clash.blog 2026-12.3更新 #2'
   - RU俄罗斯(v2clash.blog 2026-12.4更新
   - RU俄罗斯(v2clash.blog 2026-12.4更新)
+  - US美国(v2clash.blog 2026-12.4更新
   - DE德国(v2clash.blog 2026-12.4更新
   - US美国(v2clash.blog 2026-12.5更新
   - 'US美国(v2clash.blog 2026-12.5更新 #2'
   - DE德国(v2clash.blog 2026-12.5更新
   - 'DE德国(v2clash.blog 2026-12.5更新 #2'
   - 立陶宛(v2clash.blog 2026-12.5更新
+  - 塞舌尔(v2clash.blog 2026-12.5更新
   - 'US美国(v2clash.blog 2026-12.5更新 #3'
   - CA加拿大(v2clash.blog 2026-12.6更新
   - RU俄罗斯(v2clash.blog 2026-12.6更新
   - 西班牙(v2clash.blog 2026-12.6更新
   - 'CA加拿大(v2clash.blog 2026-12.6更新 #2'
   - DE德国(v2clash.blog 2026-12.6更新
+  - US美国(v2clash.blog 2026-12.7更新
   - HK香港(v2clash.blog 2026-12.7更新
   - DE德国(v2clash.blog 2026-12.7更新
   - RU俄罗斯(v2clash.blog 2026-12.7更新
   - 'RU俄罗斯(v2clash.blog 2026-12.7更新 #2'
-  - 'US美国(v2clash.blog 2026-12.7更新 #8'
+  - 'US美国(v2clash.blog 2026-12.7更新 #2'
+  - US美国(v2clash.blog 2026-12.10更新)
+  - US美国(v2clash.blog 2026-12.10更新
+  - NL荷兰(v2clash.blog 2026-12.10更新
+  - 土耳其(v2clash.blog 2026-12.10更新
+  - HK香港(v2clash.blog 2026-12.10更新
+  - 'HK香港(v2clash.blog 2026-12.10更新 #2'
+  - FR法国(v2clash.blog 2026-12.10更新
 rules:
 - MATCH,PROBE
