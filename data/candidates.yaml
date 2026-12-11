@@ -3,16 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 157.22.241.229157.22.128.0/17美国(US
-  type: vless
-  server: ru1.japancase.site
-  port: 443
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: ru1.japancase.site
-  flow: xtls-rprx-vision
 - name: US 链式SSTP代理
   type: vless
   server: cdn.664667.xyz
@@ -40,129 +30,60 @@ proxies:
       Host: rides-small-desired-profits.trycloudflare.com
     path: /c40ea5a1-3b10-4ad0-aebf-36c151b4ba7c-vm
   servername: rides-small-desired-profits.trycloudflare.com
-- name: 账号订阅使用设备数过多
-  type: ss
-  server: 127.0.0.1
-  port: 14444
-  cipher: aes-128-gcm
-  password: 549e8a7e-6e42-4997-b07e-28031e6a6ff4
-- name: xhttp vless TLS H1 🔀 f0 IP4/6
+- name: 剩余流量：0
   type: vless
-  server: f0.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
+  server: 82.22.26.11
+  port: 25680
+  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
+  network: tcp
   tls: true
-  client-fingerprint: android
-  servername: f0.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f1 IP4/6
+  client-fingerprint: chrome
+  servername: apple.com
+  flow: xtls-rprx-vision
+- name: 日本 IPv6 @befriendsvpn_bot
   type: vless
-  server: f1.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
+  server: 2a14:7586:6109:1::a125
+  port: 25680
+  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
+  network: tcp
   tls: true
-  client-fingerprint: android
-  servername: f1.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f3 IP4/6
+  client-fingerprint: chrome
+  servername: apple.com
+  flow: xtls-rprx-vision
+- name: 香港 IPv6 @befriendsvpn_bot
   type: vless
-  server: f3.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
+  server: 2a0e:97c0:3f0:1::598
+  port: 24685
+  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
+  network: tcp
   tls: true
-  client-fingerprint: android
-  servername: f3.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f4 IP4/6
+  client-fingerprint: chrome
+  servername: apple.com
+  flow: xtls-rprx-vision
+- name: easynode
   type: vless
-  server: f4.w-2.de5.net
+  server: $DOMAIN
   port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
+  uuid: $UUID
+  network: ws
   tls: true
-  client-fingerprint: android
-  servername: f4.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f5 IP4/6
+  client-fingerprint: chrome
+  ws-opts:
+    path: /$WS_PATH
+    headers:
+      Host: $DOMAIN
+- name: 'easynode #2'
   type: vless
-  server: f5.w-2.de5.net
+  server: $DOM
   port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
+  uuid: $UUID
+  network: ws
   tls: true
-  client-fingerprint: android
-  servername: f5.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f6 IP4/6
-  type: vless
-  server: f6.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: f6.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f7 IP4/6
-  type: vless
-  server: f7.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: f7.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f8 IP4/6
-  type: vless
-  server: f8.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: f8.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 f9 IP4/6
-  type: vless
-  server: f9.w-2.de5.net
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: f9.w-2.de5.net
-- name: xhttp vless TLS H1 🔀 o0 IP4/6
-  type: vless
-  server: o0.fu-2.ccwu.cc
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: o0.fu-2.ccwu.cc
-- name: xhttp vless TLS H1 🔀 o1 IP4/6
-  type: vless
-  server: o1.fu-2.ccwu.cc
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: o1.fu-2.ccwu.cc
-- name: xhttp vless TLS H1 🔀 o2 IP4/6
-  type: vless
-  server: o2.fu-2.ccwu.cc
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: o2.fu-2.ccwu.cc
-- name: xhttp vless TLS H1 🔀 o3 IP4/6
-  type: vless
-  server: o3.fu-2.ccwu.cc
-  port: 443
-  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
-  network: xhttp
-  tls: true
-  client-fingerprint: android
-  servername: o3.fu-2.ccwu.cc
+  client-fingerprint: chrome
+  ws-opts:
+    path: /$WS_PATH
+    headers:
+      Host: $DOM
 - name: end-gfw-kr3-VLESS
   type: vless
   server: 3.35.206.90
@@ -1382,23 +1303,13 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 157.22.241.229157.22.128.0/17美国(US
   - US 链式SSTP代理
   - 荷兰
-  - 账号订阅使用设备数过多
-  - xhttp vless TLS H1 🔀 f0 IP4/6
-  - xhttp vless TLS H1 🔀 f1 IP4/6
-  - xhttp vless TLS H1 🔀 f3 IP4/6
-  - xhttp vless TLS H1 🔀 f4 IP4/6
-  - xhttp vless TLS H1 🔀 f5 IP4/6
-  - xhttp vless TLS H1 🔀 f6 IP4/6
-  - xhttp vless TLS H1 🔀 f7 IP4/6
-  - xhttp vless TLS H1 🔀 f8 IP4/6
-  - xhttp vless TLS H1 🔀 f9 IP4/6
-  - xhttp vless TLS H1 🔀 o0 IP4/6
-  - xhttp vless TLS H1 🔀 o1 IP4/6
-  - xhttp vless TLS H1 🔀 o2 IP4/6
-  - xhttp vless TLS H1 🔀 o3 IP4/6
+  - 剩余流量：0
+  - 日本 IPv6 @befriendsvpn_bot
+  - 香港 IPv6 @befriendsvpn_bot
+  - easynode
+  - 'easynode #2'
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
   - '瑞典 V2CROSS.COM #2'
