@@ -3,87 +3,1073 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: US 链式SSTP代理
+- name: FullDownloadSpeed
   type: vless
-  server: cdn.664667.xyz
+  server: activebridge.cleanfoodshop.org
   port: 443
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  uuid: c8f1c8c4-7b93-46c6-b44a-443fede9dab7
   network: ws
   tls: true
-  client-fingerprint: chrome
-  servername: baoke.664667.xyz
+  client-fingerprint: firefox
+  servername: activebridge.cleanfoodshop.org
   ws-opts:
-    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
+    path: /media/ws/
     headers:
-      Host: baoke.664667.xyz
-- name: 荷兰
-  type: vmess
-  server: cdn.664667.xyz
-  port: 443
-  uuid: c40ea5a1-3b10-4ad0-aebf-36c151b4ba7c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: rides-small-desired-profits.trycloudflare.com
-    path: /c40ea5a1-3b10-4ad0-aebf-36c151b4ba7c-vm
-  servername: rides-small-desired-profits.trycloudflare.com
+      Host: activebridge.cleanfoodshop.org
 - name: 剩余流量：0
+  type: ss
+  server: 123.123.213.213
+  port: 53
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 香港 1 直连 CTCM
   type: vless
-  server: 82.22.26.11
-  port: 25680
-  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 日本 IPv6 @befriendsvpn_bot
-  type: vless
-  server: 2a14:7586:6109:1::a125
-  port: 25680
-  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 香港 IPv6 @befriendsvpn_bot
-  type: vless
-  server: 2a0e:97c0:3f0:1::598
-  port: 24685
-  uuid: 999bcd00-5a3f-4f07-959a-498af9687c91
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: easynode
-  type: vless
-  server: $DOMAIN
+  server: hkgtv.hkdsync.com
   port: 443
-  uuid: $UUID
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: qq
+  servername: hkcloud01.hkcloudhost.xyz
+  ws-opts:
+    path: /watch
+    headers:
+      Host: hkcloud01.hkcloudhost.xyz
+- name: 香港 2 直连 CTCM
+  type: vless
+  server: hkgtv.hkdsync.com
+  port: 2083
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: qq
+  servername: hkcloud02.hkcloudhost.xyz
+  ws-opts:
+    path: /watch
+    headers:
+      Host: hkcloud02.hkcloudhost.xyz
+- name: 香港 3 直连 CTCM
+  type: vless
+  server: hkgtv.hkdsync.com
+  port: 2053
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: safari
+  servername: hkcloud03.hkcloudhost.xyz
+  ws-opts:
+    path: /watch
+    headers:
+      Host: hk-refdl03.hkcloudin.xyz
+- name: 香港 5 直连 CTCM
+  type: vless
+  server: hkgtv.hkdsync.com
+  port: 2095
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: false
+  ws-opts:
+    path: /api
+    headers:
+      Host: cdn-ape1.apnetcloud.xyz
+- name: 新加坡 1 直连 CTCM
+  type: vless
+  server: hkgtv.hkdsync.com
+  port: 2096
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: file01-dl.files-sgpdl.xyz
+  ws-opts:
+    path: /api
+    headers:
+      Host: file01-dl.files-sgpdl.xyz
+- name: 俄罗斯 B
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1025
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 香港 01
+  type: vless
+  server: hk90s1.interorbit-link.xyz
+  port: 1251
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 02
+  type: vless
+  server: hk07ss-b.interorbit-link.xyz
+  port: 611
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 03
+  type: vless
+  server: cloud08-2.interorbit-link.xyz
+  port: 1146
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 04
+  type: vless
+  server: h7-hk07.interorbit-link.xyz
+  port: 4010
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 05 电信推荐
+  type: vless
+  server: zs-hk4nu-t.center-link.org
+  port: 1031
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 06
+  type: vless
+  server: hk90s1.interorbit-link.xyz
+  port: 1257
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 07
+  type: vless
+  server: h7-hk07.interorbit-link.xyz
+  port: 4013
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 08
+  type: vless
+  server: hk90s1.interorbit-link.xyz
+  port: 1271
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 09
+  type: vless
+  server: cloud08-2.interorbit-link.xyz
+  port: 1150
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 10
+  type: vless
+  server: h7-hk07.interorbit-link.xyz
+  port: 4023
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 11 电信推荐
+  type: vless
+  server: zs-hk4nu-t.center-link.org
+  port: 1033
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 12
+  type: vless
+  server: cloud08-2.interorbit-link.xyz
+  port: 1149
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 13
+  type: vless
+  server: hk07ss-b.interorbit-link.xyz
+  port: 614
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 14 电信推荐
+  type: vless
+  server: zs-hk4nu-t.center-link.org
+  port: 1035
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 香港 15
+  type: vless
+  server: sunruns-0under.cloud4orbit.com
+  port: 1120
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 日本 A
+  type: vless
+  server: jp-cloudf.cloud4orbit.com
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: qq
+  servername: download.epicgames.com
+  flow: xtls-rprx-vision
+- name: 日本 B
+  type: vless
+  server: jp-cloudf.cloud4orbit.com
+  port: 8443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: download.epicgames.com
+  flow: xtls-rprx-vision
+- name: '[Vless] 日本 [直连'
+  type: vless
+  server: unjpcloudz-az.outleft-hy.xyz
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: qq
+  servername: fastcdn.hoyoverse.com
+  flow: xtls-rprx-vision
+- name: '[Vless] 日本 [直连-2'
+  type: vless
+  server: unjpcloudz-bz.outleft-hy.xyz
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: fastcdn.hoyoverse.com
+  flow: xtls-rprx-vision
+- name: '[Vless] 新加坡 1 [直连'
+  type: vless
+  server: cloudgp-sgp-a.outleft-hy.xyz
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: ios
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+- name: '[Vless] 新加坡 2 [直连'
+  type: vless
+  server: cloudgp-sgp-b.outleft-hy.xyz
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+- name: 新加坡 A
+  type: vless
+  server: e-asia-a.interorbit-link.xyz
+  port: 635
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: ios
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 新加坡 B
+  type: vless
+  server: e-asia-a.interorbit-link.xyz
+  port: 736
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: safari
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 新加坡 C
+  type: vless
+  server: e-asia-a.interorbit-link.xyz
+  port: 739
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: ios
+  servername: sns-video-al.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 01
+  type: vless
+  server: us-a3-1.interorbit-link.xyz
+  port: 1450
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: sns-video-hw.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 02
+  type: vless
+  server: us-a3-1.interorbit-link.xyz
+  port: 1460
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: qq
+  servername: sns-video-hw.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 03
+  type: vless
+  server: us-a3-1.interorbit-link.xyz
+  port: 1470
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: edge
+  servername: sns-video-hw.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 04
+  type: vless
+  server: us-a3-1.interorbit-link.xyz
+  port: 1480
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: ios
+  servername: sns-video-hw.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 05
+  type: vless
+  server: us-a3-1.interorbit-link.xyz
+  port: 1490
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: qq
+  servername: sns-video-hw.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 06 CTCM
+  type: vless
+  server: ustv.hkdsync.com
+  port: 443
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: us-dl1.fileuscloud.xyz
+  ws-opts:
+    path: /uslag
+    headers:
+      Host: us-dl1.fileuscloud.xyz
+- name: 美国 07 CTCM
+  type: vless
+  server: ustv.hkdsync.com
+  port: 2083
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
   network: ws
   tls: true
   client-fingerprint: chrome
+  servername: us-dl2.fileuscloud.xyz
   ws-opts:
-    path: /$WS_PATH
+    path: /uslag
     headers:
-      Host: $DOMAIN
-- name: 'easynode #2'
+      Host: us-dl2.fileuscloud.xyz
+- name: 美国 08 Gemini 测试
   type: vless
-  server: $DOM
-  port: 443
-  uuid: $UUID
-  network: ws
+  server: muus-2.interorbit-link.xyz
+  port: 732
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
   tls: true
   client-fingerprint: chrome
+  servername: sns-video-qc.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 09
+  type: vless
+  server: muus-2.interorbit-link.xyz
+  port: 741
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: sns-video-qc.xhscdn.com
+  flow: xtls-rprx-vision
+- name: 美国 10 CTCM
+  type: vless
+  server: ustv.hkdsync.com
+  port: 2053
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+  network: ws
+  tls: true
+  client-fingerprint: edge
+  servername: us-dl3.fileuscloud.xyz
   ws-opts:
-    path: /$WS_PATH
+    path: /uslag
     headers:
-      Host: $DOM
+      Host: us-dl3.fileuscloud.xyz
+- name: 加拿大
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1069
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 英国 A
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1055
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 英国 B
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1057
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 印度
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1053
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 土耳其
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1049
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: 意大利
+  type: ss
+  server: d8eur-08.cloud4orbit.com
+  port: 1061
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+- name: xhttp vless TLS H1 🔀 k0 IP4/6
+  type: vless
+  server: k0.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k0.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k2 IP4/6
+  type: vless
+  server: k2.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k2.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k3 IP4/6
+  type: vless
+  server: k3.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k3.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k4 IP4/6
+  type: vless
+  server: k4.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k4.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k5 IP4/6
+  type: vless
+  server: k5.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k5.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k6 IP4/6
+  type: vless
+  server: k6.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k6.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k7 IP4/6
+  type: vless
+  server: k7.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k7.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k8 IP4/6
+  type: vless
+  server: k8.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k8.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 k9 IP4/6
+  type: vless
+  server: k9.huangshang.hidns.co
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: k9.huangshang.hidns.co
+- name: xhttp vless TLS H1 🔀 u0 IP4/6
+  type: vless
+  server: u0.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u0.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u1 IP4/6
+  type: vless
+  server: u1.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u1.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u2 IP4/6
+  type: vless
+  server: u2.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u2.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u3 IP4/6
+  type: vless
+  server: u3.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u3.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u4 IP4/6
+  type: vless
+  server: u4.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u4.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u5 IP4/6
+  type: vless
+  server: u5.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u5.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u6 IP4/6
+  type: vless
+  server: u6.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u6.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u7 IP4/6
+  type: vless
+  server: u7.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u7.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u8 IP4/6
+  type: vless
+  server: u8.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u8.iran.kz.ci
+- name: xhttp vless TLS H1 🔀 u9 IP4/6
+  type: vless
+  server: u9.iran.kz.ci
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u9.iran.kz.ci
+- name: 'xhttp vless TLS H1 🔀 u0 IP4/6 #2'
+  type: vless
+  server: u0.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u0.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u1 IP4/6 #2'
+  type: vless
+  server: u1.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u1.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u2 IP4/6 #2'
+  type: vless
+  server: u2.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u2.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u3 IP4/6 #2'
+  type: vless
+  server: u3.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u3.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u4 IP4/6 #2'
+  type: vless
+  server: u4.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u4.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u5 IP4/6 #2'
+  type: vless
+  server: u5.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u5.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u6 IP4/6 #2'
+  type: vless
+  server: u6.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u6.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u7 IP4/6 #2'
+  type: vless
+  server: u7.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u7.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u8 IP4/6 #2'
+  type: vless
+  server: u8.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u8.0k0.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 u9 IP4/6 #2'
+  type: vless
+  server: u9.0k0.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: u9.0k0.ccwu.cc
+- name: xhttp vless TLS H1 🔀 hh IP4/6
+  type: vless
+  server: hh.1xu.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: hh.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h0 IP4/6
+  type: vless
+  server: h0.1xu.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h0.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h1 IP4/6
+  type: vless
+  server: h1.1xu.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h1.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h2 IP4/6
+  type: vless
+  server: h2.1xu.ccwu.cc
+  port: 443
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h2.1xu.ccwu.cc
+- name: xhttp vless TLS H2 🔀 h2 IP4/6
+  type: vless
+  server: h2.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: h2.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h3 IP4/6
+  type: vless
+  server: h3.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h3.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h4 IP4/6
+  type: vless
+  server: h4.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h4.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h5 IP4/6
+  type: vless
+  server: h5.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h5.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h6 IP4/6
+  type: vless
+  server: h6.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h6.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h7 IP4/6
+  type: vless
+  server: h7.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h7.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h8 IP4/6
+  type: vless
+  server: h8.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h8.1xu.ccwu.cc
+- name: xhttp vless TLS H1 🔀 h9 IP4/6
+  type: vless
+  server: h9.1xu.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h9.1xu.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h0 IP4/6 #2'
+  type: vless
+  server: h0.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h0.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h1 IP4/6 #2'
+  type: vless
+  server: h1.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h1.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h2 IP4/6 #2'
+  type: vless
+  server: h2.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h2.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h3 IP4/6 #2'
+  type: vless
+  server: h3.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h3.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h4 IP4/6 #2'
+  type: vless
+  server: h4.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h4.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h5 IP4/6 #2'
+  type: vless
+  server: h5.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h5.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h6 IP4/6 #2'
+  type: vless
+  server: h6.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h6.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h7 IP4/6 #2'
+  type: vless
+  server: h7.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h7.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h8 IP4/6 #2'
+  type: vless
+  server: h8.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h8.t2y.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 h9 IP4/6 #2'
+  type: vless
+  server: h9.t2y.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: h9.t2y.ccwu.cc
+- name: xhttp vless TLS H1 🔀 y0 IP4/6
+  type: vless
+  server: y0.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y0.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y1 IP4/6
+  type: vless
+  server: y1.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y1.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y2 IP4/6
+  type: vless
+  server: y2.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y2.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y3 IP4/6
+  type: vless
+  server: y3.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y3.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y4 IP4/6
+  type: vless
+  server: y4.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y4.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y5 IP4/6
+  type: vless
+  server: y5.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y5.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y6 IP4/6
+  type: vless
+  server: y6.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y6.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y7 IP4/6
+  type: vless
+  server: y7.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y7.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y8 IP4/6
+  type: vless
+  server: y8.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y8.ujk.indevs.in
+- name: xhttp vless TLS H1 🔀 y9 IP4/6
+  type: vless
+  server: y9.ujk.indevs.in
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y9.ujk.indevs.in
+- name: 'xhttp vless TLS H1 🔀 y0 IP4/6 #2'
+  type: vless
+  server: y0.so7.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y0.so7.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 y1 IP4/6 #2'
+  type: vless
+  server: y1.so7.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y1.so7.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 y2 IP4/6 #2'
+  type: vless
+  server: y2.so7.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y2.so7.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 y3 IP4/6 #2'
+  type: vless
+  server: y3.so7.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y3.so7.ccwu.cc
+- name: 'xhttp vless TLS H1 🔀 y4 IP4/6 #2'
+  type: vless
+  server: y4.so7.ccwu.cc
+  port: 443
+  uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
+  network: xhttp
+  tls: true
+  client-fingerprint: android
+  servername: y4.so7.ccwu.cc
 - name: end-gfw-kr3-VLESS
   type: vless
   server: 3.35.206.90
@@ -1303,13 +2289,120 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - US 链式SSTP代理
-  - 荷兰
+  - FullDownloadSpeed
   - 剩余流量：0
-  - 日本 IPv6 @befriendsvpn_bot
-  - 香港 IPv6 @befriendsvpn_bot
-  - easynode
-  - 'easynode #2'
+  - 香港 1 直连 CTCM
+  - 香港 2 直连 CTCM
+  - 香港 3 直连 CTCM
+  - 香港 5 直连 CTCM
+  - 新加坡 1 直连 CTCM
+  - 俄罗斯 B
+  - 香港 01
+  - 香港 02
+  - 香港 03
+  - 香港 04
+  - 香港 05 电信推荐
+  - 香港 06
+  - 香港 07
+  - 香港 08
+  - 香港 09
+  - 香港 10
+  - 香港 11 电信推荐
+  - 香港 12
+  - 香港 13
+  - 香港 14 电信推荐
+  - 香港 15
+  - 日本 A
+  - 日本 B
+  - '[Vless] 日本 [直连'
+  - '[Vless] 日本 [直连-2'
+  - '[Vless] 新加坡 1 [直连'
+  - '[Vless] 新加坡 2 [直连'
+  - 新加坡 A
+  - 新加坡 B
+  - 新加坡 C
+  - 美国 01
+  - 美国 02
+  - 美国 03
+  - 美国 04
+  - 美国 05
+  - 美国 06 CTCM
+  - 美国 07 CTCM
+  - 美国 08 Gemini 测试
+  - 美国 09
+  - 美国 10 CTCM
+  - 加拿大
+  - 英国 A
+  - 英国 B
+  - 印度
+  - 土耳其
+  - 意大利
+  - xhttp vless TLS H1 🔀 k0 IP4/6
+  - xhttp vless TLS H1 🔀 k2 IP4/6
+  - xhttp vless TLS H1 🔀 k3 IP4/6
+  - xhttp vless TLS H1 🔀 k4 IP4/6
+  - xhttp vless TLS H1 🔀 k5 IP4/6
+  - xhttp vless TLS H1 🔀 k6 IP4/6
+  - xhttp vless TLS H1 🔀 k7 IP4/6
+  - xhttp vless TLS H1 🔀 k8 IP4/6
+  - xhttp vless TLS H1 🔀 k9 IP4/6
+  - xhttp vless TLS H1 🔀 u0 IP4/6
+  - xhttp vless TLS H1 🔀 u1 IP4/6
+  - xhttp vless TLS H1 🔀 u2 IP4/6
+  - xhttp vless TLS H1 🔀 u3 IP4/6
+  - xhttp vless TLS H1 🔀 u4 IP4/6
+  - xhttp vless TLS H1 🔀 u5 IP4/6
+  - xhttp vless TLS H1 🔀 u6 IP4/6
+  - xhttp vless TLS H1 🔀 u7 IP4/6
+  - xhttp vless TLS H1 🔀 u8 IP4/6
+  - xhttp vless TLS H1 🔀 u9 IP4/6
+  - 'xhttp vless TLS H1 🔀 u0 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u1 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u2 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u3 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u4 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u5 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u6 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u7 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u8 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 u9 IP4/6 #2'
+  - xhttp vless TLS H1 🔀 hh IP4/6
+  - xhttp vless TLS H1 🔀 h0 IP4/6
+  - xhttp vless TLS H1 🔀 h1 IP4/6
+  - xhttp vless TLS H1 🔀 h2 IP4/6
+  - xhttp vless TLS H2 🔀 h2 IP4/6
+  - xhttp vless TLS H1 🔀 h3 IP4/6
+  - xhttp vless TLS H1 🔀 h4 IP4/6
+  - xhttp vless TLS H1 🔀 h5 IP4/6
+  - xhttp vless TLS H1 🔀 h6 IP4/6
+  - xhttp vless TLS H1 🔀 h7 IP4/6
+  - xhttp vless TLS H1 🔀 h8 IP4/6
+  - xhttp vless TLS H1 🔀 h9 IP4/6
+  - 'xhttp vless TLS H1 🔀 h0 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h1 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h2 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h3 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h4 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h5 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h6 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h7 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h8 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 h9 IP4/6 #2'
+  - xhttp vless TLS H1 🔀 y0 IP4/6
+  - xhttp vless TLS H1 🔀 y1 IP4/6
+  - xhttp vless TLS H1 🔀 y2 IP4/6
+  - xhttp vless TLS H1 🔀 y3 IP4/6
+  - xhttp vless TLS H1 🔀 y4 IP4/6
+  - xhttp vless TLS H1 🔀 y5 IP4/6
+  - xhttp vless TLS H1 🔀 y6 IP4/6
+  - xhttp vless TLS H1 🔀 y7 IP4/6
+  - xhttp vless TLS H1 🔀 y8 IP4/6
+  - xhttp vless TLS H1 🔀 y9 IP4/6
+  - 'xhttp vless TLS H1 🔀 y0 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 y1 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 y2 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 y3 IP4/6 #2'
+  - 'xhttp vless TLS H1 🔀 y4 IP4/6 #2'
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
   - '瑞典 V2CROSS.COM #2'
