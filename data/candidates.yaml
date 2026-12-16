@@ -3,971 +3,68 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 日本_189
+- name: ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING
   type: vless
-  server: 139.162.91.182
+  server: 172.67.188.1
   port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: itunes.apple.com
+  servername: youtube-the-user1980ai.894565.xyz
   ws-opts:
-    path: /ws
+    path: /youtube-user1980ai
     headers:
-      Host: itunes.apple.com
-- name: 日本_191
+      Host: youtube-the-user1980ai.894565.xyz
+- name: 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #2'
   type: vless
-  server: 45.76.100.165
+  server: 188.164.248.143
   port: 443
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: itunes.apple.com
+  servername: youtube-the-user1980ai.894565.xyz
   ws-opts:
-    path: /ws
+    path: /youtube-user1980ai
     headers:
-      Host: itunes.apple.com
-- name: 韩国_32
-  type: trojan
-  server: 02a.seoulcitygovernment.com.ua
-  port: 2050
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  network: tcp
-- name: 韩国_31
-  type: trojan
-  server: 01a.seoulcityhall.com.ua
-  port: 2051
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  network: tcp
-- name: 台湾_54
-  type: trojan
-  server: a04.taipeicitygovernment.com.ua
-  port: 3462
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  sni: 45.32.28.232
-  network: tcp
-- name: 香港_133
+      Host: youtube-the-user1980ai.894565.xyz
+- name: 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #3'
   type: vless
-  server: 191.223.39.187
+  server: 172.67.74.177
   port: 443
-  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: youtube-the-user1980ai.894565.xyz
+  ws-opts:
+    path: /youtube-user1980ai
+    headers:
+      Host: youtube-the-user1980ai.894565.xyz
+- name: 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #4'
+  type: vless
+  server: 104.17.145.43
+  port: 443
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: youtube-the-user1980ai.894565.xyz
+  ws-opts:
+    path: /youtube-user1980ai
+    headers:
+      Host: youtube-the-user1980ai.894565.xyz
+- name: 🇹🇼 台湾03-ipv6ASN 38136注册地 法国(FR)Akari Networks
+  type: vless
+  server: 2406:da18:a20:ed00:bc1f:53da:8cae:fa20
+  port: 26389
+  uuid: 739e0f35-4040-4ede-ab63-c967e5200146
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: www.17173.com
+  servername: www.tue.nl
   flow: xtls-rprx-vision
-- name: 剩余流量：0
-  type: vless
-  server: 82.22.26.12
-  port: 25680
-  uuid: 1352e8ba-4a1f-4aa2-ad31-47d43bd38a36
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 日本 IPv6 @befriendsvpn
-  type: vless
-  server: 2a14:7586:6109:1::a125
-  port: 25680
-  uuid: 1352e8ba-4a1f-4aa2-ad31-47d43bd38a36
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 香港 IPv6 @befriendsvpn
-  type: vless
-  server: 2a0e:97c0:3f0:1::598
-  port: 24685
-  uuid: 1352e8ba-4a1f-4aa2-ad31-47d43bd38a36
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 🇨🇦 加拿大 · 蒙特利尔
-  server: 5.161.29.49
-  port: 443
-  type: vless
-  uuid: 653d2378-9db4-4f40-af14-09eafb1184e2
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: yuyIHof7MFxLH0k_aCua0fOFBLVsG1ZNqVbpm5cgZ08
-    short-id: 93caf788e27c0962
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇦 加拿大 · 蒙特利尔 (备用)
-  server: 45.8.147.102
-  port: 443
-  type: vless
-  uuid: 399b0a3d-68be-43d9-a3ba-fe08ca0b2e08
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JAb8j9blc2pB3-v5ivoL7cj7mt8hpmKym6YMojrt-hY
-    short-id: 12e4c6eb41ea6b94
-  servername: www.intel.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇦 加拿大 · 多伦多
-  server: 45.130.169.41
-  port: 443
-  type: vless
-  uuid: 3b41bc0c-cd9c-4f1b-8f41-70860f75c080
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: dQLiXkiz_bp1cGZOBGshtrzJWqZ79mBAtd0ly2ahnxY
-    short-id: 7d917ccf0ac8ae1d
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇦 加拿大 · 多伦多 (备用)
-  server: 212.109.198.231
-  port: 443
-  type: vless
-  uuid: 439787ca-def0-4f4e-b443-b0da4e253da2
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 2i9gFS3Gyn1n_0H2wTd5_9MWXnBftyrriO1DhEE8YS8
-    short-id: cab8be067a179b8b
-  servername: www.samsung.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇭 瑞士 · 伯尔尼
-  server: 157.22.192.233
-  port: 443
-  type: vless
-  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
-    short-id: 843f1527bf032568
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇭 瑞士 · 伯尔尼 (备用)
-  server: 212.109.218.189
-  port: 443
-  type: vless
-  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
-    short-id: 0c203e78519eb899
-  servername: www.lenovo.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 法兰克福
-  server: 83.220.172.43
-  port: 443
-  type: vless
-  uuid: 72a5e1ec-62f3-4f09-8a9c-3b3cfc9aa05a
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 51WpEmaB0kVCWO26BnffqUrhHNGMyoZk-wDDs2DaciU
-    short-id: 596cf9a01136c94a
-  servername: www.lamoda.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 法兰克福 (备用)
-  server: 176.12.70.130
-  port: 443
-  type: vless
-  uuid: 66ca75eb-60ea-4bf5-8f48-ac46981494c0
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SM6hbiPWXdbTamYFX8bNsbFxoc597oEvRuJsIhD41TY
-    short-id: 23b63340a3cb274b
-  servername: www.lenovo.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇺🇸 美国 · 阿什本
-  server: 5.161.16.83
-  port: 443
-  type: vless
-  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
-  tls: true
-  tfo: false
-  skip-cert-verify: false
-  reality-opts:
-    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
-    short-id: bec997b2f7
-  servername: www.oracle.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇺🇸 美国 · 阿什本 (备用)
-  server: 45.130.169.46
-  port: 443
-  type: vless
-  uuid: c2f385ad-de99-4e8d-bcc7-573950739c0f
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: W3fFgOIn1ujrv9PCHTk4g2kErZgeDHb7jHHTfinpnEc
-    short-id: fa2df73d5b40fc9d
-  servername: www.lenovo.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇬🇧 英国 · 伦敦
-  server: 31.77.10.49
-  port: 443
-  type: vless
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
-    short-id: b7f1063a40
-  servername: www.nvidia.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇬🇧 英国 · 伦敦 (备用)
-  server: 212.57.127.65
-  port: 443
-  type: vless
-  uuid: 5194c9a8-116f-476c-8944-e43722c80c8b
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: lAcWtHEZ_6dksfhN4Lq6PB4cixv-GxixAu9RXsUAGBQ
-    short-id: 93e8cc5cab915d7e
-  servername: www.samsung.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇰 丹麦 · 哥本哈根
-  server: 62.109.25.192
-  port: 443
-  type: vless
-  uuid: cf91be8a-89ae-4cf0-8a3d-552d4c6ba806
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: eWazTVmXS2SLTeMs_bfJdBVK5invWWS3V_aJy6ShhnU
-    short-id: 7b85f2b00fb5d216
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇰 丹麦 · 哥本哈根 (备用)
-  server: 5.161.18.186
-  port: 443
-  type: vless
-  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
-    short-id: 82ac653a007b1ae8
-  servername: www.ya.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇰 丹麦 · 哥本哈根 (备用) 2
-  server: 45.8.146.177
-  port: 443
-  type: vless
-  uuid: 93a2996c-3ed4-4cde-ac4f-8e572d1784de
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: WJJOWMMAIw5h6I_fCCQkykQmznqMNxVJyNq0jTPtY3E
-    short-id: db94f53f3d83b8a0
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇵🇱 波兰 · 华沙
-  server: 82.146.57.148
-  port: 443
-  type: vless
-  uuid: 1eb3e1d0-7353-49c3-88a1-6ad4df6069cd
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SJoePLhAjW6T2ZiaQH7bn42km2P3xxj5kyBkc1lErg4
-    short-id: 0ea7f578a10eda83
-  servername: www.intel.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇵🇱 波兰 · 华沙 (备用)
-  server: 62.109.10.98
-  port: 443
-  type: vless
-  uuid: 52dd910a-4cd1-42d6-88c3-bd7fc6b2e5dd
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: cMqKDPkC9pUOzSDUgJ5Zq3iOKA8VLmYe09W4JgyyFh0
-    short-id: f9161ee5ceeaf9de
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇵🇱 波兰 · 克拉科夫
-  server: 212.57.115.255
-  port: 443
-  type: vless
-  uuid: f89bf5d5-7928-4e87-9067-472f5c9445b3
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: yVeneA9F3rPYqLf0UimYrkdnAZvvizg7zL33Nfh0lCo
-    short-id: 68ea887afaa475fb
-  servername: www.mvideo.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇫🇷 法国 · 巴黎
-  server: 48.102.167.68
-  port: 443
-  type: vless
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇫🇷 法国 · 巴黎 (备用)
-  server: 212.57.127.165
-  port: 443
-  type: vless
-  uuid: c79102ca-702e-4913-b8f5-e7f3134c4b04
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Fe6uwTOELCiJw9lxVZ5Y6GBAPJJ-dKD0-yvf9KFA5Qk
-    short-id: 7c4cde5aa232ab87
-  servername: www.dell.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇫🇷 法国 · 里昂
-  server: 185.43.7.212
-  port: 443
-  type: vless
-  uuid: c6d278fa-99a0-4787-a595-ae078b1ebe99
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Eghz2nrgP--OIf8AD_m8Jda1aOAmls9cqov4QYg77Co
-    short-id: 499e81dca686645a
-  servername: www.dell.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇫🇷 法国 · 里昂 (备用)
-  server: 45.8.147.155
-  port: 443
-  type: vless
-  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
-    short-id: 66b0cc1f14a27ff9
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 格拉茨
-  server: 78.47.57.251
-  port: 443
-  type: vless
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 格拉茨 (备用)
-  server: 45.130.169.47
-  port: 443
-  type: vless
-  uuid: 40316d81-3862-4223-bce4-7026706e82f0
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SbilHUNSR0boev0k3Qu0xZLmuhon3VssSMv7AGAhGxQ
-    short-id: 282e2d50a4001847
-  servername: www.lenovo.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 维也纳
-  server: 91.98.98.152
-  port: 443
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 维也纳 (备用)
-  server: 45.130.169.48
-  port: 443
-  type: vless
-  uuid: 04ebf222-73ed-4d41-95c2-b8a2b56a70c7
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: tAn2mXJV06eaKmYyhlgs1Q1cS_YNUa65HrjWd2KQqB0
-    short-id: b893bb4d430a62e2
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 阿姆斯特丹
-  server: 5.161.29.23
-  port: 443
-  type: vless
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 阿姆斯特丹 (备用)
-  server: 45.8.147.103
-  port: 443
-  type: vless
-  uuid: ddf72314-736b-4824-bb47-5a6deca0490a
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 3gtmNFxbZXed9h5HJg_a-DtT8vIxQ76hZOpIv12vGQ0
-    short-id: ae7ccaf2e685f210
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇭 瑞士 · 苏黎世
-  server: 92.118.88.6
-  port: 443
-  type: vless
-  uuid: 401829bf-9f20-4cca-b2b1-a42dc21a272b
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: cGckLDKra-lfy3s9flYbwt64kevacu6FAHpZwURNm1k
-    short-id: 19b577116591b2df
-  servername: www.lamoda.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇨🇭 瑞士 · 苏黎世 (备用)
-  server: 188.120.253.5
-  port: 443
-  type: vless
-  uuid: 03eddb6b-e3cf-4c4f-8e79-fc1e5c3aeb1a
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 0LCWSQCwuLd2XgijA_I73U5NRLPTzwjTeOTomN4Z8C0
-    short-id: fd13b67ff4498c47
-  servername: www.intel.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇱🇹 立陶宛 · 维尔纽斯
-  server: 157.22.192.234
-  port: 443
-  type: vless
-  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
-    short-id: 14b06766e0c1d3b2
-  servername: www.lamoda.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇷🇴 罗马尼亚 · 沃尔伦塔里
-  server: 31.77.129.187
-  port: 443
-  type: vless
-  uuid: 600ad87c-a7ac-4f5f-af54-77c488bdbf37
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k
-    short-id: fafeb7d1fb8c
-  servername: www.arm.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇷🇴 罗马尼亚 · 沃尔伦塔里 (备用)
-  server: 212.109.196.181
-  port: 443
-  type: vless
-  uuid: 3372309d-1ac4-4cb6-8749-043cd90c99c2
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1K_8JGNLvZl7Qe6lAy60iDqK3YwmUwmyNoWO-qL1pnQ
-    short-id: 156e4e2e59b76d9d
-  servername: www.avito.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇫🇮 芬兰 · 赫尔辛基
-  server: 48.102.166.185
-  port: 443
-  type: hysteria2
-  password: aa1277571258a76e3274aa6bb30e38aa
-  auth: aa1277571258a76e3274aa6bb30e38aa
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-- name: 🇫🇮 芬兰 · 赫尔辛基 (备用)
-  server: 212.109.218.177
-  port: 443
-  type: vless
-  uuid: 0105e288-c605-4534-823a-9309b59a5ea8
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: W6DqgFJYo9UtJ7itrPbuOd0Vva33k4cCXcbfLtHxeTA
-    short-id: 70c81bf75e909b23
-  servername: www.intel.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 鹿特丹
-  server: 157.22.192.25
-  port: 443
-  type: vless
-  uuid: d4683ba9-767a-46b6-a520-99cd637881f5
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: HwNYQ2jBY8dMoGXEYd50ZtT5prUjBOCyjVW5p08rGDA
-    short-id: 5bf1d7c08b7bdae4
-  servername: www.lamoda.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 鹿特丹 (备用)
-  server: 188.120.253.25
-  port: 443
-  type: vless
-  uuid: 87f2eb60-db67-41a4-951d-ae9e65ac8086
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: vQwZGktkG8aUGwCaLBEdbUh3m1Bjk2ws_kKsYJIVoAg
-    short-id: 8c83f72dbb07d862
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇪🇸 西班牙 · 巴塞罗那
-  server: 157.22.203.73
-  port: 443
-  type: vless
-  uuid: 78be2637-75aa-4574-9431-8f1d89f1cb20
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: pa0mC6volS13hfJRTLFrwQ90kYBpxuFcslA78lRC91c
-    short-id: 65c9629e7aff55dd
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇸🇪 瑞典 · 斯德哥尔摩
-  server: 188.120.242.166
-  port: 443
-  type: vless
-  uuid: dc301e6f-ab3a-404e-9115-933d892442ac
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: IwFWDwQfAFATBXon7fD0SzSN3pXTzdth2exDZy_oATY
-    short-id: 053d4400cdb79642
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 迪门
-  server: 178.130.46.77
-  port: 443
-  type: vless
-  uuid: f4e6c89d-42e8-4a96-9a29-99645f97f755
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do
-    short-id: a0965d38b04e
-  servername: www.netlify.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 迪门 (备用)
-  server: 45.8.146.165
-  port: 443
-  type: vless
-  uuid: c6426968-9b63-4681-b8fe-2731fe0b1025
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: MPcEilmOtUmA7ifVMIvWRHrmvdUemmUMVIWlKX8CVTs
-    short-id: 92e3faef8b100487
-  servername: hh.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 柏林
-  server: 157.22.192.245
-  port: 443
-  type: vless
-  uuid: 4be8501a-0739-4009-86b4-6e45716e78ae
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: gMxdr_IGOh3ZT0P3yV_NbEhwTnf10KcANZzf0O_W0Vo
-    short-id: 65cdd933a34fbbf5
-  servername: hh.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 柏林 (备用)
-  server: 45.8.147.216
-  port: 443
-  type: vless
-  uuid: 3af7049d-4fba-4a37-9896-442ded3d8043
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: y2XUR2ou62M3lutrmysNPlifaWwSwQyxTzqbGAQVREI
-    short-id: 006c98340eea08b9
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 柏林 (备用) 2
-  server: 45.8.146.174
-  port: 443
-  type: vless
-  uuid: 912cf112-56c3-4bef-a7a1-afa537d2a316
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8v0Uut1rCj6ZYXFAVaj3o-S2O4p45rfF7xwOiLvqnBs
-    short-id: 461546adbfb4c803
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 慕尼黑
-  server: 45.8.144.75
-  port: 443
-  type: vless
-  uuid: 90e2fbf9-eb16-4fe8-9130-a8b6b3b801ce
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: FIkCUSm5xawFHjJ0uG6nja-wkiIelWBpHxles7IgXUI
-    short-id: 944c78c55f0f80b2
-  servername: www.ozon.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 慕尼黑 (备用)
-  server: 45.8.146.176
-  port: 443
-  type: vless
-  uuid: 1bc3d11d-2b62-441c-a690-eeecbb77a267
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: y5gpu9gkUFfikZxeGwJ-pvc1AANHn2Jbz0qYwI2LGF0
-    short-id: 480ab638f6abafe9
-  servername: www.sony.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 因斯布鲁克
-  server: 185.246.65.167
-  port: 443
-  type: vless
-  uuid: 09fafe72-2938-43ce-b701-55846302adb5
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SxW5l7ZXvJlf4twmjKzrYD2nzZfZtuHeyCjTD8dgI2s
-    short-id: dd984a7811f174d1
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇦🇹 奥地利 · 因斯布鲁克 (备用)
-  server: 45.8.146.178
-  port: 443
-  type: vless
-  uuid: d4d09080-7071-4ba0-b794-f72c921e8206
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: hzLQZwnhZGaRVi-k-iTAQO_nMy8si3RdX4vf2qa8QDk
-    short-id: 3b5d9cdeadc69e26
-  servername: www.nvidia.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 凯尔克拉德
-  server: 157.22.193.82
-  port: 443
-  type: vless
-  uuid: f06ac5fb-1ecc-467b-8f7a-d171d3d7332d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: AEQlFLR11TrMsjRFfF7fgTjiowjtWj5sR8XLSN35YlE
-    short-id: 1337cef7b938ac92
-  servername: www.ozon.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 凯尔克拉德 (备用)
-  server: 45.8.147.166
-  port: 443
-  type: vless
-  uuid: 4e5a95f5-f105-4497-be3a-b2ec8d5b11a1
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: cokDC1SqtzdUku-ED1YrEp5Ln80kCmtisXiIzzmRjV4
-    short-id: f78ad9e552076c7c
-  servername: www.sony.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 海尔伦
-  server: 82.146.46.92
-  port: 443
-  type: vless
-  uuid: 788d0762-911f-4664-9305-b8d9733f969d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 4JCyqc90dOl2Qno4mBAyNZja30VGg7XOy0Q-6e2vnlk
-    short-id: 9e52c6f65f11ee91
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 阿姆斯特尔芬
-  server: 91.132.190.191
-  port: 443
-  type: vless
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: 793396d68d218397
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇳🇱 荷兰 · 阿姆斯特尔芬 (备用)
-  server: 212.109.198.77
-  port: 443
-  type: vless
-  uuid: 38628524-0ca1-4a9d-ab7c-5a8b5dfc7685
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: NyMcACbWjlCVu6Ow-VfzrOs1OtxJjaRLjEyCHR5Idjs
-    short-id: 7225452286d5824c
-  servername: www.python.org
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇵🇱 波兰 · 格但斯克
-  server: 92.118.91.210
-  port: 443
-  type: vless
-  uuid: 603c0edc-3294-44b0-a0aa-f1c95317f1a4
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: BojXXh7aFgaDB4oFgXVIeWb9UshB2z6fyY89TJWfEHM
-    short-id: 8909e97587c45649
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇵🇱 波兰 · 格但斯克 (备用)
-  server: 45.8.147.192
-  port: 443
-  type: vless
-  uuid: 528e364c-f003-45cd-a233-e9f3cade05b4
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Ur9vZF4NaU8OGbb978BTm4Aqt_lejYPHc4TCSdEXQGk
-    short-id: ca098d0503a9d0f3
-  servername: www.dell.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 特里尔
-  server: 157.22.193.158
-  port: 443
-  type: vless
-  uuid: aba8b053-9752-469d-b442-465bf53879ad
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: cj8hWnEAzdEKkyxiCcS1AErz4aBHTMeDhglF6tEHkn0
-    short-id: 980859fdfea0d4d4
-  servername: www.wildberries.ru
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇩🇪 德国 · 特里尔 (备用)
-  server: 45.8.147.165
-  port: 443
-  type: vless
-  uuid: f70688e2-c1f0-4d9b-a356-0a05b1248189
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: qiKp_wjlqaB-tXbLBRaIQYf5vD9Uf5uGi6d8BH02-00
-    short-id: 54001ac796cdab4a
-  servername: www.intel.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇺🇸 德国 · 美因茨
-  server: 45.8.146.172
-  port: 443
-  type: vless
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg
-    short-id: f78bf48629ccc913
-  servername: www.logitech.com
-  client-fingerprint: firefox
-  network: tcp
-- name: 🇺🇸 德国 · 美因茨 (备用)
-  server: 188.120.250.121
-  port: 443
-  type: vless
-  uuid: 2f50905e-e9a7-4593-93d6-e9c4e8d18f11
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
-  reality-opts:
-    public-key: ukJb1wFr6WnPwL2PT4eIW93lGE2-O9EKtYbD8ivXDyA
-    short-id: 1ecc12817511df58
-  servername: www.asus.com
-  client-fingerprint: firefox
-  network: tcp
 - name: end-gfw-sg33-VLESS
   type: vless
   server: 13.229.52.133
@@ -1043,94 +140,52 @@ proxies:
   client-fingerprint: chrome
   servername: ttimes.co.kr
   flow: xtls-rprx-vision
-- name: end-gfw-sg89-VLESS
+- name: end-gfw-kr64-VLESS
   type: vless
-  server: 54.179.28.97
+  server: 13.124.43.2
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: nbsdev2.nprd.nationalbillingsystem.sg
+  servername: sally.coach
+  flow: xtls-rprx-vision
+- name: end-gfw-kr64-HY2
+  type: hysteria2
+  server: 13.124.43.2
+  port: 443
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: end-gfw-kr64-SS
+  type: ss
+  server: 13.124.43.2
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: end-gfw-sg89-VLESS
+  type: vless
+  server: 13.229.213.213
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: orchardgateway.sg
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.179.28.97
+  server: 13.229.213.213
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.179.28.97
+  server: 13.229.213.213
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: 塞舌尔(v2clash.blog 2026-11.19更新
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
-- name: 西班牙(v2clash.blog 2026-11.19更新
-  type: vless
-  server: 196.245.52.187
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 04535dt.us8.h1clayd.click
-- name: SG新加坡(v2clash.blog 2026-11.19更新
-  type: vless
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US美国(v2clash.blog 2026-11.19更新
-  type: vless
-  server: 104.17.99.49
-  port: 443
-  uuid: 5821f560-4156-4faf-80ec-9d798b128090
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: cdn.lahjy.xyz
-  ws-opts:
-    path: /
-    headers:
-      Host: cdn.lahjy.xyz
-- name: NL荷兰(v2clash.blog 2026-11.19更新
-  type: vless
-  server: 8a2e72t.nl20.h1clayd.shop
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 8a2e72t.nl20.h1clayd.shop
-  flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-11.19更新 #2'
-  type: vless
-  server: 196.199.122.2
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
 - name: NL荷兰(v2clash.blog 2026-11.20更新
   type: vless
   server: dey.lnmarketplace.net
@@ -1149,6 +204,15 @@ proxies:
   cipher: auto
   tls: false
   network: tcp
+- name: 西班牙(v2clash.blog 2026-11.20更新
+  type: vless
+  server: 196.245.52.187
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 04535dt.us8.h1clayd.click
 - name: TW台湾(v2clash.blog 2026-11.20更新
   type: vless
   server: free.fugui.lol
@@ -1168,6 +232,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: 8a2e72t.nl20.h1clayd.shop
+  flow: xtls-rprx-vision
+- name: '西班牙(v2clash.blog 2026-11.20更新 #2'
+  type: vless
+  server: 196.196.149.80
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 7aa271t.es1.h1clayd.click
   flow: xtls-rprx-vision
 - name: US美国(v2clash.blog 2026-11.20更新
   type: vless
@@ -1248,6 +322,16 @@ proxies:
   client-fingerprint: chrome
   servername: swdist.apple.com
   flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-11.22更新 #2'
+  type: vless
+  server: 196.199.122.2
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 7aa271t.es1.h1clayd.click
+  flow: xtls-rprx-vision
 - name: SG新加坡(v2clash.blog 2026-11.22更新
   type: vless
   server: 196.196.148.85
@@ -1266,6 +350,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: swdist.apple.com
+  flow: xtls-rprx-vision
+- name: DE德国(v2clash.blog 2026-11.22更新
+  type: vless
+  server: 8a2e72t.nl20.h1clayd.shop
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: 8a2e72t.nl20.h1clayd.shop
   flow: xtls-rprx-vision
 - name: NL荷兰(v2clash.blog 2026-11.23更新
   type: vless
@@ -1378,6 +472,19 @@ proxies:
     path: /api/v1/guests/profiles/5de14443985f/
     headers:
       Host: mao.kipfelmao.de5.net
+- name: SG新加坡(v2clash.blog 2026-11.25更新
+  type: vless
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  client-fingerprint: unsafe
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: NL荷兰(v2clash.blog 2026-11.25更新
   type: vless
   server: 188.164.248.110
@@ -2171,78 +1278,79 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: y0.fi-9.ccwu.cc
+- name: US美国(v2clash.blog 2026-12.15更新
+  type: vless
+  server: g8.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: g8.fi-9.ccwu.cc
+- name: 'US美国(v2clash.blog 2026-12.15更新 #2'
+  type: vless
+  server: v6.fi-9.ccwu.cc
+  port: 443
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: v6.fi-9.ccwu.cc
+- name: 'US美国(v2clash.blog 2026-12.15更新 #3'
+  type: vless
+  server: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+  port: 443
+  uuid: 0f82ba4b-3a55-468d-bb89-ec2e25e21699
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+- name: NL荷兰(v2clash.blog 2026-12.15更新
+  type: vless
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
+  tls: true
+  client-fingerprint: chrome
+  servername: 717252g.nl8.h1clayd.click
+- name: 'US美国(v2clash.blog 2026-12.15更新 #4'
+  type: vless
+  server: u9.000000805.kdns.fr
+  port: 443
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: u9.000000805.kdns.fr
+- name: 'US美国(v2clash.blog 2026-12.15更新 #5'
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: bdc5a0t.lt4.h1clayd.click
+- name: EE爱沙尼亚(v2clash.blog 2026-12.15更新
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 日本_189
-  - 日本_191
-  - 韩国_32
-  - 韩国_31
-  - 台湾_54
-  - 香港_133
-  - 剩余流量：0
-  - 日本 IPv6 @befriendsvpn
-  - 香港 IPv6 @befriendsvpn
-  - 🇨🇦 加拿大 · 蒙特利尔
-  - 🇨🇦 加拿大 · 蒙特利尔 (备用)
-  - 🇨🇦 加拿大 · 多伦多
-  - 🇨🇦 加拿大 · 多伦多 (备用)
-  - 🇨🇭 瑞士 · 伯尔尼
-  - 🇨🇭 瑞士 · 伯尔尼 (备用)
-  - 🇩🇪 德国 · 法兰克福
-  - 🇩🇪 德国 · 法兰克福 (备用)
-  - 🇺🇸 美国 · 阿什本
-  - 🇺🇸 美国 · 阿什本 (备用)
-  - 🇬🇧 英国 · 伦敦
-  - 🇬🇧 英国 · 伦敦 (备用)
-  - 🇩🇰 丹麦 · 哥本哈根
-  - 🇩🇰 丹麦 · 哥本哈根 (备用)
-  - 🇩🇰 丹麦 · 哥本哈根 (备用) 2
-  - 🇵🇱 波兰 · 华沙
-  - 🇵🇱 波兰 · 华沙 (备用)
-  - 🇵🇱 波兰 · 克拉科夫
-  - 🇫🇷 法国 · 巴黎
-  - 🇫🇷 法国 · 巴黎 (备用)
-  - 🇫🇷 法国 · 里昂
-  - 🇫🇷 法国 · 里昂 (备用)
-  - 🇦🇹 奥地利 · 格拉茨
-  - 🇦🇹 奥地利 · 格拉茨 (备用)
-  - 🇦🇹 奥地利 · 维也纳
-  - 🇦🇹 奥地利 · 维也纳 (备用)
-  - 🇳🇱 荷兰 · 阿姆斯特丹
-  - 🇳🇱 荷兰 · 阿姆斯特丹 (备用)
-  - 🇨🇭 瑞士 · 苏黎世
-  - 🇨🇭 瑞士 · 苏黎世 (备用)
-  - 🇱🇹 立陶宛 · 维尔纽斯
-  - 🇷🇴 罗马尼亚 · 沃尔伦塔里
-  - 🇷🇴 罗马尼亚 · 沃尔伦塔里 (备用)
-  - 🇫🇮 芬兰 · 赫尔辛基
-  - 🇫🇮 芬兰 · 赫尔辛基 (备用)
-  - 🇳🇱 荷兰 · 鹿特丹
-  - 🇳🇱 荷兰 · 鹿特丹 (备用)
-  - 🇪🇸 西班牙 · 巴塞罗那
-  - 🇸🇪 瑞典 · 斯德哥尔摩
-  - 🇳🇱 荷兰 · 迪门
-  - 🇳🇱 荷兰 · 迪门 (备用)
-  - 🇩🇪 德国 · 柏林
-  - 🇩🇪 德国 · 柏林 (备用)
-  - 🇩🇪 德国 · 柏林 (备用) 2
-  - 🇩🇪 德国 · 慕尼黑
-  - 🇩🇪 德国 · 慕尼黑 (备用)
-  - 🇦🇹 奥地利 · 因斯布鲁克
-  - 🇦🇹 奥地利 · 因斯布鲁克 (备用)
-  - 🇳🇱 荷兰 · 凯尔克拉德
-  - 🇳🇱 荷兰 · 凯尔克拉德 (备用)
-  - 🇳🇱 荷兰 · 海尔伦
-  - 🇳🇱 荷兰 · 阿姆斯特尔芬
-  - 🇳🇱 荷兰 · 阿姆斯特尔芬 (备用)
-  - 🇵🇱 波兰 · 格但斯克
-  - 🇵🇱 波兰 · 格但斯克 (备用)
-  - 🇩🇪 德国 · 特里尔
-  - 🇩🇪 德国 · 特里尔 (备用)
-  - 🇺🇸 德国 · 美因茨
-  - 🇺🇸 德国 · 美因茨 (备用)
+  - ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING
+  - 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #2'
+  - 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #3'
+  - 'ASN 36352美国(US) 加州 洛杉矶AS-COLOCROSSING #4'
+  - 🇹🇼 台湾03-ipv6ASN 38136注册地 法国(FR)Akari Networks
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
@@ -2250,19 +1358,18 @@ proxy-groups:
   - 美国 CloudFlare节点
   - 'end-gfw-sg33-VLESS #2'
   - 'end-gfw-kr3-VLESS #2'
+  - end-gfw-kr64-VLESS
+  - end-gfw-kr64-HY2
+  - end-gfw-kr64-SS
   - end-gfw-sg89-VLESS
   - end-gfw-sg89-HY2
   - end-gfw-sg89-SS
-  - 塞舌尔(v2clash.blog 2026-11.19更新
-  - 西班牙(v2clash.blog 2026-11.19更新
-  - SG新加坡(v2clash.blog 2026-11.19更新
-  - US美国(v2clash.blog 2026-11.19更新
-  - NL荷兰(v2clash.blog 2026-11.19更新
-  - 'US美国(v2clash.blog 2026-11.19更新 #2'
   - NL荷兰(v2clash.blog 2026-11.20更新
   - US美国(v2clash.blog 2026-11.20更新)
+  - 西班牙(v2clash.blog 2026-11.20更新
   - TW台湾(v2clash.blog 2026-11.20更新
   - 瑞典(v2clash.blog 2026-11.20更新
+  - '西班牙(v2clash.blog 2026-11.20更新 #2'
   - US美国(v2clash.blog 2026-11.20更新
   - US美国(v2clash.blog 2026-11.21更新
   - RU俄罗斯(v2clash.blog 2026-11.21更新
@@ -2271,8 +1378,10 @@ proxy-groups:
   - 塞舌尔(v2clash.blog 2026-11.21更新
   - US美国(v2clash.blog 2026-11.22更新
   - TW台湾(v2clash.blog 2026-11.22更新
+  - 'US美国(v2clash.blog 2026-11.22更新 #2'
   - SG新加坡(v2clash.blog 2026-11.22更新
   - 'TW台湾(v2clash.blog 2026-11.22更新 #2'
+  - DE德国(v2clash.blog 2026-11.22更新
   - NL荷兰(v2clash.blog 2026-11.23更新
   - GB英国(v2clash.blog 2026-11.23更新
   - HK香港(v2clash.blog 2026-11.23更新
@@ -2283,6 +1392,7 @@ proxy-groups:
   - GB英国(v2clash.blog 2026-11.24更新
   - HK香港(v2clash.blog 2026-11.24更新
   - 西班牙(v2clash.blog 2026-11.24更新
+  - SG新加坡(v2clash.blog 2026-11.25更新
   - NL荷兰(v2clash.blog 2026-11.25更新
   - 巴西(v2clash.blog 2026-11.25更新
   - 西班牙(v2clash.blog 2026-11.25更新
@@ -2360,5 +1470,12 @@ proxy-groups:
   - 'US美国(v2clash.blog 2026-12.12更新 #3'
   - RU俄罗斯(v2clash.blog 2026-12.12更新
   - 'US美国(v2clash.blog 2026-12.12更新 #4'
+  - US美国(v2clash.blog 2026-12.15更新
+  - 'US美国(v2clash.blog 2026-12.15更新 #2'
+  - 'US美国(v2clash.blog 2026-12.15更新 #3'
+  - NL荷兰(v2clash.blog 2026-12.15更新
+  - 'US美国(v2clash.blog 2026-12.15更新 #4'
+  - 'US美国(v2clash.blog 2026-12.15更新 #5'
+  - EE爱沙尼亚(v2clash.blog 2026-12.15更新
 rules:
 - MATCH,PROBE
