@@ -3,16 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 免费🇦🇶机器搭的节点
-  type: vless
-  server: 108.186.202.44
-  port: 10029
-  uuid: 8e04b005-5ad9-4526-a01c-f380d94fcb89
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.apple.com
-  flow: xtls-rprx-vision
 - name: 🇷🇺 RU-Moscow-shadowsocks@club77999x
   server: 5.188.224.193
   port: 19999
@@ -55050,7 +55040,7 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: 55661dt.nl9.hopnode.icu
-- name: 剩余流量：43.86 GB
+- name: 剩余流量：0
   type: vless
   server: 77.67.18.110
   port: 25680
@@ -55155,49 +55145,26 @@ proxies:
   client-fingerprint: chrome
   servername: ttimes.co.kr
   flow: xtls-rprx-vision
-- name: end-gfw-kr64-VLESS
-  type: vless
-  server: 13.125.163.100
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apiv2-dev.nurse-edu.co.kr
-  flow: xtls-rprx-vision
-- name: end-gfw-kr64-HY2
-  type: hysteria2
-  server: 13.125.163.100
-  port: 443
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: end-gfw-kr64-SS
-  type: ss
-  server: 13.125.163.100
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 54.254.184.35
+  server: 13.250.4.127
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: editor.sg-robotic.copado.com
+  servername: walletapi.42x.finance
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.254.184.35
+  server: 13.250.4.127
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.254.184.35
+  server: 13.250.4.127
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -56313,7 +56280,6 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 免费🇦🇶机器搭的节点
   - 🇷🇺 RU-Moscow-shadowsocks@club77999x
   - 🇷🇺 RU-Moscow-vmess_tls@club77999x
   - 🇷🇺 RU-Moscow-vless_reality@club77999x
@@ -61800,7 +61766,7 @@ proxy-groups:
   - 以色列04
   - 荷兰07
   - 荷兰08
-  - 剩余流量：43.86 GB
+  - 剩余流量：0
   - 日本 IPv6 @befriendsvpn
   - 香港 IPv6 @befriendsvpn
   - end-gfw-sg33-VLESS
@@ -61810,9 +61776,6 @@ proxy-groups:
   - 美国 CloudFlare节点
   - 'end-gfw-sg33-VLESS #2'
   - 'end-gfw-kr3-VLESS #2'
-  - end-gfw-kr64-VLESS
-  - end-gfw-kr64-HY2
-  - end-gfw-kr64-SS
   - end-gfw-sg89-VLESS
   - end-gfw-sg89-HY2
   - end-gfw-sg89-SS
