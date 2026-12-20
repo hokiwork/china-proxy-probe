@@ -96,125 +96,50 @@ proxies:
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 43.202.47.158
+  server: 43.203.250.150
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: survey.seoulnutri.co.kr
+  servername: wms.synclife.co.kr
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 43.202.47.158
+  server: 43.203.250.150
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 43.202.47.158
+  server: 43.203.250.150
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 54.179.241.29
+  server: 13.250.60.185
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: xv123.splunkcloud.com
+  servername: nextshadow4.com
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.179.241.29
+  server: 13.250.60.185
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.179.241.29
+  server: 13.250.60.185
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: NL荷兰(v2clash.blog 2026-11.23更新
-  type: vless
-  server: 48.102.173.125
-  port: 444
-  uuid: ef5a57c7-84d5-4f86-b99c-875a16da485f
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: neplay603.gangtype.com
-  ws-opts:
-    path: /stream/updates/a66d7902
-    headers:
-      Host: neplay603.gangtype.com
-- name: 西班牙(v2clash.blog 2026-11.23更新
-  type: vless
-  server: 196.196.149.80
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
-- name: GB英国(v2clash.blog 2026-11.23更新
-  type: vless
-  server: 2.26.251.236
-  port: 443
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: mental-deprivation.ru
-  flow: xtls-rprx-vision
-- name: HK香港(v2clash.blog 2026-11.23更新
-  type: vless
-  server: api.ferrin.uk
-  port: 443
-  uuid: 7d1a74fd-8a38-4a29-863f-5da53a9e557e
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7d1a74fd.ferrin.uk
-- name: '西班牙(v2clash.blog 2026-11.23更新 #2'
-  type: vless
-  server: 196.199.122.2
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
-- name: US美国(v2clash.blog 2026-11.23更新
-  type: vless
-  server: 13.143.187.220
-  port: 443
-  uuid: 66c78912-4e2d-41dc-8742-aaae2590804e
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: fi-s1.kadrhub.tech
-  flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-11.23更新 #2'
-  type: vless
-  server: 104.17.136.102
-  port: 2087
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: rezanoori4295.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: rezanoori4295.pages.dev
 - name: US美国(v2clash.blog 2026-11.24更新
   type: trojan
   server: 213.111.177.107
@@ -327,6 +252,16 @@ proxies:
   servername: 961ec0g.nl13.h1clayd.click
 - name: 西班牙(v2clash.blog 2026-11.25更新
   type: vless
+  server: 196.199.122.2
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 7aa271t.es1.h1clayd.click
+  flow: xtls-rprx-vision
+- name: '西班牙(v2clash.blog 2026-11.25更新 #2'
+  type: vless
   server: 196.245.52.187
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -334,7 +269,7 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: 04535dt.us8.h1clayd.click
-- name: '西班牙(v2clash.blog 2026-11.25更新 #2'
+- name: '西班牙(v2clash.blog 2026-11.25更新 #3'
   type: vless
   server: 196.196.149.81
   port: 443
@@ -480,6 +415,16 @@ proxies:
   tls: true
   client-fingerprint: qq
   servername: wccfu-ru-79dc.my-fade.cloud
+- name: DE德国(v2clash.blog 2026-11.28更新
+  type: vless
+  server: 2.26.251.236
+  port: 443
+  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: mental-deprivation.ru
+  flow: xtls-rprx-vision
 - name: NL荷兰(v2clash.blog 2026-11.29更新
   type: vless
   server: 13.141.36.43
@@ -1321,6 +1266,60 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
+- name: US美国(v2clash.blog 2026-12.20更新
+  type: vless
+  server: saas.sin.fan
+  port: 443
+  uuid: d37de7be-856f-42f4-878c-2690d6a1de89
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: 21646cee.kendo.ccwu.cc
+  ws-opts:
+    path: /
+    headers:
+      Host: 21646cee.kendo.ccwu.cc
+- name: CA加拿大(v2clash.blog 2026-12.20更新
+  type: vless
+  server: 173.232.182.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-12.20更新 #2'
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-12.20更新 #3'
+  type: trojan
+  server: 108.62.160.192
+  port: 8443
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- name: US美国(v2clash.blog 2026-12.20更新)
+  type: vmess
+  server: 76.9.109.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROBE
   type: select
@@ -1340,13 +1339,6 @@ proxy-groups:
   - end-gfw-sg89-VLESS
   - end-gfw-sg89-HY2
   - end-gfw-sg89-SS
-  - NL荷兰(v2clash.blog 2026-11.23更新
-  - 西班牙(v2clash.blog 2026-11.23更新
-  - GB英国(v2clash.blog 2026-11.23更新
-  - HK香港(v2clash.blog 2026-11.23更新
-  - '西班牙(v2clash.blog 2026-11.23更新 #2'
-  - US美国(v2clash.blog 2026-11.23更新
-  - 'US美国(v2clash.blog 2026-11.23更新 #2'
   - US美国(v2clash.blog 2026-11.24更新
   - DE德国(v2clash.blog 2026-11.24更新
   - IN印度(v2clash.blog 2026-11.24更新
@@ -1359,6 +1351,7 @@ proxy-groups:
   - 巴西(v2clash.blog 2026-11.25更新
   - 西班牙(v2clash.blog 2026-11.25更新
   - '西班牙(v2clash.blog 2026-11.25更新 #2'
+  - '西班牙(v2clash.blog 2026-11.25更新 #3'
   - 西班牙(v2clash.blog 2026-11.26更新
   - CA加拿大(v2clash.blog 2026-11.26更新
   - US美国(v2clash.blog 2026-11.26更新
@@ -1373,6 +1366,7 @@ proxy-groups:
   - TW台湾(v2clash.blog 2026-11.28更新
   - SG新加坡(v2clash.blog 2026-11.28更新
   - RU俄罗斯(v2clash.blog 2026-11.28更新
+  - DE德国(v2clash.blog 2026-11.28更新
   - NL荷兰(v2clash.blog 2026-11.29更新
   - PL波兰(v2clash.blog 2026-11.29更新
   - US美国(v2clash.blog 2026-11.29更新
@@ -1455,5 +1449,10 @@ proxy-groups:
   - CH瑞士(v2clash.blog 2026-12.18更新
   - 爱沙尼亚(v2clash.blog 2026-12.18更新
   - CA加拿大(v2clash.blog 2026-12.18更新)
+  - US美国(v2clash.blog 2026-12.20更新
+  - CA加拿大(v2clash.blog 2026-12.20更新
+  - 'US美国(v2clash.blog 2026-12.20更新 #2'
+  - 'US美国(v2clash.blog 2026-12.20更新 #3'
+  - US美国(v2clash.blog 2026-12.20更新)
 rules:
 - MATCH,PROBE
