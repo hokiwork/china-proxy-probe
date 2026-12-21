@@ -3,12 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 🇩🇪DE-无限流量
-  type: ss
-  server: 2a0e:4007:7:82::1000
-  port: 27310
-  cipher: 2022-blake3-aes-128-gcm
-  password: vYLMa9Au7wjadvHd7xeB6A==
 - name: 日本东京(YouTube,ChatGPT等
   type: vless
   server: 103.76.85.197
@@ -19,6 +13,181 @@ proxies:
   client-fingerprint: safari
   servername: www.apple.com
   flow: xtls-rprx-vision
+- name: 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
+  type: hysteria2
+  server: 103.73.67.112
+  port: 8402
+  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  sni: 103.73.67.112
+  skip-cert-verify: true
+- name: 🇬🇧 英国-unknown
+  server: 185.122.130.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 日本-东京 01 [1x]
+  type: hysteria2
+  server: 217.217.88.46
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.2e44befe-579e-462e-b78e-6d093a81daa1.1.Ak-l-iOSK24dTkPWhN4tv7-GuFEFHDKExgQyiNHTnVY
+  sni: 217.217.88.46
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国原生洛杉矶 02 [1x]
+  type: hysteria2
+  server: 38.189.48.78
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.8ef71069-16e2-4a0b-b8ae-be3b7c4071ed.1.8BMT3354R1kxcs6XIWD4JVhZvMz3QxYlQw6CDcWSccM
+  sni: 38.189.48.78
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 韩国 01 [1x]
+  type: hysteria2
+  server: 115.178.34.113
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.e658ac48-ed3d-4237-a297-343ed98746ab.1.gHz61xVpSqxmCdHI1H36uMS8SI0YinkMj-miT5EKoGY
+  sni: 115.178.34.113
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国高速原生 01 [2x]
+  type: hysteria2
+  server: 38.244.10.105
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.e5446957-71ee-478e-b1df-093bdafd745c.1.aL0lzy9ER02Il93lYUK6Jhn-Blqhaqegza3uKNHBOhs
+  sni: 38.244.10.105
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 新加坡-西北区 [1x]
+  type: hysteria2
+  server: 152.175.65.128
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.f0b771ba-4497-4ea0-b1db-bd044ca47c05.1.g7uNNFbCHVFAYXetWzUCV8o3ueB4iz66yMbADh4QmU4
+  sni: 152.175.65.128
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 英国-伦敦 01 [1x]
+  type: hysteria2
+  server: 87.86.94.118
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.5c62a1ad-6265-451c-bd26-72c8e447e46c.1.cyNUATtoOsPvjkBCXit6rGtF6jQdPtEUlrnn5F8aCXw
+  sni: 87.86.94.118
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 德国 01 [1x]
+  type: hysteria2
+  server: 213.179.69.162
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.0d949948-5dad-4483-9bbd-625fd71a9050.1.5RvchOUk2EuOw08RjD10ceNYeayG_SzSpQoweoJB1e0
+  sni: 213.179.69.162
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 法国 01 [1x]
+  type: hysteria2
+  server: 166.0.150.44
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d5a86645-68bb-4feb-83f5-f6809982d5ac.1.GyNFKjoUvnZsn9wLB1BkbJWnrDod5VI1lKe4umOlUX4
+  sni: 166.0.150.44
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国高速家宽-01 [2x]
+  type: hysteria2
+  server: 192.220.45.40
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.366d8d49-7966-4584-b3a0-93e127cb1141.1.O2cs9n1Pu6rocWOj4o54NBcRTsRNrnNqPsGQugTEVm0
+  sni: 192.220.45.40
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国高速家宽-02 [2x]
+  type: hysteria2
+  server: 192.220.34.176
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.bbcb2369-d18a-4366-8de4-7156ddacdf11.1.UvHNlPuV3mafmf4slrm-VLuoIbE504Tw2afbqbnT19g
+  sni: 192.220.34.176
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国高速原生 02 [2x]
+  type: hysteria2
+  server: 154.12.54.146
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.76314fd2-e393-4799-8628-39f75676b22f.1.m1NZUgS3bDduXx2UN0qKDMYtUiTKgp08BtM43uRdtc0
+  sni: 154.12.54.146
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 中国香港 [1x]
+  type: hysteria2
+  server: 39.109.103.34
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.3c637841-a910-4665-bd30-bd5d697afb75.1.DcMYxosLch57Em2VirPO32Q8yH5X18iJzDEv9C64rUw
+  sni: 39.109.103.34
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 新加坡 02 [1x]
+  type: hysteria2
+  server: 195.172.139.194
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d677fcf7-adef-40d8-83a8-1956549ba082.1.GysfVr4-OtxgzpEVLz8ac4o8xNK2iLDaQYNHh3toDos
+  sni: 195.172.139.194
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国原生洛杉矶 03 [1x]
+  type: hysteria2
+  server: 38.189.48.154
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.358ccf10-99b4-4ce2-841f-c1e4ef857f26.1.YCweyvVz9h4LsYLYRXvRl-CtM9Av7iv-PcX2riDuI-E
+  sni: 38.189.48.154
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 日本东京低速云 [1x]
+  type: hysteria2
+  server: 137.220.181.205
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.6d7ba7b9-1520-4f95-99ea-c726b76f7c46.1.ynSAfBkvSv8hCZNICbTTu6cPtPdxjyenb4o7z6GA1GU
+  sni: 137.220.181.205
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 日本-东京 03 [1x]
+  type: hysteria2
+  server: 199.30.91.45
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
+  sni: 199.30.91.45
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国家宽 01 [2x]
+  type: hysteria2
+  server: 198.104.122.47
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.31a189ab-eedd-4232-a36e-6c8119657c8c.1.bAyr34eFK82Bh3u1B1SJbFTtYw-nt_GgUQvzzFfBYGw
+  sni: jiating.lmjg.cc
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: 美国洛杉矶 04 [1x]
+  type: hysteria2
+  server: 161.114.12.87
+  port: 443
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.18888abc-73c6-4ba0-8c18-6eb2e4d6b41a.1.bHttfYM_THu1d-q82EqieT3buUsXc2hPs3DcoWOtLrI
+  sni: 161.114.12.87
+  skip-cert-verify: false
+  alpn:
+  - h3
 - name: end-gfw-sg33-VLESS
   type: vless
   server: 13.229.52.133
@@ -96,7 +265,7 @@ proxies:
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 43.203.212.115
+  server: 54.180.138.199
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
@@ -106,37 +275,37 @@ proxies:
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 43.203.212.115
+  server: 54.180.138.199
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 43.203.212.115
+  server: 54.180.138.199
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 13.212.114.215
+  server: 54.255.213.198
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: dating.qczc.xyz
+  servername: alb.dashboard.staging.personalise.gov.sg
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 13.212.114.215
+  server: 54.255.213.198
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 13.212.114.215
+  server: 54.255.213.198
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1324,8 +1493,27 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 🇩🇪DE-无限流量
   - 日本东京(YouTube,ChatGPT等
+  - 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
+  - 🇬🇧 英国-unknown
+  - 日本-东京 01 [1x]
+  - 美国原生洛杉矶 02 [1x]
+  - 韩国 01 [1x]
+  - 美国高速原生 01 [2x]
+  - 新加坡-西北区 [1x]
+  - 英国-伦敦 01 [1x]
+  - 德国 01 [1x]
+  - 法国 01 [1x]
+  - 美国高速家宽-01 [2x]
+  - 美国高速家宽-02 [2x]
+  - 美国高速原生 02 [2x]
+  - 中国香港 [1x]
+  - 新加坡 02 [1x]
+  - 美国原生洛杉矶 03 [1x]
+  - 日本东京低速云 [1x]
+  - 日本-东京 03 [1x]
+  - 美国家宽 01 [2x]
+  - 美国洛杉矶 04 [1x]
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
   - 瑞典 V2CROSS.COM
