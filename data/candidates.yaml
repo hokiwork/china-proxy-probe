@@ -3,16 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 日本东京(YouTube,ChatGPT等
-  type: vless
-  server: 103.76.85.197
-  port: 443
-  uuid: ade5c8c0-c93d-4552-b110-0e210c293265
-  network: tcp
-  tls: true
-  client-fingerprint: safari
-  servername: www.apple.com
-  flow: xtls-rprx-vision
 - name: 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
   type: hysteria2
   server: 103.73.67.112
@@ -20,230 +10,137 @@ proxies:
   password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
   sni: 103.73.67.112
   skip-cert-verify: true
-- name: 🇬🇧 英国-unknown
-  server: 185.122.130.9
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 日本-东京 01 [1x]
-  type: hysteria2
-  server: 217.217.88.46
+- name: 剩余流量：0
+  type: vless
+  server: 23.227.38.200
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.2e44befe-579e-462e-b78e-6d093a81daa1.1.Ak-l-iOSK24dTkPWhN4tv7-GuFEFHDKExgQyiNHTnVY
-  sni: 217.217.88.46
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国原生洛杉矶 02 [1x]
-  type: hysteria2
-  server: 38.189.48.78
+  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: uuc01.gg9901.uk
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuc01.gg9901.uk
+- name: 🇺🇸美国C2-ClashVerge
+  type: vless
+  server: uuc2.cf.877774.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.8ef71069-16e2-4a0b-b8ae-be3b7c4071ed.1.8BMT3354R1kxcs6XIWD4JVhZvMz3QxYlQw6CDcWSccM
-  sni: 38.189.48.78
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 韩国 01 [1x]
-  type: hysteria2
-  server: 115.178.34.113
+  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: uuc01.gg9901.uk
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuc01.gg9901.uk
+- name: 🇯🇵日本超高速1
+  type: vless
+  server: jllp.cf.877774.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.e658ac48-ed3d-4237-a297-343ed98746ab.1.gHz61xVpSqxmCdHI1H36uMS8SI0YinkMj-miT5EKoGY
-  sni: 115.178.34.113
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国高速原生 01 [2x]
-  type: hysteria2
-  server: 38.244.10.105
+  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: jp.bbusxxxh.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: jp.bbusxxxh.top
+- name: 🇯🇵日本超高速3
+  type: vless
+  server: 6e5f16.cloudflare.182682.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.e5446957-71ee-478e-b1df-093bdafd745c.1.aL0lzy9ER02Il93lYUK6Jhn-Blqhaqegza3uKNHBOhs
-  sni: 38.244.10.105
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 新加坡-西北区 [1x]
-  type: hysteria2
-  server: 152.175.65.128
+  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: jp.bbusxxxh.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: jp.bbusxxxh.top
+- name: 安卓-clashmeta客户端
+  type: vmess
+  server: 6ernu3zmhsv7s95fm.lovebaipiao.net
+  port: 80
+  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- name: '剩余流量：0 #2'
+  type: vless
+  server: 23.227.38.200
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.f0b771ba-4497-4ea0-b1db-bd044ca47c05.1.g7uNNFbCHVFAYXetWzUCV8o3ueB4iz66yMbADh4QmU4
-  sni: 152.175.65.128
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 英国-伦敦 01 [1x]
-  type: hysteria2
-  server: 87.86.94.118
+  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: uuc01.gg9901.uk
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuc01.gg9901.uk
+- name: '🇺🇸美国C2-ClashVerge #2'
+  type: vless
+  server: uuc2.cf.877774.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.5c62a1ad-6265-451c-bd26-72c8e447e46c.1.cyNUATtoOsPvjkBCXit6rGtF6jQdPtEUlrnn5F8aCXw
-  sni: 87.86.94.118
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 德国 01 [1x]
-  type: hysteria2
-  server: 213.179.69.162
+  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: uuc01.gg9901.uk
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuc01.gg9901.uk
+- name: '🇯🇵日本超高速1 #2'
+  type: vless
+  server: jllp.cf.877774.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.0d949948-5dad-4483-9bbd-625fd71a9050.1.5RvchOUk2EuOw08RjD10ceNYeayG_SzSpQoweoJB1e0
-  sni: 213.179.69.162
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 法国 01 [1x]
-  type: hysteria2
-  server: 166.0.150.44
+  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: jp.bbusxxxh.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: jp.bbusxxxh.top
+- name: '🇯🇵日本超高速3 #2'
+  type: vless
+  server: 6e5f16.cloudflare.182682.xyz
   port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d5a86645-68bb-4feb-83f5-f6809982d5ac.1.GyNFKjoUvnZsn9wLB1BkbJWnrDod5VI1lKe4umOlUX4
-  sni: 166.0.150.44
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国高速家宽-01 [2x]
-  type: hysteria2
-  server: 192.220.45.40
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.366d8d49-7966-4584-b3a0-93e127cb1141.1.O2cs9n1Pu6rocWOj4o54NBcRTsRNrnNqPsGQugTEVm0
-  sni: 192.220.45.40
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国高速家宽-02 [2x]
-  type: hysteria2
-  server: 192.220.34.176
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.bbcb2369-d18a-4366-8de4-7156ddacdf11.1.UvHNlPuV3mafmf4slrm-VLuoIbE504Tw2afbqbnT19g
-  sni: 192.220.34.176
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国高速原生 02 [2x]
-  type: hysteria2
-  server: 154.12.54.146
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.76314fd2-e393-4799-8628-39f75676b22f.1.m1NZUgS3bDduXx2UN0qKDMYtUiTKgp08BtM43uRdtc0
-  sni: 154.12.54.146
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 中国香港 [1x]
-  type: hysteria2
-  server: 39.109.103.34
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.3c637841-a910-4665-bd30-bd5d697afb75.1.DcMYxosLch57Em2VirPO32Q8yH5X18iJzDEv9C64rUw
-  sni: 39.109.103.34
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 新加坡 02 [1x]
-  type: hysteria2
-  server: 195.172.139.194
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.d677fcf7-adef-40d8-83a8-1956549ba082.1.GysfVr4-OtxgzpEVLz8ac4o8xNK2iLDaQYNHh3toDos
-  sni: 195.172.139.194
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国原生洛杉矶 03 [1x]
-  type: hysteria2
-  server: 38.189.48.154
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.358ccf10-99b4-4ce2-841f-c1e4ef857f26.1.YCweyvVz9h4LsYLYRXvRl-CtM9Av7iv-PcX2riDuI-E
-  sni: 38.189.48.154
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 日本东京低速云 [1x]
-  type: hysteria2
-  server: 137.220.181.205
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.6d7ba7b9-1520-4f95-99ea-c726b76f7c46.1.ynSAfBkvSv8hCZNICbTTu6cPtPdxjyenb4o7z6GA1GU
-  sni: 137.220.181.205
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 日本-东京 03 [1x]
-  type: hysteria2
-  server: 199.30.91.45
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
-  sni: 199.30.91.45
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国家宽 01 [2x]
-  type: hysteria2
-  server: 198.104.122.47
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.31a189ab-eedd-4232-a36e-6c8119657c8c.1.bAyr34eFK82Bh3u1B1SJbFTtYw-nt_GgUQvzzFfBYGw
-  sni: jiating.lmjg.cc
-  skip-cert-verify: false
-  alpn:
-  - h3
-- name: 美国洛杉矶 04 [1x]
-  type: hysteria2
-  server: 161.114.12.87
-  port: 443
-  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.18888abc-73c6-4ba0-8c18-6eb2e4d6b41a.1.bHttfYM_THu1d-q82EqieT3buUsXc2hPs3DcoWOtLrI
-  sni: 161.114.12.87
-  skip-cert-verify: false
-  alpn:
-  - h3
+  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: jp.bbusxxxh.top
+  ws-opts:
+    path: /images
+    headers:
+      Host: jp.bbusxxxh.top
+- name: '安卓-clashmeta客户端 #2'
+  type: vmess
+  server: 6ernu3zmhsv7s95fm.lovebaipiao.net
+  port: 80
+  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
 - name: end-gfw-sg33-VLESS
-  type: vless
-  server: 13.229.52.133
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: sv1sgtr2.110ctc.top
-  flow: xtls-rprx-vision
-- name: end-gfw-kr3-VLESS
-  type: vless
-  server: 3.36.98.41
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: api.develop.auth.sollink.ai
-  flow: xtls-rprx-vision
-- name: 瑞典 V2CROSS.COM
-  type: vmess
-  server: 185.146.173.82
-  port: 80
-  uuid: d967ffca-de90-4daa-bd00-d527e5bae11f
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.leoshopping77.ir.
-    path: /?BIA_TELEGRAM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)
-- name: '瑞典 V2CROSS.COM #2'
-  type: vmess
-  server: dd.openaccessnode.com
-  port: 5228
-  uuid: 6202ab99-7f57-0a6a-180a-e980b41f5789
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-- name: 美国 CloudFlare节点
-  type: vmess
-  server: 141.101.121.250
-  port: 80
-  uuid: d967ffca-de90-4daa-bd00-d527e5bae11f
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.leoshopping77.ir.
-    path: /?BIA_TELEGRAM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)TM(@AZARBAYJAB1)
-- name: 'end-gfw-sg33-VLESS #2'
   type: vless
   server: 54.179.99.146
   port: 2087
@@ -253,7 +150,7 @@ proxies:
   client-fingerprint: chrome
   servername: bruneilng.uat.ap.enablon.io
   flow: xtls-rprx-vision
-- name: 'end-gfw-kr3-VLESS #2'
+- name: end-gfw-kr3-VLESS
   type: vless
   server: 13.125.73.110
   port: 2087
@@ -263,214 +160,270 @@ proxies:
   client-fingerprint: chrome
   servername: ttimes.co.kr
   flow: xtls-rprx-vision
-- name: end-gfw-kr64-VLESS
+- name: GB VMESS-01 | free-nodes
+  type: vmess
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: GB VLESS-02 | free-nodes
   type: vless
-  server: 54.180.138.199
+  server: 6eceedt.tr2.safetunn.shop
   port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision
+- name: US VLESS-08 | free-nodes
+  type: vless
+  server: 173.232.182.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: great-research.net
+  servername: cloudflare.com
   flow: xtls-rprx-vision
-- name: end-gfw-kr64-HY2
-  type: hysteria2
-  server: 54.180.138.199
-  port: 443
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: end-gfw-kr64-SS
+- name: US VMESS-10 | free-nodes
+  type: vmess
+  server: 173.232.182.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: GB VMESS-11 | free-nodes
+  type: vmess
+  server: 151.247.88.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: GB VMESS-12 | free-nodes
+  type: vmess
+  server: 151.247.88.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: US VLESS-14 | free-nodes
+  type: vless
+  server: 173.232.182.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-15 | free-nodes
+  type: vless
+  server: 82.153.62.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-16 | free-nodes
+  type: vless
+  server: 82.153.62.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-17 | free-nodes
+  type: vless
+  server: 82.153.62.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-18 | free-nodes
+  type: vless
+  server: 82.153.62.143
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-19 | free-nodes
+  type: vless
+  server: 82.153.62.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: DE VLESS-20 | free-nodes
+  type: vless
+  server: 82.153.62.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: ss
   type: ss
-  server: 54.180.138.199
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  server: 8.216.10.204
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #2'
+  type: ss
+  server: 8.216.4.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #3'
+  type: ss
+  server: 8.216.7.248
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #4'
+  type: ss
+  server: 8.211.154.126
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #5'
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #6'
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵JP_47|651KB/s|A004-260618 [3f3454b1af69]
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: raw
+  servername: xmfhlpy.com
+- name: 'ss #7'
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #8'
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #9'
+  type: ss
+  server: 47.245.42.226
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 'ss #10'
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵JP_44|646KB/s|A004-260618 [5b5be8da517b]
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇯🇵JP_89|788KB/s|A004-260618 [7801ef5a818b
+  type: ss
+  server: 8.216.5.230
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵JP_69|715KB/s|M003-260806 [de98ebdb6b16
+  type: ss
+  server: 47.74.27.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵JP_51|690KB/s|B007-260618 [0032af7b15b0
+  type: trojan
+  server: logical-kodiak.otter826.click
+  port: 443
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+- name: 🇯🇵JP_90|717KB/s|B007-260618 [c87630ea630c
+  type: ss
+  server: 47.74.41.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 54.255.213.198
+  server: 54.179.34.13
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: alb.dashboard.staging.personalise.gov.sg
+  servername: venus1004.com
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.255.213.198
+  server: 54.179.34.13
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.255.213.198
+  server: 54.179.34.13
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: US美国(v2clash.blog 2026-11.24更新
-  type: trojan
-  server: 213.111.177.107
-  port: 443
-  password: zhs000666
-  sni: 666-4sd.pages.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: 666-4sd.pages.dev
-- name: DE德国(v2clash.blog 2026-11.24更新
-  type: vless
-  server: 8a2e72t.nl20.h1clayd.shop
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: random
-  servername: 8a2e72t.nl20.h1clayd.shop
-  flow: xtls-rprx-vision
-- name: IN印度(v2clash.blog 2026-11.24更新
-  type: vless
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 西班牙(v2clash.blog 2026-11.24更新
-  type: vless
-  server: 196.245.52.183
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  client-fingerprint: firefox
-  servername: 15b171g.nl7.h1clayd.click
-- name: GB英国(v2clash.blog 2026-11.24更新
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: szqbx-ru-77dc.my-fade.cloud
-- name: HK香港(v2clash.blog 2026-11.24更新
-  type: vless
-  server: 83.229.127.243
-  port: 20086
-  uuid: f8b1df1f-3f83-43c6-af8e-588d11bb5374
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.paypal.com
-  flow: xtls-rprx-vision
-- name: '西班牙(v2clash.blog 2026-11.24更新 #2'
-  type: vless
-  server: cdn.8211992.xyz
-  port: 443
-  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: mao.kipfelmao.de5.net
-  ws-opts:
-    path: /api/v1/guests/profiles/5de14443985f/
-    headers:
-      Host: mao.kipfelmao.de5.net
-- name: SG新加坡(v2clash.blog 2026-11.25更新
-  type: vless
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: NL荷兰(v2clash.blog 2026-11.25更新
-  type: vless
-  server: 188.164.248.110
-  port: 443
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: imanvipreserved.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: imanvipreserved.pages.dev
-- name: 巴西(v2clash.blog 2026-11.25更新
-  type: vless
-  server: 961ec0g.nl13.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: 961ec0g.nl13.h1clayd.click
-- name: 西班牙(v2clash.blog 2026-11.25更新
-  type: vless
-  server: 196.199.122.2
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: 7aa271t.es1.h1clayd.click
-  flow: xtls-rprx-vision
-- name: '西班牙(v2clash.blog 2026-11.25更新 #2'
-  type: vless
-  server: 196.245.52.187
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 04535dt.us8.h1clayd.click
-- name: '西班牙(v2clash.blog 2026-11.25更新 #3'
-  type: vless
-  server: 196.196.149.81
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: 38917fx.es1.h1clayd.click
-- name: 西班牙(v2clash.blog 2026-11.26更新
-  type: vless
-  server: 196.196.148.76
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 8a2e72t.nl20.h1clayd.shop
-  flow: xtls-rprx-vision
-- name: CA加拿大(v2clash.blog 2026-11.26更新
-  type: vless
-  server: 172.64.152.19
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: US美国(v2clash.blog 2026-11.26更新
+- name: US美国(v2clash.blog 2026-11.28更新
   type: vless
   server: 83.141.92.168
   port: 443
@@ -479,81 +432,6 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: sladovna.russianpiwo.fun
-  flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-11.26更新 #2'
-  type: vless
-  server: 104.18.3.64
-  port: 443
-  uuid: 85161972-fbc0-4c64-b350-bcc41a9ee4da
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: a1258.kmgikch.com
-- name: 'CA加拿大(v2clash.blog 2026-11.26更新 #2'
-  type: vless
-  server: 172.64.149.88
-  port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: top-e4s.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-- name: 'US美国(v2clash.blog 2026-11.26更新 #3'
-  type: vless
-  server: 104.18.3.64
-  port: 443
-  uuid: 2f60f0a0-b3ee-487b-a796-5029932c9cd0
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: a1142.yanbckh.biz
-- name: US美国(v2clash.blog 2026-11.27更新
-  type: vless
-  server: 104.18.12.225
-  port: 443
-  uuid: 48bec683-7bcf-44e9-9abb-4d287fd1c752
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: a1015.afl7t8f.com
-- name: 'US美国(v2clash.blog 2026-11.27更新 #2'
-  type: trojan
-  server: 66.163.114.166
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: blog.findconnectwithemployersandbuildprofessionalnetwork.com
-  network: tcp
-- name: DE德国(v2clash.blog 2026-11.27更新
-  type: vless
-  server: 5.83.142.50
-  port: 443
-  uuid: 7ce93cef-119d-4cba-9d9d-da0056ba979c
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: gm1.green-tg.com
-- name: NL荷兰(v2clash.blog 2026-11.27更新
-  type: vless
-  server: 72.56.69.70
-  port: 443
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: plaksa.bootless.ru
-- name: 南非(v2clash.blog 2026-11.27更新
-  type: vless
-  server: 196.196.148.177
-  port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 4935e4t.de25.h1clayd.click
   flow: xtls-rprx-vision
 - name: TW台湾(v2clash.blog 2026-11.28更新
   type: vless
@@ -929,6 +807,19 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: www.cloudflare.com
+- name: CA加拿大(v2clash.blog 2026-12.5更新
+  type: vless
+  server: 172.64.149.88
+  port: 443
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  network: ws
+  tls: true
+  client-fingerprint: unsafe
+  servername: top-e4s.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: top-e4s.pages.dev
 - name: 'US美国(v2clash.blog 2026-12.5更新 #2'
   type: vless
   server: assets2.plumstatic.com
@@ -1284,6 +1175,19 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: 717252g.nl8.h1clayd.click
+- name: CA加拿大(v2clash.blog 2026-12.15更新
+  type: vless
+  server: 172.64.152.19
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  client-fingerprint: unsafe
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 'US美国(v2clash.blog 2026-12.15更新 #4'
   type: vless
   server: u9.000000805.kdns.fr
@@ -1302,16 +1206,6 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: bdc5a0t.lt4.h1clayd.click
-- name: EE爱沙尼亚(v2clash.blog 2026-12.15更新
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision
 - name: DE德国(v2clash.blog 2026-12.16更新
   type: vless
   server: 188.114.97.6
@@ -1425,6 +1319,19 @@ proxies:
     path: /?ed=2560
     headers:
       Host: 1.proxy2.us.ci.
+- name: SG新加坡(v2clash.blog 2026-12.18更新
+  type: vless
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  tls: true
+  client-fingerprint: unsafe
+  servername: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: CA加拿大(v2clash.blog 2026-12.18更新)
   type: vmess
   server: 178.93.212.233
@@ -1489,68 +1396,120 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
+- name: US美国(v2clash.blog 2026-12.21更新)
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: HK香港(v2clash.blog 2026-12.21更新
+  type: vless
+  server: 104.168.152.26
+  port: 443
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: cf-1rm.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: cf-1rm.pages.dev
+- name: US美国(v2clash.blog 2026-12.21更新
+  type: vless
+  server: 176.126.194.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-12.21更新) #2'
+  type: vmess
+  server: 40.27.216.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 意大利(v2clash.blog 2026-12.21更新
+  type: vless
+  server: 202.50.253.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: 'US美国(v2clash.blog 2026-12.21更新 #2'
+  type: vless
+  server: 173.232.182.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 日本东京(YouTube,ChatGPT等
   - 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
-  - 🇬🇧 英国-unknown
-  - 日本-东京 01 [1x]
-  - 美国原生洛杉矶 02 [1x]
-  - 韩国 01 [1x]
-  - 美国高速原生 01 [2x]
-  - 新加坡-西北区 [1x]
-  - 英国-伦敦 01 [1x]
-  - 德国 01 [1x]
-  - 法国 01 [1x]
-  - 美国高速家宽-01 [2x]
-  - 美国高速家宽-02 [2x]
-  - 美国高速原生 02 [2x]
-  - 中国香港 [1x]
-  - 新加坡 02 [1x]
-  - 美国原生洛杉矶 03 [1x]
-  - 日本东京低速云 [1x]
-  - 日本-东京 03 [1x]
-  - 美国家宽 01 [2x]
-  - 美国洛杉矶 04 [1x]
+  - 剩余流量：0
+  - 🇺🇸美国C2-ClashVerge
+  - 🇯🇵日本超高速1
+  - 🇯🇵日本超高速3
+  - 安卓-clashmeta客户端
+  - '剩余流量：0 #2'
+  - '🇺🇸美国C2-ClashVerge #2'
+  - '🇯🇵日本超高速1 #2'
+  - '🇯🇵日本超高速3 #2'
+  - '安卓-clashmeta客户端 #2'
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
-  - 瑞典 V2CROSS.COM
-  - '瑞典 V2CROSS.COM #2'
-  - 美国 CloudFlare节点
-  - 'end-gfw-sg33-VLESS #2'
-  - 'end-gfw-kr3-VLESS #2'
-  - end-gfw-kr64-VLESS
-  - end-gfw-kr64-HY2
-  - end-gfw-kr64-SS
+  - GB VMESS-01 | free-nodes
+  - GB VLESS-02 | free-nodes
+  - US VLESS-08 | free-nodes
+  - US VMESS-10 | free-nodes
+  - GB VMESS-11 | free-nodes
+  - GB VMESS-12 | free-nodes
+  - US VLESS-14 | free-nodes
+  - DE VLESS-15 | free-nodes
+  - DE VLESS-16 | free-nodes
+  - DE VLESS-17 | free-nodes
+  - DE VLESS-18 | free-nodes
+  - DE VLESS-19 | free-nodes
+  - DE VLESS-20 | free-nodes
+  - ss
+  - 'ss #2'
+  - 'ss #3'
+  - 'ss #4'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - 'ss #5'
+  - 'ss #6'
+  - 🇯🇵JP_47|651KB/s|A004-260618 [3f3454b1af69]
+  - 'ss #7'
+  - 'ss #8'
+  - 'ss #9'
+  - 'ss #10'
+  - 🇯🇵JP_44|646KB/s|A004-260618 [5b5be8da517b]
+  - 🇯🇵JP_89|788KB/s|A004-260618 [7801ef5a818b
+  - 🇯🇵JP_69|715KB/s|M003-260806 [de98ebdb6b16
+  - 🇯🇵JP_51|690KB/s|B007-260618 [0032af7b15b0
+  - 🇯🇵JP_90|717KB/s|B007-260618 [c87630ea630c
   - end-gfw-sg89-VLESS
   - end-gfw-sg89-HY2
   - end-gfw-sg89-SS
-  - US美国(v2clash.blog 2026-11.24更新
-  - DE德国(v2clash.blog 2026-11.24更新
-  - IN印度(v2clash.blog 2026-11.24更新
-  - 西班牙(v2clash.blog 2026-11.24更新
-  - GB英国(v2clash.blog 2026-11.24更新
-  - HK香港(v2clash.blog 2026-11.24更新
-  - '西班牙(v2clash.blog 2026-11.24更新 #2'
-  - SG新加坡(v2clash.blog 2026-11.25更新
-  - NL荷兰(v2clash.blog 2026-11.25更新
-  - 巴西(v2clash.blog 2026-11.25更新
-  - 西班牙(v2clash.blog 2026-11.25更新
-  - '西班牙(v2clash.blog 2026-11.25更新 #2'
-  - '西班牙(v2clash.blog 2026-11.25更新 #3'
-  - 西班牙(v2clash.blog 2026-11.26更新
-  - CA加拿大(v2clash.blog 2026-11.26更新
-  - US美国(v2clash.blog 2026-11.26更新
-  - 'US美国(v2clash.blog 2026-11.26更新 #2'
-  - 'CA加拿大(v2clash.blog 2026-11.26更新 #2'
-  - 'US美国(v2clash.blog 2026-11.26更新 #3'
-  - US美国(v2clash.blog 2026-11.27更新
-  - 'US美国(v2clash.blog 2026-11.27更新 #2'
-  - DE德国(v2clash.blog 2026-11.27更新
-  - NL荷兰(v2clash.blog 2026-11.27更新
-  - 南非(v2clash.blog 2026-11.27更新
+  - US美国(v2clash.blog 2026-11.28更新
   - TW台湾(v2clash.blog 2026-11.28更新
   - SG新加坡(v2clash.blog 2026-11.28更新
   - RU俄罗斯(v2clash.blog 2026-11.28更新
@@ -1587,6 +1546,7 @@ proxy-groups:
   - US美国(v2clash.blog 2026-12.4更新
   - DE德国(v2clash.blog 2026-12.4更新
   - US美国(v2clash.blog 2026-12.5更新
+  - CA加拿大(v2clash.blog 2026-12.5更新
   - 'US美国(v2clash.blog 2026-12.5更新 #2'
   - DE德国(v2clash.blog 2026-12.5更新
   - 'DE德国(v2clash.blog 2026-12.5更新 #2'
@@ -1622,9 +1582,9 @@ proxy-groups:
   - 'US美国(v2clash.blog 2026-12.15更新 #2'
   - 'US美国(v2clash.blog 2026-12.15更新 #3'
   - NL荷兰(v2clash.blog 2026-12.15更新
+  - CA加拿大(v2clash.blog 2026-12.15更新
   - 'US美国(v2clash.blog 2026-12.15更新 #4'
   - 'US美国(v2clash.blog 2026-12.15更新 #5'
-  - EE爱沙尼亚(v2clash.blog 2026-12.15更新
   - DE德国(v2clash.blog 2026-12.16更新
   - NL荷兰(v2clash.blog 2026-12.16更新
   - 西班牙(v2clash.blog 2026-12.16更新
@@ -1636,11 +1596,18 @@ proxy-groups:
   - US美国(v2clash.blog 2026-12.18更新
   - CH瑞士(v2clash.blog 2026-12.18更新
   - 爱沙尼亚(v2clash.blog 2026-12.18更新
+  - SG新加坡(v2clash.blog 2026-12.18更新
   - CA加拿大(v2clash.blog 2026-12.18更新)
   - US美国(v2clash.blog 2026-12.20更新
   - CA加拿大(v2clash.blog 2026-12.20更新
   - 'US美国(v2clash.blog 2026-12.20更新 #2'
   - 'US美国(v2clash.blog 2026-12.20更新 #3'
   - US美国(v2clash.blog 2026-12.20更新)
+  - US美国(v2clash.blog 2026-12.21更新)
+  - HK香港(v2clash.blog 2026-12.21更新
+  - US美国(v2clash.blog 2026-12.21更新
+  - 'US美国(v2clash.blog 2026-12.21更新) #2'
+  - 意大利(v2clash.blog 2026-12.21更新
+  - 'US美国(v2clash.blog 2026-12.21更新 #2'
 rules:
 - MATCH,PROBE
