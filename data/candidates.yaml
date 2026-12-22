@@ -10,136 +10,6 @@ proxies:
   password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
   sni: 103.73.67.112
   skip-cert-verify: true
-- name: 剩余流量：0
-  type: vless
-  server: 23.227.38.200
-  port: 443
-  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: uuc01.gg9901.uk
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuc01.gg9901.uk
-- name: 🇺🇸美国C2-ClashVerge
-  type: vless
-  server: uuc2.cf.877774.xyz
-  port: 443
-  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: uuc01.gg9901.uk
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuc01.gg9901.uk
-- name: 🇯🇵日本超高速1
-  type: vless
-  server: jllp.cf.877774.xyz
-  port: 443
-  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: jp.bbusxxxh.top
-  ws-opts:
-    path: /images
-    headers:
-      Host: jp.bbusxxxh.top
-- name: 🇯🇵日本超高速3
-  type: vless
-  server: 6e5f16.cloudflare.182682.xyz
-  port: 443
-  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: jp.bbusxxxh.top
-  ws-opts:
-    path: /images
-    headers:
-      Host: jp.bbusxxxh.top
-- name: 安卓-clashmeta客户端
-  type: vmess
-  server: 6ernu3zmhsv7s95fm.lovebaipiao.net
-  port: 80
-  uuid: 4762cd6e-6a54-4207-80e3-270c672b60d5
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- name: '剩余流量：0 #2'
-  type: vless
-  server: 23.227.38.200
-  port: 443
-  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: uuc01.gg9901.uk
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuc01.gg9901.uk
-- name: '🇺🇸美国C2-ClashVerge #2'
-  type: vless
-  server: uuc2.cf.877774.xyz
-  port: 443
-  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: uuc01.gg9901.uk
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuc01.gg9901.uk
-- name: '🇯🇵日本超高速1 #2'
-  type: vless
-  server: jllp.cf.877774.xyz
-  port: 443
-  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: jp.bbusxxxh.top
-  ws-opts:
-    path: /images
-    headers:
-      Host: jp.bbusxxxh.top
-- name: '🇯🇵日本超高速3 #2'
-  type: vless
-  server: 6e5f16.cloudflare.182682.xyz
-  port: 443
-  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: jp.bbusxxxh.top
-  ws-opts:
-    path: /images
-    headers:
-      Host: jp.bbusxxxh.top
-- name: '安卓-clashmeta客户端 #2'
-  type: vmess
-  server: 6ernu3zmhsv7s95fm.lovebaipiao.net
-  port: 80
-  uuid: 4b9a86eb-f3e8-44da-9dba-651cc4f2c0ce
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
 - name: end-gfw-sg33-VLESS
   type: vless
   server: 54.179.99.146
@@ -400,26 +270,49 @@ proxies:
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
-- name: end-gfw-sg89-VLESS
+- name: end-gfw-kr64-VLESS
   type: vless
-  server: 54.179.34.13
+  server: 43.202.56.143
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: venus1004.com
+  servername: adev.uniontown.co.kr
+  flow: xtls-rprx-vision
+- name: end-gfw-kr64-HY2
+  type: hysteria2
+  server: 43.202.56.143
+  port: 443
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: end-gfw-kr64-SS
+  type: ss
+  server: 43.202.56.143
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: end-gfw-sg89-VLESS
+  type: vless
+  server: 54.255.132.196
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: pen.flight-events.ancileo.com
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.179.34.13
+  server: 54.255.132.196
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.179.34.13
+  server: 54.255.132.196
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1464,16 +1357,6 @@ proxy-groups:
   type: select
   proxies:
   - 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
-  - 剩余流量：0
-  - 🇺🇸美国C2-ClashVerge
-  - 🇯🇵日本超高速1
-  - 🇯🇵日本超高速3
-  - 安卓-clashmeta客户端
-  - '剩余流量：0 #2'
-  - '🇺🇸美国C2-ClashVerge #2'
-  - '🇯🇵日本超高速1 #2'
-  - '🇯🇵日本超高速3 #2'
-  - '安卓-clashmeta客户端 #2'
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
   - GB VMESS-01 | free-nodes
@@ -1506,6 +1389,9 @@ proxy-groups:
   - 🇯🇵JP_69|715KB/s|M003-260806 [de98ebdb6b16
   - 🇯🇵JP_51|690KB/s|B007-260618 [0032af7b15b0
   - 🇯🇵JP_90|717KB/s|B007-260618 [c87630ea630c
+  - end-gfw-kr64-VLESS
+  - end-gfw-kr64-HY2
+  - end-gfw-kr64-SS
   - end-gfw-sg89-VLESS
   - end-gfw-sg89-HY2
   - end-gfw-sg89-SS
