@@ -3,13 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
-  type: hysteria2
-  server: 103.73.67.112
-  port: 8402
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  sni: 103.73.67.112
-  skip-cert-verify: true
 - name: whewuztzrrbxyfigflinnxzdqzexjzozzyovudwzizesfrscgplxoplfyu.pages.dev
   type: vless
   server: whewuztzrrbxyfigflinnxzdqzexjzozzyovudwzizesfrscgplxoplfyu.pages.dev
@@ -23,6 +16,34 @@ proxies:
     path: /
     headers:
       Host: whewuztzrrbxyfigflinnxzdqzexjzozzyovudwzizesfrscgplxoplfyu.pages.dev
+- name: 223.135.156.143ASN 2527日本(JP) 东京都 HigashiyamatoSony Network Communications
+    Inc2027.1.1-19:10:36到期188GB
+  type: ss
+  server: www.revolverocelot.top
+  port: 45971
+  cipher: chacha20-ietf-poly1305
+  password: dfc2ee82-65ce-4af4-b73e-856a4a395893
+- name: 台湾_54
+  type: trojan
+  server: a04.taipeicitygovernment.com.ua
+  port: 3462
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  network: tcp
+- name: 韩国_32
+  type: trojan
+  server: 02a.seoulcitygovernment.com.ua
+  port: 2050
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  network: tcp
+- name: 韩国_31
+  type: trojan
+  server: 01a.seoulcityhall.com.ua
+  port: 2051
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  sni: 45.32.28.232
+  network: tcp
 - type: vless
   name: 🇺🇸 1
   server: 108.165.122.252
@@ -190,6 +211,19 @@ proxies:
   _subDisplayName: ''
   _collectionName: Jamesgongyi
   _collectionDisplayName: ''
+- type: hysteria2
+  name: '14'
+  server: 103.73.67.112
+  port: 8402
+  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  skip-cert-verify: true
+  tfo: false
+  udp: true
+  _subName: linux 公益
+  _subDisplayName: ''
+  _collectionName: Jamesgongyi
+  _collectionDisplayName: ''
+  fingerprint: C241484A754F1DD050E2111CA87A107C2800ED213757B2794F9F29C3838311EC
 - type: vless
   name: '16'
   server: 103.73.67.112
@@ -473,47 +507,47 @@ proxies:
   password: '123456'
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 3.36.61.113
+  server: 43.203.212.241
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: monitor.checkie.co.kr
+  servername: great-research.net
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 3.36.61.113
+  server: 43.203.212.241
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 3.36.61.113
+  server: 43.203.212.241
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 54.251.94.53
+  server: 13.212.87.2
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: voices4mekongforests.org
+  servername: www.enginesoul.gg
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 54.251.94.53
+  server: 13.212.87.2
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 54.251.94.53
+  server: 13.212.87.2
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1557,8 +1591,11 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 103.73.67.112103.73.66.0/23ASN 63473中国香港(HK)注册地 美国(US)HOSTHATCH
   - whewuztzrrbxyfigflinnxzdqzexjzozzyovudwzizesfrscgplxoplfyu.pages.dev
+  - 223.135.156.143ASN 2527日本(JP) 东京都 HigashiyamatoSony Network Communications Inc2027.1.1-19:10:36到期188GB
+  - 台湾_54
+  - 韩国_32
+  - 韩国_31
   - 🇺🇸 1
   - 🇺🇸 2
   - 🇺🇸 3
@@ -1568,6 +1605,7 @@ proxy-groups:
   - 🇺🇸 10
   - 🇺🇸 11
   - 🇺🇸 12
+  - '14'
   - '16'
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
