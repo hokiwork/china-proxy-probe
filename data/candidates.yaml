@@ -44,207 +44,42 @@ proxies:
   password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
   sni: 45.32.28.232
   network: tcp
-- type: vless
-  name: 🇺🇸 1
-  server: 108.165.122.252
-  port: 8881
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  udp: true
+- name: Pilot • Dedicated Internet Access (DIA) • 到期日：30号
+  type: ss
+  server: 16.8.9.3
+  port: 8443
+  cipher: aes-256-gcm
+  password: m13uRzJs5YfZXFkaPTuxYdI8Ee+4nvvg
+- name: 'Pilot • Dedicated Internet Access (DIA) • 到期日：30号 #2'
+  type: vless
+  server: 16.8.9.3
+  port: 443
+  uuid: 9e447387-9824-4e06-8ae9-f4d8c8bd9fe7
+  network: tcp
   tls: true
+  client-fingerprint: chrome
+  servername: addons.mozilla.org
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  reality-opts:
-    public-key: tTHRd5LsG-0NkQFnAhzW9Y9bJZmQ78te-N0go0NEPW4
-  network: tcp
-  encryption: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: addons.mozilla.org
-- name: 🇺🇸 2
-  type: vmess
-  server: openai.com
+- name: 'Pilot • Dedicated Internet Access (DIA) • 到期日：30号 #3'
+  type: hysteria2
+  server: SPlFI+LNK5Mc5
   port: 443
-  cipher: aes-128-gcm
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  alterId: 0
-  tls: true
-  network: ws
-  ws-opts:
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vmess
-    headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-  client-fingerprint: ''
-  udp: true
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-- type: vless
-  name: 🇺🇸 3
-  server: openai.com
-  port: 443
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  udp: true
-  tls: true
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  network: ws
-  ws-opts:
-    headers:
-      Host: raising-brunette-pointing-orbit.trycloudflare.com
-    path: /e6b39bae-ee37-4565-b8af-8bb35189013b-vless
-    max-early-data: 2560
-    early-data-header-name: Sec-WebSocket-Protocol
-  encryption: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: raising-brunette-pointing-orbit.trycloudflare.com
-- type: tuic
-  name: 🇺🇸 4
-  server: 108.165.122.252
-  port: 8883
-  password: e6b39bae-ee37-4565-b8af-8bb35189013b
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  sni: addons.mozilla.org
-  alpn:
-  - h3
-  congestion-controller: bbr
-  udp: true
-  udp-relay-mode: native
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  version: 5
-- type: trojan
-  password: e6b39bae-ee37-4565-b8af-8bb35189013b
-  server: 108.165.122.252
-  port: 8886
-  name: 🇺🇸 5
-  sni: addons.mozilla.org
-  network: tcp
-  udp: true
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-- type: hysteria2
-  name: 🇺🇸 9
-  server: 108.165.122.252
-  port: 8882
-  password: e6b39bae-ee37-4565-b8af-8bb35189013b
-  sni: addons.mozilla.org
-  skip-cert-verify: false
-  tfo: false
-  udp: true
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  fingerprint: C705C4B26F4D4A69280EE872BF9912796067C8996C2F22ABA76F10486ECABCFB
-- type: vless
-  name: 🇺🇸 10
-  server: 108.165.122.252
-  port: 8889
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  reality-opts:
-    public-key: tTHRd5LsG-0NkQFnAhzW9Y9bJZmQ78te-N0go0NEPW4
-  network: tcp
-  encryption: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: addons.mozilla.org
-- type: vless
-  name: 🇺🇸 11
-  server: 108.165.122.252
-  port: 8890
-  uuid: e6b39bae-ee37-4565-b8af-8bb35189013b
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  reality-opts:
-    public-key: tTHRd5LsG-0NkQFnAhzW9Y9bJZmQ78te-N0go0NEPW4
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  _mode: gun
-  encryption: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: addons.mozilla.org
-- type: anytls
-  name: 🇺🇸 12
-  server: 108.165.122.252
-  port: 8891
-  udp: true
-  sni: addons.mozilla.org
-  client-fingerprint: chrome
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  password: e6b39bae-ee37-4565-b8af-8bb35189013b
-  fp: chrome
-  headerType: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-- type: hysteria2
-  name: '14'
-  server: 103.73.67.112
-  port: 8402
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  password: ''
+  sni: www.bing.com
   skip-cert-verify: true
-  tfo: false
-  udp: true
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  fingerprint: C241484A754F1DD050E2111CA87A107C2800ED213757B2794F9F29C3838311EC
-- type: vless
-  name: '16'
-  server: 103.73.67.112
-  port: 8401
-  uuid: f092e035-8cce-474d-a7f2-bd776485aabb
-  udp: true
+- name: shshjsidi.pages.dev
+  type: vless
+  server: shshjsidi.pages.dev
+  port: 443
+  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+  network: ws
   tls: true
-  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  skip-cert-verify: false
-  _h2: false
-  packet-encoding: xudp
-  reality-opts:
-    public-key: m-Z-PrMJkeKU6G03om7CpzokQBc7EYH-XiePbaXA9Qo
-  network: tcp
-  encryption: none
-  _subName: linux 公益
-  _subDisplayName: ''
-  _collectionName: Jamesgongyi
-  _collectionDisplayName: ''
-  servername: aws.amazon.com
+  servername: shshjsidi.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: shshjsidi.pages.dev
 - name: end-gfw-sg33-VLESS
   type: vless
   server: 54.179.99.146
@@ -507,47 +342,47 @@ proxies:
   password: '123456'
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 43.203.212.241
+  server: 3.34.253.122
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: great-research.net
+  servername: api.xy-app.io
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 43.203.212.241
+  server: 3.34.253.122
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 43.203.212.241
+  server: 3.34.253.122
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 13.212.87.2
+  server: 54.151.145.228
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: www.enginesoul.gg
+  servername: lotus-th-recommendation.mango-prod.siammakro.cloud
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 13.212.87.2
+  server: 54.151.145.228
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 13.212.87.2
+  server: 54.151.145.228
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1596,17 +1431,10 @@ proxy-groups:
   - 台湾_54
   - 韩国_32
   - 韩国_31
-  - 🇺🇸 1
-  - 🇺🇸 2
-  - 🇺🇸 3
-  - 🇺🇸 4
-  - 🇺🇸 5
-  - 🇺🇸 9
-  - 🇺🇸 10
-  - 🇺🇸 11
-  - 🇺🇸 12
-  - '14'
-  - '16'
+  - Pilot • Dedicated Internet Access (DIA) • 到期日：30号
+  - 'Pilot • Dedicated Internet Access (DIA) • 到期日：30号 #2'
+  - 'Pilot • Dedicated Internet Access (DIA) • 到期日：30号 #3'
+  - shshjsidi.pages.dev
   - end-gfw-sg33-VLESS
   - end-gfw-kr3-VLESS
   - GB VMESS-01 | free-nodes
