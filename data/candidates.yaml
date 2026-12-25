@@ -3,73 +3,19 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: spsudu.pages.dev
+- name: 🇯🇵 日本 04
   type: vless
-  server: spsudu.pages.dev
+  server: 45.76.100.165
   port: 443
-  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: spsudu.pages.dev
+  servername: itunes.apple.com
   ws-opts:
-    path: /
+    path: /ws
     headers:
-      Host: spsudu.pages.dev
-- name: djdjdj-7wo.pages.dev
-  type: vless
-  server: djdjdj-7wo.pages.dev
-  port: 443
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  servername: djdjdj-7wo.pages.dev
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: djdjdj-7wo.pages.dev
-- name: 香港节点1🇭🇰
-  type: vless
-  server: a1.xtssc.top
-  port: 34110
-  uuid: 341f5efa-70a1-4390-b3a5-9de157367a9d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-- name: 香港节点2🇭🇰
-  type: vless
-  server: a2.xtssc.top
-  port: 34150
-  uuid: 6ccee95b-e0cb-4a2d-9439-6664fba3f70c
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
-- name: 剩余流量：97018.65 GB
-  type: hysteria2
-  server: hy0.kipfel.dev
-  port: 33000
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy0.kipfel.dev
-  skip-cert-verify: false
-- name: 🌸 [标准]🇸🇬新加坡临时 1 [1X
-  type: hysteria2
-  server: hy1.kipfel.dev
-  port: 33000
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy1.kipfel.dev
-  skip-cert-verify: false
-- name: 🌸 [标准]🇯🇵日本临时 1 [1X
-  type: hysteria2
-  server: hy2.kipfel.dev
-  port: 33000
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  sni: hy2.kipfel.dev
-  skip-cert-verify: false
+      Host: itunes.apple.com
 - name: 🇪🇸 無碼在线 AVToday.io 🇪🇸西班牙 04
   server: 151.242.20.36
   port: 19999
@@ -2085,13 +2031,7 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - spsudu.pages.dev
-  - djdjdj-7wo.pages.dev
-  - 香港节点1🇭🇰
-  - 香港节点2🇭🇰
-  - 剩余流量：97018.65 GB
-  - 🌸 [标准]🇸🇬新加坡临时 1 [1X
-  - 🌸 [标准]🇯🇵日本临时 1 [1X
+  - 🇯🇵 日本 04
   - 🇪🇸 無碼在线 AVToday.io 🇪🇸西班牙 04
   - 🇨🇦 無碼在线 AVToday.io 🇨🇦加拿大 16
   - 🇩🇪 無碼在线 AVToday.io 🇩🇪德国 36
