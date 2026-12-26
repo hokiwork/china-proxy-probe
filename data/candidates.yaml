@@ -16,6 +16,32 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 10080-64e.pages.dev
+  type: vless
+  server: 10080-64e.pages.dev
+  port: 443
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: 10080-64e.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: 10080-64e.pages.dev
+- name: 3uowbhxow4.pages.dev使劲蹬到提示404
+  type: vless
+  server: 3uowbhxow4.pages.dev
+  port: 443
+  uuid: 26c4c513-427f-4062-82c8-65d4b68cf6f5
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: 3uowbhxow4.pages.dev
+  ws-opts:
+    path: /
+    headers:
+      Host: 3uowbhxow4.pages.dev
 - name: GB VMESS-01 | free-nodes
   type: vmess
   server: 178.93.212.123
@@ -367,70 +393,6 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: app.enkage.io
-  flow: xtls-rprx-vision
-- name: US美国(v2clash.blog 2026-11.30更新
-  type: vless
-  server: ee.y9-00.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: ee.y9-00.kdns.fr
-- name: HK香港(v2clash.blog 2026-11.30更新
-  type: vless
-  server: 107.149.82.48
-  port: 443
-  uuid: 86a7d59b-b7d7-4c43-a3ab-f75c32d35fd8
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.17173.com
-  flow: xtls-rprx-vision
-- name: RU俄罗斯(v2clash.blog 2026-11.30更新
-  type: vless
-  server: woodgrain.filnex.baby
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: larchbank.elvano.website
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-- name: 'US美国(v2clash.blog 2026-11.30更新 #2'
-  type: vless
-  server: eeeee.y9-00.kdns.fr
-  port: 443
-  uuid: 467277d6-839f-42d0-8916-f5494524b68f
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: eeeee.y9-00.kdns.fr
-- name: 'RU俄罗斯(v2clash.blog 2026-11.30更新 #2'
-  type: vless
-  server: sienna.merlano.monster
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  servername: sienna.merlano.monster
-  ws-opts:
-    path: /api/de4/stream
-    headers:
-      Host: sienna.merlano.monster
-- name: DE德国(v2clash.blog 2026-11.30更新
-  type: vless
-  server: 6bf329t.nl22.h1clayd.shop
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 6bf329t.nl22.h1clayd.shop
   flow: xtls-rprx-vision
 - name: US美国(v2clash.blog 2026-12.2更新
   type: vless
@@ -1367,11 +1329,85 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: www.yahoo.com
+- name: DE德国(v2clash.blog 2026-12.26更新
+  type: vless
+  server: 193.180.209.28
+  port: 443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: v1n3.11676767.xyz
+  ws-opts:
+    path: /go.php/products
+    headers:
+      Host: v1n3.11676767.xyz
+- name: GB英国(v2clash.blog 2026-12.26更新
+  type: vless
+  server: pl1.alif-proxy.ru
+  port: 4443
+  uuid: 4fa99947-1d0a-4b57-a299-3295f9b4143f
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: pl1.alif-proxy.ru
+  flow: xtls-rprx-vision
+- name: PL波兰(v2clash.blog 2026-12.26更新
+  type: vless
+  server: pl1.alif-proxy.ru
+  port: 4443
+  uuid: 48802392-206f-44de-85e8-2f5fc88711f7
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: pl1.alif-proxy.ru
+  flow: xtls-rprx-vision
+- name: US美国(v2clash.blog 2026-12.26更新
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 6d0d3ct.se5.h1clayd.shop
+- name: DE德国(v2clash.blog 2026-12.26更新)
+  type: vmess
+  server: 64.204.147.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 'DE德国(v2clash.blog 2026-12.26更新) #2'
+  type: vmess
+  server: 64.204.147.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 意大利(v2clash.blog 2026-12.26更新)
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROBE
   type: select
   proxies:
   - 🇯🇵 日本 04
+  - 10080-64e.pages.dev
+  - 3uowbhxow4.pages.dev使劲蹬到提示404
   - GB VMESS-01 | free-nodes
   - GB VLESS-02 | free-nodes
   - US VLESS-08 | free-nodes
@@ -1413,12 +1449,6 @@ proxy-groups:
   - SCP|US
   - end-gfw-sg3-VLESS
   - end-gfw-sg33-VLESS
-  - US美国(v2clash.blog 2026-11.30更新
-  - HK香港(v2clash.blog 2026-11.30更新
-  - RU俄罗斯(v2clash.blog 2026-11.30更新
-  - 'US美国(v2clash.blog 2026-11.30更新 #2'
-  - 'RU俄罗斯(v2clash.blog 2026-11.30更新 #2'
-  - DE德国(v2clash.blog 2026-11.30更新
   - US美国(v2clash.blog 2026-12.2更新
   - 'US美国(v2clash.blog 2026-12.2更新 #2'
   - AE阿拉伯(v2clash.blog 2026-12.2更新
@@ -1510,5 +1540,12 @@ proxy-groups:
   - 尼日利亚(v2clash.blog 2026-12.24更新)
   - 'US美国(v2clash.blog 2026-12.24更新 #2'
   - FR法国(v2clash.blog 2026-12.24更新
+  - DE德国(v2clash.blog 2026-12.26更新
+  - GB英国(v2clash.blog 2026-12.26更新
+  - PL波兰(v2clash.blog 2026-12.26更新
+  - US美国(v2clash.blog 2026-12.26更新
+  - DE德国(v2clash.blog 2026-12.26更新)
+  - 'DE德国(v2clash.blog 2026-12.26更新) #2'
+  - 意大利(v2clash.blog 2026-12.26更新)
 rules:
 - MATCH,PROBE
