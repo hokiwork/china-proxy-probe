@@ -31,324 +31,138 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: www.microsoft.com
-- name: GB VMESS-01 | free-nodes
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: GB VLESS-02 | free-nodes
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 6eceedt.tr2.safetunn.shop
-  flow: xtls-rprx-vision
-- name: US VLESS-08 | free-nodes
-  type: vless
-  server: 173.232.182.151
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: US VMESS-10 | free-nodes
-  type: vmess
-  server: 173.232.182.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: GB VMESS-11 | free-nodes
-  type: vmess
-  server: 151.247.88.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: GB VMESS-12 | free-nodes
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: US VLESS-14 | free-nodes
-  type: vless
-  server: 173.232.182.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-15 | free-nodes
-  type: vless
-  server: 82.153.62.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-16 | free-nodes
-  type: vless
-  server: 82.153.62.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-17 | free-nodes
-  type: vless
-  server: 82.153.62.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: random
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-18 | free-nodes
-  type: vless
-  server: 82.153.62.143
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-19 | free-nodes
-  type: vless
-  server: 82.153.62.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: DE VLESS-20 | free-nodes
-  type: vless
-  server: 82.153.62.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-- name: ss
+- name: 香港1|SS[1x
   type: ss
-  server: 8.216.10.204
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #2'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65011
+  cipher: 2022-blake3-aes-256-gcm
+  password: ZTEyY2ViOGU0MWJiNDcwN2VlYjU3MzkzODlhNjliNGY=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 香港2|SS[1x
   type: ss
-  server: 8.216.4.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #3'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65012
+  cipher: 2022-blake3-aes-256-gcm
+  password: ZTEyY2ViOGU0MWJiNDcwN2VlYjU3MzkzODlhNjliNGY=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 新加坡1|SS[1x
   type: ss
-  server: 8.216.7.248
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #4'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65021
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 新加坡2|SS[1x
   type: ss
-  server: 8.211.154.126
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65022
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 日本1|SS[1x
   type: ss
-  server: 8.216.6.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #5'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65031
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 日本2|SS[1x
   type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #6'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65032
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 美国1|SS[1x
   type: ss
-  server: 8.209.198.176
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵JP_47|651KB/s|A004-260618 [3f3454b1af69]
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: raw
-  servername: xmfhlpy.com
-- name: 'ss #7'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65041
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 美国2|SS[1x
   type: ss
-  server: 8.209.196.11
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #8'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65042
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 韩国1|SS[1x
   type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #9'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65051
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 韩国2|SS[1x
   type: ss
-  server: 47.245.42.226
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 'ss #10'
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65052
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 越南1|SS[1x
   type: ss
-  server: 8.211.131.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵JP_44|646KB/s|A004-260618 [5b5be8da517b]
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-- name: 🇯🇵JP_89|788KB/s|A004-260618 [7801ef5a818b
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65061
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 越南2|SS[1x
   type: ss
-  server: 8.216.5.230
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵JP_69|715KB/s|M003-260806 [de98ebdb6b16
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65062
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 土耳其1|SS[1x
   type: ss
-  server: 47.74.27.11
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵JP_51|690KB/s|B007-260618 [0032af7b15b0
-  type: trojan
-  server: logical-kodiak.otter826.click
-  port: 443
-  password: UX82473651
-  sni: logical-kodiak.otter826.click
-- name: 🇯🇵JP_90|717KB/s|B007-260618 [c87630ea630c
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65071
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 土耳其2|SS[1x
   type: ss
-  server: 47.74.41.139
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-- name: GB VLESS-01 | free-nodes
-  type: vless
-  server: 45.88.183.55
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: bdc5a0t.lt3.h1clayd.click
-- name: DE VLESS-02 | free-nodes
-  type: vless
-  server: 170.62.194.101
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: anytype.io
-  flow: xtls-rprx-vision
-- name: DE VLESS-03 | free-nodes
-  type: vless
-  server: 170.62.194.103
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: anytype.io
-  flow: xtls-rprx-vision
-- name: 'US VLESS-14 | free-nodes #2'
-  type: vless
-  server: 104.160.44.254
-  port: 443
-  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: portal.citygrainla.com
-  flow: xtls-rprx-vision
-- name: US VLESS-15 | free-nodes
-  type: vless
-  server: 107.172.214.195
-  port: 443
-  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: academy.nvidia.com
-  flow: xtls-rprx-vision
-- name: HK VLESS-16 | free-nodes
-  type: vless
-  server: 152.175.6.229
-  port: 31884
-  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: hk010.zestapp778.com
-- name: US VLESS-17 | free-nodes
-  type: vless
-  server: swedenafteraventura.space
-  port: 443
-  uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: swedenafteraventura.space
-  flow: xtls-rprx-vision
-- name: SG VLESS-18 | free-nodes
-  type: vless
-  server: 43.163.112.174
-  port: 443
-  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65072
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 法国1|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65081
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 法国2|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65082
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 德国1|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65091
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 德国2|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65092
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 英国1|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65101
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 英国2|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65102
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 泰国1|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65111
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
+- name: 泰国2|SS[1x
+  type: ss
+  server: cloud-app-iepl-558c-8oc0-cc88o9.358.onl
+  port: 65112
+  cipher: 2022-blake3-aes-256-gcm
+  password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:OWYyZjYwMmYtMTlmMi00ZWU5LWJkNWEtZjkwMzg1OTQ=
 - name: SCP|US
   type: vmess
   server: score-jpeg-tahoe-viewers.trycloudflare.com
@@ -383,6 +197,144 @@ proxies:
   client-fingerprint: chrome
   servername: app.enkage.io
   flow: xtls-rprx-vision
+- name: GB VLESS-01 | free-nodes
+  type: vless
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 6d0d3ct.se5.h1clayd.shop
+- name: GB VLESS-02 | free-nodes
+  type: vless
+  server: 151.244.213.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: US SS-03 | free-nodes
+  type: ss
+  server: 54.184.46.71
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: GB VMESS-05 | free-nodes
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: DE SS-06 | free-nodes
+  type: ss
+  server: 8.211.31.20
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: DE VLESS-07 | free-nodes
+  type: vless
+  server: 82.153.62.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  tls: true
+  client-fingerprint: random
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+- name: GB VLESS-08 | free-nodes
+  type: vless
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  network: ws
+  tls: false
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
+- name: DE VLESS-10 | free-nodes
+  type: vless
+  server: 135.126.85.18
+  port: 443
+  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
+  network: grpc
+  tls: true
+  client-fingerprint: qq
+  servername: quill-harbor.cdn.cachefleet.com
+- name: 'end-gfw-sg33-VLESS #2'
+  type: vless
+  server: 13.250.27.50
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: app.caihuitong.online
+  flow: xtls-rprx-vision
+- name: end-gfw-kr3-VLESS
+  type: vless
+  server: 3.35.54.14
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: fido.cmoremap.com.tw
+  flow: xtls-rprx-vision
+- name: end-gfw-kr64-VLESS
+  type: vless
+  server: 43.203.239.147
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: aroop.odex.kr
+  flow: xtls-rprx-vision
+- name: end-gfw-kr64-HY2
+  type: hysteria2
+  server: 43.203.239.147
+  port: 443
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: end-gfw-kr64-SS
+  type: ss
+  server: 43.203.239.147
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: end-gfw-sg89-VLESS
+  type: vless
+  server: 54.169.67.214
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: www.equicominc.com
+  flow: xtls-rprx-vision
+- name: end-gfw-sg89-HY2
+  type: hysteria2
+  server: 54.169.67.214
+  port: 443
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: end-gfw-sg89-SS
+  type: ss
+  server: 54.169.67.214
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: US美国(v2clash.blog 2026-12.2更新
   type: vless
   server: ccc.88-02.kdns.fr
@@ -989,6 +941,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: bdc5a0t.lt4.h1clayd.click
+- name: EE爱沙尼亚(v2clash.blog 2026-12.15更新
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision
 - name: DE德国(v2clash.blog 2026-12.16更新
   type: vless
   server: 188.114.97.6
@@ -1318,6 +1280,16 @@ proxies:
   tls: true
   client-fingerprint: chrome
   servername: www.yahoo.com
+- name: 'US美国(v2clash.blog 2026-12.24更新 #3'
+  type: vless
+  server: 170.62.194.103
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: anytype.io
+  flow: xtls-rprx-vision
 - name: DE德国(v2clash.blog 2026-12.26更新
   type: vless
   server: 193.180.209.28
@@ -1397,47 +1369,47 @@ proxy-groups:
   - 🇫🇷法国51.255.147.211
   - 🇺🇸ipv6<161.78GB
   - 🇩🇪德国
-  - GB VMESS-01 | free-nodes
-  - GB VLESS-02 | free-nodes
-  - US VLESS-08 | free-nodes
-  - US VMESS-10 | free-nodes
-  - GB VMESS-11 | free-nodes
-  - GB VMESS-12 | free-nodes
-  - US VLESS-14 | free-nodes
-  - DE VLESS-15 | free-nodes
-  - DE VLESS-16 | free-nodes
-  - DE VLESS-17 | free-nodes
-  - DE VLESS-18 | free-nodes
-  - DE VLESS-19 | free-nodes
-  - DE VLESS-20 | free-nodes
-  - ss
-  - 'ss #2'
-  - 'ss #3'
-  - 'ss #4'
-  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - 'ss #5'
-  - 'ss #6'
-  - 🇯🇵JP_47|651KB/s|A004-260618 [3f3454b1af69]
-  - 'ss #7'
-  - 'ss #8'
-  - 'ss #9'
-  - 'ss #10'
-  - 🇯🇵JP_44|646KB/s|A004-260618 [5b5be8da517b]
-  - 🇯🇵JP_89|788KB/s|A004-260618 [7801ef5a818b
-  - 🇯🇵JP_69|715KB/s|M003-260806 [de98ebdb6b16
-  - 🇯🇵JP_51|690KB/s|B007-260618 [0032af7b15b0
-  - 🇯🇵JP_90|717KB/s|B007-260618 [c87630ea630c
-  - GB VLESS-01 | free-nodes
-  - DE VLESS-02 | free-nodes
-  - DE VLESS-03 | free-nodes
-  - 'US VLESS-14 | free-nodes #2'
-  - US VLESS-15 | free-nodes
-  - HK VLESS-16 | free-nodes
-  - US VLESS-17 | free-nodes
-  - SG VLESS-18 | free-nodes
+  - 香港1|SS[1x
+  - 香港2|SS[1x
+  - 新加坡1|SS[1x
+  - 新加坡2|SS[1x
+  - 日本1|SS[1x
+  - 日本2|SS[1x
+  - 美国1|SS[1x
+  - 美国2|SS[1x
+  - 韩国1|SS[1x
+  - 韩国2|SS[1x
+  - 越南1|SS[1x
+  - 越南2|SS[1x
+  - 土耳其1|SS[1x
+  - 土耳其2|SS[1x
+  - 法国1|SS[1x
+  - 法国2|SS[1x
+  - 德国1|SS[1x
+  - 德国2|SS[1x
+  - 英国1|SS[1x
+  - 英国2|SS[1x
+  - 泰国1|SS[1x
+  - 泰国2|SS[1x
   - SCP|US
   - end-gfw-sg3-VLESS
   - end-gfw-sg33-VLESS
+  - GB VLESS-01 | free-nodes
+  - GB VLESS-02 | free-nodes
+  - US SS-03 | free-nodes
+  - GB VMESS-05 | free-nodes
+  - DE SS-06 | free-nodes
+  - DE VLESS-07 | free-nodes
+  - GB VLESS-08 | free-nodes
+  - DE VLESS-10 | free-nodes
+  - 'end-gfw-sg33-VLESS #2'
+  - end-gfw-kr3-VLESS
+  - end-gfw-kr64-VLESS
+  - end-gfw-kr64-HY2
+  - end-gfw-kr64-SS
+  - end-gfw-sg89-VLESS
+  - end-gfw-sg89-HY2
+  - end-gfw-sg89-SS
   - US美国(v2clash.blog 2026-12.2更新
   - 'US美国(v2clash.blog 2026-12.2更新 #2'
   - AE阿拉伯(v2clash.blog 2026-12.2更新
@@ -1497,6 +1469,7 @@ proxy-groups:
   - CA加拿大(v2clash.blog 2026-12.15更新
   - 'US美国(v2clash.blog 2026-12.15更新 #4'
   - 'US美国(v2clash.blog 2026-12.15更新 #5'
+  - EE爱沙尼亚(v2clash.blog 2026-12.15更新
   - DE德国(v2clash.blog 2026-12.16更新
   - NL荷兰(v2clash.blog 2026-12.16更新
   - US美国(v2clash.blog 2026-12.16更新
@@ -1529,6 +1502,7 @@ proxy-groups:
   - 尼日利亚(v2clash.blog 2026-12.24更新)
   - 'US美国(v2clash.blog 2026-12.24更新 #2'
   - FR法国(v2clash.blog 2026-12.24更新
+  - 'US美国(v2clash.blog 2026-12.24更新 #3'
   - DE德国(v2clash.blog 2026-12.26更新
   - GB英国(v2clash.blog 2026-12.26更新
   - PL波兰(v2clash.blog 2026-12.26更新
