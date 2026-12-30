@@ -3,19 +3,6 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 3uowbhxow4.pages.dev蹬到404
-  type: vless
-  server: 3uowbhxow4.pages.dev
-  port: 443
-  uuid: 26c4c513-427f-4062-82c8-65d4b68cf6f5
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: 3uowbhxow4.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: 3uowbhxow4.pages.dev
 - name: 🇨🇦加拿大中转
   type: vmess
   server: 120.48.133.162
@@ -167,47 +154,47 @@ proxies:
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 3.34.141.249
+  server: 3.38.162.98
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: awp-viewer.dtsolution.io
+  servername: api.ftpx.dev
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 3.34.141.249
+  server: 3.38.162.98
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 3.34.141.249
+  server: 3.38.162.98
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: end-gfw-sg89-VLESS
   type: vless
-  server: 13.212.95.128
+  server: 13.250.51.222
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: reportstaging.spanasiacarrier.com
+  servername: origin-77c77fc3.sec0org.com
   flow: xtls-rprx-vision
 - name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 13.212.95.128
+  server: 13.250.51.222
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-sg89-SS
   type: ss
-  server: 13.212.95.128
+  server: 13.250.51.222
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1273,7 +1260,6 @@ proxy-groups:
 - name: PROBE
   type: select
   proxies:
-  - 3uowbhxow4.pages.dev蹬到404
   - 🇨🇦加拿大中转
   - SCP|US
   - end-gfw-sg3-VLESS
