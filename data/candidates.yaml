@@ -45823,93 +45823,7 @@ proxies:
   port: 65112
   cipher: 2022-blake3-aes-256-gcm
   password: YmQ5Y2E3MGRlNmU1NDVkZTNhZGIyMmIyZDJjZjM3NGI=:YjkzZDI5MzktMzExMi00ZDJlLWI4MDgtMzBkMGVmMDE=
-- name: SCP|US
-  type: vmess
-  server: score-jpeg-tahoe-viewers.trycloudflare.com
-  port: 443
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  ws-opts:
-    headers:
-      Host: score-jpeg-tahoe-viewers.trycloudflare.com
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-  servername: score-jpeg-tahoe-viewers.trycloudflare.com
-- name: end-gfw-sg3-VLESS
-  type: vless
-  server: 47.129.157.137
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: chatwoot.myegdev.com
-  flow: xtls-rprx-vision
 - name: end-gfw-sg33-VLESS
-  type: vless
-  server: 18.143.172.81
-  port: 2087
-  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: app.enkage.io
-  flow: xtls-rprx-vision
-- name: GB VLESS-01 | free-nodes
-  type: vless
-  server: 6d0d3ct.se5.h1clayd.shop
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: 6d0d3ct.se5.h1clayd.shop
-- name: US SS-03 | free-nodes
-  type: ss
-  server: 54.184.46.71
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: DE SS-06 | free-nodes
-  type: ss
-  server: 8.211.31.20
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: GB VLESS-08 | free-nodes
-  type: vless
-  server: 168.110.215.172
-  port: 8443
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  network: ws
-  tls: false
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
-- name: DE VLESS-10 | free-nodes
-  type: vless
-  server: 135.126.85.18
-  port: 443
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  network: grpc
-  tls: true
-  client-fingerprint: qq
-  servername: quill-harbor.cdn.cachefleet.com
-- name: GB VLESS-11 | free-nodes
-  type: vless
-  server: 164.138.2.35
-  port: 8443
-  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: apple.com
-  flow: xtls-rprx-vision
-- name: 'end-gfw-sg33-VLESS #2'
   type: vless
   server: 13.250.27.50
   port: 2087
@@ -45929,113 +45843,157 @@ proxies:
   client-fingerprint: chrome
   servername: fido.cmoremap.com.tw
   flow: xtls-rprx-vision
+- name: GB VLESS-03 | free-nodes
+  type: vless
+  server: 151.243.137.69
+  port: 443
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+- name: GB VLESS-04 | free-nodes
+  type: vless
+  server: 31.76.104.19
+  port: 2083
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: onecloudstream.com
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: onecloudstream.com
+- name: GB VLESS-05 | free-nodes
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: rockdash113.argonaft2.online
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: US VLESS-16 | free-nodes
+  type: vless
+  server: 104.160.44.254
+  port: 443
+  uuid: 0a3432cd-74b8-413a-896d-f51492b030bc
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: portal.citygrainla.com
+  flow: xtls-rprx-vision
+- name: US VLESS-17 | free-nodes
+  type: vless
+  server: 107.172.214.195
+  port: 443
+  uuid: 2af77824-f83d-4f50-9dd0-560bb6e7cd45
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: academy.nvidia.com
+  flow: xtls-rprx-vision
+- name: HK VLESS-18 | free-nodes
+  type: vless
+  server: 152.175.6.229
+  port: 31884
+  uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: hk010.zestapp778.com
+- name: US VLESS-19 | free-nodes
+  type: vless
+  server: swedenafteraventura.space
+  port: 443
+  uuid: 50a87e21-f0e2-4b53-a787-91adfe748f63
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: swedenafteraventura.space
+  flow: xtls-rprx-vision
+- name: SG VLESS-20 | free-nodes
+  type: vless
+  server: 43.163.112.174
+  port: 443
+  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+- name: 'end-gfw-kr3-VLESS #2'
+  type: vless
+  server: 3.38.105.139
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: api.tumn.com
+  flow: xtls-rprx-vision
+- name: 'end-gfw-sg33-VLESS #2'
+  type: vless
+  server: 52.221.219.209
+  port: 2087
+  uuid: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: v2-singapore.freespeedcheck.net
+  flow: xtls-rprx-vision
 - name: end-gfw-kr64-VLESS
   type: vless
-  server: 43.203.197.185
+  server: 3.39.252.211
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: theranova.co.kr
+  servername: weolt.weolbu.com
   flow: xtls-rprx-vision
 - name: end-gfw-kr64-HY2
   type: hysteria2
-  server: 43.203.197.185
+  server: 3.39.252.211
   port: 443
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   sni: www.bing.com
   skip-cert-verify: true
 - name: end-gfw-kr64-SS
   type: ss
-  server: 43.203.197.185
+  server: 3.39.252.211
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- name: US美国(v2clash.blog 2026-12.5更新
+- name: end-gfw-sg89-VLESS
   type: vless
-  server: 172.96.192.167
-  port: 8443
-  uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
+  server: 52.77.211.51
+  port: 443
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   client-fingerprint: chrome
-  servername: www.cloudflare.com
-- name: CA加拿大(v2clash.blog 2026-12.5更新
-  type: vless
-  server: 172.64.149.88
-  port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  network: ws
-  tls: true
-  client-fingerprint: unsafe
-  servername: top-e4s.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-- name: 'US美国(v2clash.blog 2026-12.5更新 #2'
-  type: vless
-  server: assets2.plumstatic.com
-  port: 443
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: assets2.plumstatic.com
-  ws-opts:
-    path: /ws
-    headers:
-      Host: assets2.plumstatic.com
-- name: DE德国(v2clash.blog 2026-12.5更新
-  type: vless
-  server: 79.182.39.180
-  port: 443
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: cdn-us.floweb.club
+  servername: sg.xiapihot.com
   flow: xtls-rprx-vision
-- name: 'DE德国(v2clash.blog 2026-12.5更新 #2'
+- name: end-gfw-sg89-HY2
   type: hysteria2
-  server: 49.12.106.247
-  port: 8443
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  sni: 49.12.106.247
-  skip-cert-verify: false
-- name: 立陶宛(v2clash.blog 2026-12.5更新
-  type: vless
-  server: 89.40.0.183
+  server: 52.77.211.51
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  tls: true
-  client-fingerprint: chrome
-  servername: bdc5a0t.lt3.h1clayd.click
-- name: 塞舌尔(v2clash.blog 2026-12.5更新
-  type: vless
-  server: nl.alpheratzz.org
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: end-gfw-sg89-SS
+  type: ss
+  server: 52.77.211.51
   port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  network: tcp
-  tls: true
-  client-fingerprint: firefox
-  servername: api-v1-6b10251e.vmagnum.win
-  flow: xtls-rprx-vision
-- name: 'US美国(v2clash.blog 2026-12.5更新 #3'
-  type: vless
-  server: 172.66.0.172
-  port: 443
-  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: wallweb-4r0.pages.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb-4r0.pages.dev
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - name: CA加拿大(v2clash.blog 2026-12.6更新
   type: vless
   server: 172.67.67.89
@@ -46049,6 +46007,16 @@ proxies:
     path: /pdf/out.html
     headers:
       Host: v1n4.11676767.xyz
+- name: US美国(v2clash.blog 2026-12.6更新
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: api-v1-6b10251e.vmagnum.win
+  flow: xtls-rprx-vision
 - name: RU俄罗斯(v2clash.blog 2026-12.6更新
   type: vless
   server: 176.114.83.147
@@ -46905,6 +46873,76 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
+- name: RU俄罗斯(v2clash.blog 2026-12.31更新
+  type: vless
+  server: 104.26.0.1
+  port: 443
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: ezaccess-project-f62c30.pages.dev
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+- name: US美国(v2clash.blog 2026-12.31更新
+  type: vless
+  server: 8.39.125.128
+  port: 2053
+  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+  ws-opts:
+    path: /pictures/channels/pasargadco
+    headers:
+      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+- name: DE德国(v2clash.blog 2026-12.31更新)
+  type: vmess
+  server: '[2606:4700:8395::915e:422e]'
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- name: DE德国(v2clash.blog 2026-12.31更新
+  type: vless
+  server: 130.17.13.115
+  port: 443
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: app-base-njw3ky.pages.dev
+  ws-opts:
+    path: /ws?ip=130.17.13.115:443
+    headers:
+      Host: app-base-njw3ky.pages.dev
+- name: 'US美国(v2clash.blog 2026-12.31更新 #2'
+  type: vless
+  server: kx7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  network: xhttp
+  tls: true
+  client-fingerprint: safari
+  servername: cdn.study.golangwikito.cfd
+- name: 'DE德国(v2clash.blog 2026-12.31更新 #2'
+  type: vless
+  server: 62.83.199.138
+  port: 443
+  uuid: 8add9237-2e97-4c64-9939-7603350940e5
+  network: xhttp
+  tls: true
+  client-fingerprint: chrome
+  servername: www.microsoft.com
 proxy-groups:
 - name: PROBE
   type: select
@@ -52340,29 +52378,26 @@ proxy-groups:
   - 英国2|SS[1x
   - 泰国1|SS[1x
   - 泰国2|SS[1x
-  - SCP|US
-  - end-gfw-sg3-VLESS
   - end-gfw-sg33-VLESS
-  - GB VLESS-01 | free-nodes
-  - US SS-03 | free-nodes
-  - DE SS-06 | free-nodes
-  - GB VLESS-08 | free-nodes
-  - DE VLESS-10 | free-nodes
-  - GB VLESS-11 | free-nodes
-  - 'end-gfw-sg33-VLESS #2'
   - end-gfw-kr3-VLESS
+  - GB VLESS-03 | free-nodes
+  - GB VLESS-04 | free-nodes
+  - GB VLESS-05 | free-nodes
+  - US VLESS-16 | free-nodes
+  - US VLESS-17 | free-nodes
+  - HK VLESS-18 | free-nodes
+  - US VLESS-19 | free-nodes
+  - SG VLESS-20 | free-nodes
+  - 'end-gfw-kr3-VLESS #2'
+  - 'end-gfw-sg33-VLESS #2'
   - end-gfw-kr64-VLESS
   - end-gfw-kr64-HY2
   - end-gfw-kr64-SS
-  - US美国(v2clash.blog 2026-12.5更新
-  - CA加拿大(v2clash.blog 2026-12.5更新
-  - 'US美国(v2clash.blog 2026-12.5更新 #2'
-  - DE德国(v2clash.blog 2026-12.5更新
-  - 'DE德国(v2clash.blog 2026-12.5更新 #2'
-  - 立陶宛(v2clash.blog 2026-12.5更新
-  - 塞舌尔(v2clash.blog 2026-12.5更新
-  - 'US美国(v2clash.blog 2026-12.5更新 #3'
+  - end-gfw-sg89-VLESS
+  - end-gfw-sg89-HY2
+  - end-gfw-sg89-SS
   - CA加拿大(v2clash.blog 2026-12.6更新
+  - US美国(v2clash.blog 2026-12.6更新
   - RU俄罗斯(v2clash.blog 2026-12.6更新
   - 西班牙(v2clash.blog 2026-12.6更新
   - 'CA加拿大(v2clash.blog 2026-12.6更新 #2'
@@ -52445,5 +52480,11 @@ proxy-groups:
   - PL波兰(v2clash.blog 2026-12.30更新
   - 'PL波兰(v2clash.blog 2026-12.30更新 #2'
   - NL荷兰(v2clash.blog 2026-12.30更新
+  - RU俄罗斯(v2clash.blog 2026-12.31更新
+  - US美国(v2clash.blog 2026-12.31更新
+  - DE德国(v2clash.blog 2026-12.31更新)
+  - DE德国(v2clash.blog 2026-12.31更新
+  - 'US美国(v2clash.blog 2026-12.31更新 #2'
+  - 'DE德国(v2clash.blog 2026-12.31更新 #2'
 rules:
 - MATCH,PROBE
